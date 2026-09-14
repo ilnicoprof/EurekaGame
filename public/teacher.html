@@ -14,6 +14,9 @@
             <div class="sidebar-header">
                 <h2>🧑‍🔬 Giocatori</h2>
                 <button id="reset-scores-btn" class="secondary-btn" style="width: 100%; margin-top: 10px; padding: 8px; font-size: 0.9rem; border-color: #fbbf24; color: #fbbf24;">🔄 Azzera Punteggi</button>
+                <button id="export-results-btn" class="secondary-btn" style="width: 100%; margin-top: 8px; padding: 8px; font-size: 0.9rem; border-color: #0070B8; color: #0070B8;">📄 Esporta Risultati</button>
+                <button id="import-results-btn" class="secondary-btn" style="width: 100%; margin-top: 8px; padding: 8px; font-size: 0.9rem; border-color: #26A69A; color: #26A69A;">📥 Importa Risultati</button>
+                <input type="file" id="import-results-input" accept=".txt" style="display: none;">
             </div>
             <div id="players-list" class="players-list">
                 <!-- I giocatori appariranno qui -->
@@ -24,8 +27,20 @@
         <!-- Area principale del gioco -->
         <main class="game-area">
             <header>
-                <h1>Eureka!</h1>
-                <button id="settings-btn" class="icon-btn" title="Impostazioni Insegnante">⚙️</button>
+                <div style="display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;">
+                    <h1>Eureka!</h1>
+                    <span id="class-display" class="class-display hidden"></span>
+                </div>
+                <div style="display: flex; gap: 12px; align-items: center; position: relative;">
+                    <button id="wrong-letters-btn" class="icon-btn" title="Lettere sbagliate" style="font-size: 1.4rem;">
+                        ❌<span id="wrong-letters-count" class="wrong-letters-count hidden">0</span>
+                    </button>
+                    <div id="wrong-letters-panel" class="wrong-letters-panel hidden">
+                        <div class="wrong-letters-title">Lettere sbagliate</div>
+                        <div id="wrong-letters-list" class="wrong-letters-list">Nessuna lettera sbagliata ancora.</div>
+                    </div>
+                    <button id="settings-btn" class="icon-btn" title="Impostazioni Insegnante">⚙️</button>
+                </div>
             </header>
 
             <!-- Banner link studenti -->
@@ -43,7 +58,25 @@
                 <!-- Word blocks will be generated here -->
                 <div class="empty-state">Clicca sull'ingranaggio in alto a destra per iniziare!</div>
             </div>
-            
+
+            <!-- Banner EUREKA! con coda prenotazioni: discreto, sotto le caselle -->
+            <div id="eureka-banner" class="eureka-panel hidden">
+                <div class="eureka-panel-main">
+                    <span class="eureka-panel-icon">💡</span>
+                    <p id="eureka-player-name" class="eureka-panel-name"></p>
+                    <div id="eureka-queue-list" class="eureka-panel-queue" style="display: none;">
+                        <span class="eureka-panel-queue-label">In coda:</span>
+                        <div id="eureka-queue-items" class="eureka-panel-queue-items"></div>
+                    </div>
+                </div>
+                <div class="eureka-panel-actions">
+                    <input type="text" id="eureka-solution-input" class="text-input eureka-panel-input" placeholder="Soluzione dell'alunno...">
+                    <button id="eureka-solve-btn" class="primary-btn eureka-panel-verify">Verifica</button>
+                    <button id="eureka-dismiss-btn" class="primary-btn eureka-panel-next">▶ Avanti</button>
+                    <button id="eureka-dismiss-all-btn" class="secondary-btn eureka-panel-close">✕ Chiudi Tutti</button>
+                </div>
+            </div>
+
             <div class="teacher-controls" style="margin-bottom: 20px; display: flex; gap: 15px; justify-content: center; align-items: center; background: rgba(0,0,0,0.3); padding: 15px 25px; border-radius: 12px; border: 1px solid rgba(59, 130, 246, 0.3);">
                 <span style="color: #bfdbfe; font-size: 1.2rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Tastiere Alunni:</span>
                 <button id="toggle-consonants-btn" class="secondary-btn" style="margin: 0; border-color: #ef4444; color: #ef4444; min-width: 160px;">🔤 Consonanti OFF</button>
@@ -58,7 +91,12 @@
     <div id="teacher-modal" class="modal hidden">
         <div class="modal-content glassmorphism">
             <h2>Impostazioni Insegnante</h2>
-            
+
+            <div class="input-group">
+                <label>Classe:</label>
+                <input type="text" id="class-input" class="text-input" placeholder="Es: 3A">
+            </div>
+
             <div class="input-group">
                 <label>Categoria o Indizio:</label>
                 <input type="text" id="category-input" class="text-input" placeholder="Es: IL CORPO UMANO">
@@ -91,58 +129,117 @@
         </div>
     </div>
 
-    <!-- Banner EUREKA! con coda prenotazioni -->
-    <div id="eureka-banner" class="modal hidden">
-        <div class="modal-content glassmorphism" style="text-align: center; border-color: #f59e0b; box-shadow: 0 0 80px rgba(245, 158, 11, 0.6), 0 0 200px rgba(245, 158, 11, 0.2); max-width: 700px;">
-            <div style="font-size: 8rem; margin-bottom: 0; animation: eureka-pulse 1s infinite; filter: drop-shadow(0 0 30px rgba(245, 158, 11, 0.8));">💡</div>
-            <h2 style="font-size: 4rem; color: #fbbf24; margin: 10px 0; text-shadow: 0 0 20px rgba(251, 191, 36, 0.8); letter-spacing: 6px; text-transform: uppercase;">EUREKA!</h2>
-            <p id="eureka-player-name" style="font-size: 2rem; margin-bottom: 15px; color: #ffffff;"></p>
-
-            <!-- Lista coda -->
-            <div id="eureka-queue-list" style="margin-bottom: 20px; display: none;">
-                <div style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px;">📋 In coda:</div>
-                <div id="eureka-queue-items" style="display: flex; flex-direction: column; gap: 6px; align-items: center;"></div>
-            </div>
-
-            <!-- Inserimento soluzione diretto -->
-            <div style="margin-bottom: 20px; display: flex; gap: 10px; justify-content: center;">
-                <input type="text" id="eureka-solution-input" class="text-input" placeholder="Soluzione dell'alunno..." style="max-width: 300px; text-align: center;">
-                <button id="eureka-solve-btn" class="primary-btn" style="padding: 10px 20px;">Verifica</button>
-            </div>
-
-            <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-                <button id="eureka-dismiss-btn" class="primary-btn" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: #000; font-size: 1.3rem; padding: 15px 40px;">▶ Avanti</button>
-                <button id="eureka-dismiss-all-btn" class="secondary-btn" style="border-color: #ef4444; color: #ef4444; font-size: 1rem; padding: 15px 30px;">✕ Chiudi Tutti</button>
-            </div>
-        </div>
-    </div>
     <style>
         @keyframes eureka-pulse {
             0%, 100% { transform: scale(1); }
             50% { transform: scale(1.15); }
         }
+        @keyframes eureka-panel-in {
+            from { opacity: 0; transform: translateY(-8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .eureka-panel {
+            width: 100%;
+            max-width: 1100px;
+            margin: -10px auto 20px;
+            background: #fffbeb;
+            border: 2px solid #f59e0b;
+            border-radius: 14px;
+            padding: 14px 22px;
+            box-shadow: 0 8px 24px rgba(245, 158, 11, 0.25);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            animation: eureka-panel-in 0.25s ease;
+        }
+        .eureka-panel.hidden { display: none; }
+        .eureka-panel-main {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .eureka-panel-icon {
+            font-size: 1.8rem;
+            animation: eureka-pulse 1s infinite;
+            filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.6));
+        }
+        .eureka-panel-name {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #92400e;
+        }
+        .eureka-panel-name b { color: #b45309; }
+        .eureka-panel-queue {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .eureka-panel-queue-label {
+            color: #92400e;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 700;
+        }
+        .eureka-panel-queue-items {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .eureka-panel-actions {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .eureka-panel-input {
+            max-width: 220px;
+            padding: 8px 14px;
+            font-size: 0.95rem;
+        }
+        .eureka-panel-verify { padding: 8px 18px; font-size: 0.9rem; }
+        .eureka-panel-next {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #000;
+            padding: 8px 20px;
+            font-size: 0.95rem;
+        }
+        .eureka-panel-close {
+            border-color: #ef4444;
+            color: #ef4444;
+            padding: 8px 16px;
+            font-size: 0.8rem;
+        }
         #eureka-queue-items .queue-item {
-            background: rgba(245, 158, 11, 0.1);
-            border: 1px solid rgba(245, 158, 11, 0.3);
+            background: rgba(245, 158, 11, 0.15);
+            border: 1px solid rgba(245, 158, 11, 0.4);
             border-radius: 8px;
-            padding: 6px 18px;
-            color: #fcd34d;
-            font-size: 1rem;
-            font-weight: 600;
+            padding: 4px 14px;
+            color: #92400e;
+            font-size: 0.9rem;
+            font-weight: 700;
             display: flex;
             align-items: center;
             gap: 8px;
         }
         #eureka-queue-items .queue-item .queue-pos {
-            background: rgba(245, 158, 11, 0.3);
-            color: #fbbf24;
-            width: 24px; height: 24px;
+            background: rgba(245, 158, 11, 0.35);
+            color: #7c2d12;
+            width: 20px; height: 20px;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             font-weight: 800;
+        }
+        @media (max-width: 900px) {
+            .eureka-panel { flex-direction: column; align-items: stretch; }
+            .eureka-panel-actions { justify-content: center; }
         }
     </style>
 

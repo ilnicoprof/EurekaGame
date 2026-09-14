@@ -28,10 +28,11 @@ function generateRoomCode() {
 }
 
 // Create a fresh room state
-function createRoomState(category, phrase) {
+function createRoomState(category, phrase, className) {
     return {
         category: category || '',
         phrase: phrase || '',
+        className: className || '',
         players: [],
         activePlayerId: null,
         keyboardState: { consonants: false, vowels: false },
@@ -66,16 +67,16 @@ setInterval(() => {
 
 // Create a new room
 app.post('/api/create-room', (req, res) => {
-    const { category, phrase } = req.body;
-    
+    const { category, phrase, className } = req.body;
+
     if (!phrase || !phrase.trim()) {
         return res.status(400).json({ error: 'La frase è obbligatoria' });
     }
-    
+
     const roomCode = generateRoomCode();
-    rooms[roomCode] = createRoomState(category, phrase.trim().toUpperCase());
-    
-    console.log(`Room created: ${roomCode} — "${phrase}"`);
+    rooms[roomCode] = createRoomState(category, phrase.trim().toUpperCase(), className ? className.trim() : '');
+
+    console.log(`Room created: ${roomCode} — "${phrase}" — Classe: ${className || '-'}`);
     
     res.json({ roomCode });
 });
@@ -149,7 +150,7 @@ io.on('connection', (socket) => {
         socket.emit('players_updated', room.players);
         
         if (typeof callback === 'function') {
-            callback({ success: true, category: room.category, phrase: room.phrase });
+            callback({ success: true, category: room.category, phrase: room.phrase, className: room.className });
         }
     });
 
@@ -224,6 +225,7 @@ io.on('connection', (socket) => {
         touchRoom(currentRoom);
         if (data.category !== undefined) room.category = data.category;
         if (data.phrase !== undefined) room.phrase = data.phrase;
+        if (data.className !== undefined) room.className = data.className;
         // Reset game state for new round
         room.usedLetters = [];
         room.boardState = null;
@@ -232,6 +234,16 @@ io.on('connection', (socket) => {
         io.to(currentRoom).emit('keyboard_state_updated', room.keyboardState);
         io.to(currentRoom).emit('used_letters_updated', room.usedLetters);
         io.to(currentRoom).emit('eureka_queue_updated', []);
+    });
+
+    // Quando l'insegnante aggiorna solo categoria/classe senza cambiare la frase
+    // (nessun reset dello stato di gioco in corso)
+    socket.on('update_room_meta', (data) => {
+        if (!currentRoom || !rooms[currentRoom]) return;
+        const room = rooms[currentRoom];
+        touchRoom(currentRoom);
+        if (data.category !== undefined) room.category = data.category;
+        if (data.className !== undefined) room.className = data.className;
     });
 
     // === EUREKA! CODA PRENOTAZIONI ===

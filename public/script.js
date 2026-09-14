@@ -12,6 +12,7 @@ if (!roomCode) {
 const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 let currentPhrase = '';
 let currentCategory = '';
+let currentClassName = '';
 let revealedLetters = new Set();
 
 let players = [];
@@ -26,6 +27,8 @@ socket.emit('join_room', roomCode, (response) => {
         window.location.href = '/';
         return;
     }
+    currentClassName = response.className || '';
+    renderClassDisplay();
     // Set initial phrase and category from room
     if (response.phrase) {
         currentPhrase = response.phrase;
@@ -33,6 +36,17 @@ socket.emit('join_room', roomCode, (response) => {
         renderBoard();
     }
 });
+
+function renderClassDisplay() {
+    const classDisplayEl = document.getElementById('class-display');
+    if (!classDisplayEl) return;
+    if (currentClassName) {
+        classDisplayEl.textContent = `🏫 Classe ${currentClassName}`;
+        classDisplayEl.classList.remove('hidden');
+    } else {
+        classDisplayEl.classList.add('hidden');
+    }
+}
 
 function broadcastUsedLetters() {
     socket.emit('sync_used_letters', usedLetters);
@@ -203,6 +217,7 @@ const saveBtn = document.getElementById('save-phrase-btn');
 const phraseInput = document.getElementById('phrase-input');
 const playersInput = document.getElementById('players-input');
 const playersListEl = document.getElementById('players-list');
+const classInput = document.getElementById('class-input');
 const categoryInput = document.getElementById('category-input');
 const categoryDisplay = document.getElementById('category-display');
 
@@ -236,6 +251,140 @@ if (resetScoresBtn) {
         socket.emit('sync_players', players);
     });
 }
+
+function sanitizeForFilename(text) {
+    return (text || '')
+        .trim()
+        .replace(/[\\/:*?"<>|]/g, '')
+        .replace(/\s+/g, '_');
+}
+
+const exportResultsBtn = document.getElementById('export-results-btn');
+if (exportResultsBtn) {
+    exportResultsBtn.addEventListener('click', () => {
+        if (players.length === 0) {
+            alert('Nessun giocatore da esportare.');
+            return;
+        }
+
+        const ranked = [...players].sort((a, b) => b.score - a.score);
+        const now = new Date();
+
+        const lines = [
+            `Risultati Eureka!`,
+            `${now.toLocaleDateString('it-IT')} ${now.toLocaleTimeString('it-IT')}`,
+        ];
+        if (currentClassName) lines.push(`Classe: ${currentClassName}`);
+        if (currentCategory) lines.push(`Categoria: ${currentCategory}`);
+        lines.push('');
+        ranked.forEach((p, i) => lines.push(`${i + 1}. ${p.name} — ${p.score} punti`));
+
+        const blob = new Blob([lines.join('\n') + '\n'], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+
+        const classLabel = sanitizeForFilename(currentClassName) || 'Eureka';
+        const dateStamp = now.toISOString().slice(0, 16).replace(/[:T]/g, '-');
+        a.download = `${classLabel}_${dateStamp}.txt`;
+
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+    });
+}
+
+// Legge righe tipo "1. Marco — 12 punti" dal file esportato in precedenza
+function parseResultsTxt(text) {
+    const lineRegex = /^\s*\d+\.\s*(.+?)\s*[—-]\s*(\d+)\s*punti\s*$/i;
+    const results = [];
+    text.split(/\r?\n/).forEach(line => {
+        const match = line.match(lineRegex);
+        if (!match) return;
+        const name = match[1].trim();
+        const score = parseInt(match[2], 10);
+        if (name && !Number.isNaN(score)) {
+            results.push({ name, score });
+        }
+    });
+    return results;
+}
+
+const importResultsBtn = document.getElementById('import-results-btn');
+const importResultsInput = document.getElementById('import-results-input');
+if (importResultsBtn && importResultsInput) {
+    importResultsBtn.addEventListener('click', () => importResultsInput.click());
+
+    importResultsInput.addEventListener('change', () => {
+        const file = importResultsInput.files[0];
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.onload = () => {
+            const imported = parseResultsTxt(String(reader.result));
+            importResultsInput.value = '';
+
+            if (imported.length === 0) {
+                alert('Nessun risultato valido trovato nel file.');
+                return;
+            }
+
+            imported.forEach(({ name, score }) => {
+                const existing = players.find(p => p.name.toUpperCase() === name.toUpperCase());
+                if (existing) {
+                    existing.score = score;
+                } else {
+                    players.push({ name, score });
+                }
+            });
+
+            if (activePlayerIndex === -1 && players.length > 0) activePlayerIndex = 0;
+
+            renderPlayers();
+            socket.emit('sync_players', players);
+            alert(`Importati ${imported.length} giocatori dalla sessione precedente.`);
+        };
+        reader.readAsText(file, 'utf-8');
+    });
+}
+
+// --- Lettere sbagliate ---
+const wrongLettersBtn = document.getElementById('wrong-letters-btn');
+const wrongLettersPanel = document.getElementById('wrong-letters-panel');
+const wrongLettersList = document.getElementById('wrong-letters-list');
+const wrongLettersCount = document.getElementById('wrong-letters-count');
+
+function getWrongLetters() {
+    return usedLetters.filter(l => !revealedLetters.has(l));
+}
+
+function renderWrongLetters() {
+    const wrong = getWrongLetters();
+
+    if (wrong.length === 0) {
+        wrongLettersList.textContent = 'Nessuna lettera sbagliata ancora.';
+        wrongLettersList.classList.add('empty');
+    } else {
+        wrongLettersList.textContent = wrong.join('  ');
+        wrongLettersList.classList.remove('empty');
+    }
+
+    wrongLettersCount.textContent = wrong.length;
+    wrongLettersCount.classList.toggle('hidden', wrong.length === 0);
+}
+
+wrongLettersBtn.addEventListener('click', () => {
+    renderWrongLetters();
+    wrongLettersPanel.classList.toggle('hidden');
+});
+
+document.addEventListener('click', (e) => {
+    if (wrongLettersPanel.classList.contains('hidden')) return;
+    if (e.target === wrongLettersBtn || wrongLettersBtn.contains(e.target)) return;
+    if (wrongLettersPanel.contains(e.target)) return;
+    wrongLettersPanel.classList.add('hidden');
+});
 
 toggleConsonantsBtn.addEventListener('click', () => {
     serverKeyboardState.consonants = !serverKeyboardState.consonants;
@@ -414,6 +563,7 @@ function handleGuess(letter) {
     if (!usedLetters.includes(letter)) {
         usedLetters.push(letter);
         broadcastUsedLetters();
+        renderWrongLetters();
     } else {
         return; // Letter already used
     }
@@ -473,6 +623,7 @@ function checkWin() {
 
 settingsBtn.addEventListener('click', () => {
     modalEl.classList.remove('hidden');
+    classInput.value = currentClassName;
     phraseInput.value = currentPhrase;
     categoryInput.value = currentCategory;
     playersInput.value = players.map(p => p.name).join(', ');
@@ -486,21 +637,27 @@ closeBtn.addEventListener('click', () => {
 saveBtn.addEventListener('click', () => {
     const newPhrase = phraseInput.value.trim().toUpperCase();
     const newCategory = categoryInput.value.trim().toUpperCase();
-    
+    const newClassName = classInput.value.trim();
+
     if (newCategory !== currentCategory) {
         currentCategory = newCategory;
     }
+    currentClassName = newClassName;
+    renderClassDisplay();
 
     if (newPhrase && newPhrase !== currentPhrase) {
         currentPhrase = newPhrase;
         revealedLetters.clear();
         usedLetters = [];
         broadcastUsedLetters();
+        renderWrongLetters();
+        wrongLettersPanel.classList.add('hidden');
         renderBoard();
         // Notify server about the new phrase
-        socket.emit('update_room_phrase', { category: currentCategory, phrase: currentPhrase });
+        socket.emit('update_room_phrase', { category: currentCategory, phrase: currentPhrase, className: currentClassName });
     } else if (newCategory !== currentCategory || currentPhrase) {
         renderBoard();
+        socket.emit('update_room_meta', { category: currentCategory, className: currentClassName });
     }
     
     const namesStr = playersInput.value.trim();

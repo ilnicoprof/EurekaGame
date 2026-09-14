@@ -5,9 +5,12 @@ Eureka! è un gioco didattico multiplayer in tempo reale, ispirato al famoso gio
 ## ✨ Funzionalità Principali
 
 - 🧑‍🏫 **Pannello Docente Completo**: L'insegnante gestisce l'intera partita dalla sua postazione (o dalla LIM). Può inserire frasi segrete, gestire le categorie e avviare il gioco.
+- 🏫 **Gestione Classe**: la classe si imposta già nella schermata iniziale di creazione partita e resta modificabile dal pannello Impostazioni, con indicatore sempre visibile accanto al titolo.
 - 📱 **Accesso Studenti Immediato**: Gli studenti entrano in partita tramite un semplice link o codice, direttamente dal browser dei loro dispositivi, senza bisogno di installare nessuna app.
-- ⏱️ **Sistema di Coda "EUREKA!"**: Quando gli studenti sono pronti a dare la soluzione completa, possono premere il pulsante "EUREKA!". Il sistema crea automaticamente una coda cronologica visibile al docente, evitando accavallamenti.
+- ⏱️ **Sistema di Coda "EUREKA!"**: Quando gli studenti sono pronti a dare la soluzione completa, possono premere il pulsante "EUREKA!". Il sistema crea automaticamente una coda cronologica visibile al docente, evitando accavallamenti. Il banner di notifica è discreto e compare sotto il tabellone, senza mai coprire la frase.
 - 🎯 **Verifica e Punteggi Automatici**: L'insegnante inserisce la soluzione fornita dall'alunno. Se è corretta, il sistema assegna in automatico i punti allo studente e svela il tabellone con animazioni e suoni celebrativi.
+- ❌ **Lettere Sbagliate a Colpo d'Occhio**: un pulsante dedicato accanto alle Impostazioni mostra in tempo reale, con tanto di badge contatore, tutte le lettere già tentate ma non presenti nella frase.
+- 📄 **Esporta/Importa Risultati**: dalla sidebar dei giocatori si esporta la classifica in un file `.txt` (nome file nel formato `Classe_Data_Ora`) e la si può reimportare in una sessione successiva per recuperare i punteggi.
 - 🖥️ **Tabellone Adattivo**: L'interfaccia grafica si adatta intelligentemente per visualizzare perfettamente anche frasi molto lunghe su un'unica schermata.
 
 ## 🛠️ Tecnologie Utilizzate

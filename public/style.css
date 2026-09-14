@@ -168,6 +168,20 @@ h1 {
     color: var(--accent-color);
 }
 
+.class-display {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #26A69A;
+    background: #e6fffa;
+    border: 2px solid #99f6e4;
+    border-radius: 10px;
+    padding: 4px 14px;
+}
+
+.class-display.hidden {
+    display: none;
+}
+
 .icon-btn {
     background: #ffffff;
     border: 2px solid #e2e8f0;
@@ -188,6 +202,81 @@ h1 {
     background: #e0f2fe;
     border-color: var(--accent-color);
     transform: rotate(90deg);
+}
+
+#wrong-letters-btn {
+    position: relative;
+}
+
+#wrong-letters-btn:hover {
+    transform: none;
+    background: #fef2f2;
+    border-color: #ef4444;
+}
+
+.wrong-letters-count {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #ef4444;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 800;
+    min-width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.wrong-letters-count.hidden {
+    display: none;
+}
+
+.wrong-letters-panel {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    background: #ffffff;
+    border: 2px solid #fca5a5;
+    border-radius: 14px;
+    padding: 16px 20px;
+    min-width: 220px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    z-index: 20;
+}
+
+.wrong-letters-panel.hidden {
+    display: none;
+}
+
+.wrong-letters-title {
+    font-size: 0.85rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ef4444;
+    margin-bottom: 8px;
+}
+
+.wrong-letters-list {
+    font-size: 1.6rem;
+    font-weight: 800;
+    font-family: monospace;
+    letter-spacing: 4px;
+    color: var(--text-primary);
+    word-break: break-all;
+}
+
+.wrong-letters-list.empty {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: normal;
+    font-family: 'Nunito', sans-serif;
 }
 
 /* Category Display */

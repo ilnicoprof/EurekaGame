@@ -594,6 +594,11 @@
             <div class="divider"></div>
 
             <div class="input-group">
+                <label>Classe</label>
+                <input type="text" id="class-input" placeholder="Es: 3A">
+            </div>
+
+            <div class="input-group">
                 <label>Categoria o Indizio <span class="hint">(opzionale)</span></label>
                 <input type="text" id="category-input" placeholder="Es: IL CORPO UMANO">
             </div>
@@ -639,6 +644,7 @@
 
     <script>
         const createBtn = document.getElementById('create-btn');
+        const classInput = document.getElementById('class-input');
         const categoryInput = document.getElementById('category-input');
         const phraseInput = document.getElementById('phrase-input');
         const errorMsg = document.getElementById('error-msg');
@@ -654,6 +660,12 @@
         createBtn.addEventListener('click', async () => {
             const phrase = phraseInput.value.trim();
             const category = categoryInput.value.trim();
+            const className = classInput.value.trim();
+
+            if (!className) {
+                showError('Inserisci la classe!');
+                return;
+            }
 
             if (!phrase) {
                 showError('Inserisci una frase da indovinare!');
@@ -667,7 +679,7 @@
                 const res = await fetch('/api/create-room', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ category, phrase })
+                    body: JSON.stringify({ category, phrase, className })
                 });
 
                 const data = await res.json();
