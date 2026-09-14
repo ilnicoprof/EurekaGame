@@ -116,6 +116,12 @@ io.on('connection', (socket) => {
 
     // Join a specific room
     socket.on('join_room', (roomCode, callback) => {
+        if (!roomCode || typeof roomCode !== 'string') {
+            if (typeof callback === 'function') {
+                callback({ error: 'Stanza non trovata' });
+            }
+            return;
+        }
         const code = roomCode.toUpperCase();
         if (!rooms[code]) {
             if (typeof callback === 'function') {
