@@ -260,55 +260,194 @@ function sanitizeForFilename(text) {
 }
 
 const exportResultsBtn = document.getElementById('export-results-btn');
-if (exportResultsBtn) {
-    exportResultsBtn.addEventListener('click', () => {
-        if (players.length === 0) {
-            alert('Nessun giocatore da esportare.');
-            return;
-        }
+const winDownloadScoresBtn = document.getElementById('win-download-scores-btn');
+const clearGameBtn = document.getElementById('clear-game-btn');
+const winClearSessionBtn = document.getElementById('win-clear-session-btn');
 
+async function downloadResultsAndLeaderboard() {
+    if (players.length === 0 && !currentClassName) {
+        showToast('Nessun dato da scaricare.', 'error');
+        return;
+    }
+
+    const now = new Date();
+    const dateFormatted = `${now.toLocaleDateString('it-IT')} ${now.toLocaleTimeString('it-IT')}`;
+
+    const lines = [
+        '========================================',
+        '        RISULTATI PARTITA EUREKA!       ',
+        '========================================',
+        `Data e Ora:  ${dateFormatted}`,
+        `Classe:      ${currentClassName || 'Non specificata'}`,
+        `Categoria:   ${currentCategory || 'Generale'}`,
+        `Frase:       ${currentPhrase || '-'}`,
+        '----------------------------------------',
+        'RISULTATI MANCHE CORRENTE:',
+    ];
+
+    if (players.length === 0) {
+        lines.push('  (Nessun giocatore o squadra)');
+    } else {
         const ranked = [...players].sort((a, b) => b.score - a.score);
-        const now = new Date();
+        ranked.forEach((p, i) => {
+            let label = `  ${i + 1}. ${p.name} — ${p.score} punti`;
+            if (p.isTeam && Array.isArray(p.members) && p.members.length > 0) {
+                label += ` (Componenti: ${p.members.join(', ')})`;
+            }
+            lines.push(label);
+        });
+    }
 
-        const lines = [
-            `Risultati Eureka!`,
-            `${now.toLocaleDateString('it-IT')} ${now.toLocaleTimeString('it-IT')}`,
-        ];
-        if (currentClassName) lines.push(`Classe: ${currentClassName}`);
-        if (currentCategory) lines.push(`Categoria: ${currentCategory}`);
-        lines.push('');
-        ranked.forEach((p, i) => lines.push(`${i + 1}. ${p.name} — ${p.score} punti`));
+    // Prova a recuperare la classifica storica generale dal server
+    if (currentClassName) {
+        try {
+            const res = await fetch('/api/classes');
+            if (res.ok) {
+                const allClasses = await res.json();
+                const cls = allClasses[currentClassName];
+                if (cls && Array.isArray(cls.students) && cls.students.length > 0) {
+                    lines.push('');
+                    lines.push('----------------------------------------');
+                    lines.push(`CLASSIFICA GENERALE CLASSE ${currentClassName}:`);
+                    const sortedClass = [...cls.students].sort((a, b) => (b.score || 0) - (a.score || 0));
+                    sortedClass.forEach((s, idx) => {
+                        lines.push(`  ${idx + 1}. ${s.name} — ${s.score || 0} punti`);
+                    });
+                }
+            }
+        } catch(e) {}
+    }
 
-        const blob = new Blob([lines.join('\n') + '\n'], { type: 'text/plain;charset=utf-8' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
+    lines.push('');
+    lines.push('========================================');
+    lines.push('Creato con Eureka! — https://ilnicoprof.it');
+    lines.push('========================================');
 
-        const classLabel = sanitizeForFilename(currentClassName) || 'Eureka';
-        const dateStamp = now.toISOString().slice(0, 16).replace(/[:T]/g, '-');
-        a.download = `${classLabel}_${dateStamp}.txt`;
+    const blob = new Blob([lines.join('\n') + '\n'], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
 
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        URL.revokeObjectURL(url);
-    });
+    const classLabel = sanitizeForFilename(currentClassName) || 'Eureka';
+    const dateStamp = now.toISOString().slice(0, 10);
+    a.download = `Classifica_${classLabel}_${dateStamp}.txt`;
+
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+
+    showToast('Classifica e punteggi scaricati!', 'success');
 }
 
-// Legge righe tipo "1. Marco — 12 punti" dal file esportato in precedenza
-function parseResultsTxt(text) {
-    const lineRegex = /^\s*\d+\.\s*(.+?)\s*[—-]\s*(\d+)\s*punti\s*$/i;
-    const results = [];
-    text.split(/\r?\n/).forEach(line => {
-        const match = line.match(lineRegex);
-        if (!match) return;
-        const name = match[1].trim();
-        const score = parseInt(match[2], 10);
-        if (name && !Number.isNaN(score)) {
-            results.push({ name, score });
+async function clearSessionAndEndGame() {
+    if (!confirm('Sei sicuro di voler terminare la sessione e svuotare i dati della partita?')) {
+        return;
+    }
+
+    // Offri il download se ci sono punti o giocatori
+    if (players.some(p => p.score > 0)) {
+        if (confirm('Vuoi scaricare la classifica e i punteggi prima di svuotare?')) {
+            await downloadResultsAndLeaderboard();
+            await new Promise(r => setTimeout(r, 600));
         }
-    });
-    return results;
+    }
+
+    // Svuota completamente l'archivio classi sul server per privacy
+    try {
+        await fetch('/api/classes/clear-all', { method: 'POST' });
+    } catch (e) {}
+
+    // Azzera i giocatori locali e notifica socket
+    players.forEach(p => p.score = 0);
+    renderPlayers();
+    socket.emit('sync_players', players);
+
+    showToast('Dati svuotati! Reindirizzamento...', 'info');
+    setTimeout(() => {
+        window.location.href = '/';
+    }, 1200);
+}
+
+if (exportResultsBtn) {
+    exportResultsBtn.addEventListener('click', downloadResultsAndLeaderboard);
+}
+if (winDownloadScoresBtn) {
+    winDownloadScoresBtn.addEventListener('click', downloadResultsAndLeaderboard);
+}
+if (clearGameBtn) {
+    clearGameBtn.addEventListener('click', clearSessionAndEndGame);
+}
+if (winClearSessionBtn) {
+    winClearSessionBtn.addEventListener('click', clearSessionAndEndGame);
+}
+
+// Legge file esportato da Eureka (con classe, categoria e alunni/squadre)
+function parseResultsTxt(text) {
+    if (!text || typeof text !== 'string') return { className: '', category: '', students: [] };
+
+    let className = '';
+    let category = '';
+    const studentsMap = new Map();
+    const lines = text.split(/\r?\n/);
+    let inGeneralLeaderboard = false;
+
+    for (let rawLine of lines) {
+        const line = rawLine.trim();
+        if (!line) continue;
+
+        const classMatch = line.match(/^Classe:\s*(.+)$/i);
+        if (classMatch && !className) {
+            className = classMatch[1].trim().toUpperCase();
+            continue;
+        }
+
+        const catMatch = line.match(/^Categoria:\s*(.+)$/i);
+        if (catMatch && !category && catMatch[1].trim().toUpperCase() !== 'GENERALE') {
+            category = catMatch[1].trim().toUpperCase();
+            continue;
+        }
+
+        if (line.toUpperCase().includes('CLASSIFICA GENERALE')) {
+            inGeneralLeaderboard = true;
+            continue;
+        }
+
+        const rankedMatch = line.match(/^\s*\d+\.\s*(.+?)\s*[—-]\s*(\d+)\s*punti/i);
+        if (rankedMatch) {
+            let name = rankedMatch[1].trim();
+            const score = parseInt(rankedMatch[2], 10) || 0;
+
+            const compMatch = line.match(/\(Componenti:\s*(.+?)\)/i);
+            if (compMatch && !inGeneralLeaderboard) {
+                const members = compMatch[1].split(',').map(m => m.trim()).filter(Boolean);
+                const quota = members.length > 0 ? Math.round(score / members.length) : score;
+                members.forEach(m => {
+                    const key = m.toUpperCase();
+                    if (!studentsMap.has(key)) {
+                        studentsMap.set(key, { name: m, score: quota });
+                    }
+                });
+            } else if (!line.includes('(Componenti:')) {
+                studentsMap.set(name.toUpperCase(), { name, score });
+            }
+            continue;
+        }
+
+        const simpleMatch = line.match(/^([A-Za-zÀ-ÿ0-9\s]+?)\s*[,—\-:]\s*(\d+)$/);
+        if (simpleMatch && !line.startsWith('Data') && !line.startsWith('Classe') && !line.startsWith('Categoria') && !line.startsWith('Frase') && !line.startsWith('=')) {
+            const name = simpleMatch[1].trim();
+            const score = parseInt(simpleMatch[2], 10) || 0;
+            studentsMap.set(name.toUpperCase(), { name, score });
+            continue;
+        }
+    }
+
+    return {
+        className,
+        category,
+        students: Array.from(studentsMap.values())
+    };
 }
 
 const importResultsBtn = document.getElementById('import-results-btn');
@@ -316,26 +455,46 @@ const importResultsInput = document.getElementById('import-results-input');
 if (importResultsBtn && importResultsInput) {
     importResultsBtn.addEventListener('click', () => importResultsInput.click());
 
-    importResultsInput.addEventListener('change', () => {
+    importResultsInput.addEventListener('change', async () => {
         const file = importResultsInput.files[0];
         if (!file) return;
 
         const reader = new FileReader();
-        reader.onload = () => {
-            const imported = parseResultsTxt(String(reader.result));
+        reader.onload = async () => {
+            const parsed = parseResultsTxt(String(reader.result));
             importResultsInput.value = '';
 
-            if (imported.length === 0) {
-                alert('Nessun risultato valido trovato nel file.');
+            if (parsed.students.length === 0) {
+                showToast('Nessun alunno valido trovato nel file TXT.', 'error');
                 return;
             }
 
-            imported.forEach(({ name, score }) => {
+            if (parsed.className && !currentClassName) {
+                currentClassName = parsed.className;
+                renderClassDisplay();
+            }
+
+            const targetClass = currentClassName || parsed.className;
+            if (targetClass) {
+                try {
+                    await fetch('/api/classes', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            name: targetClass,
+                            students: parsed.students,
+                            replace: true
+                        })
+                    });
+                } catch(e) {}
+            }
+
+            parsed.students.forEach(({ name, score }) => {
                 const existing = players.find(p => p.name.toUpperCase() === name.toUpperCase());
                 if (existing) {
                     existing.score = score;
                 } else {
-                    players.push({ name, score });
+                    players.push({ name, score, isTeam: false, members: [] });
                 }
             });
 
@@ -343,7 +502,7 @@ if (importResultsBtn && importResultsInput) {
 
             renderPlayers();
             socket.emit('sync_players', players);
-            alert(`Importati ${imported.length} giocatori dalla sessione precedente.`);
+            showToast(`Importati ${parsed.students.length} alunni e punteggi dal file TXT!`, 'success');
         };
         reader.readAsText(file, 'utf-8');
     });
@@ -499,6 +658,14 @@ function renderPlayers() {
             }
         });
 
+        // Tag Squadra se il giocatore è una squadra
+        if (player.isTeam || (player.members && player.members.length > 0)) {
+            const teamBadge = document.createElement('div');
+            teamBadge.className = 'team-badge-tag';
+            teamBadge.textContent = '👥 SQUADRA';
+            card.appendChild(teamBadge);
+        }
+
         const infoRow = document.createElement('div');
         infoRow.className = 'player-info';
         
@@ -512,6 +679,20 @@ function renderPlayers() {
 
         infoRow.appendChild(nameEl);
         infoRow.appendChild(scoreEl);
+        card.appendChild(infoRow);
+
+        // Se ha componenti (membri della squadra), mostra i tag colorati
+        if (player.members && player.members.length > 0) {
+            const chipsDiv = document.createElement('div');
+            chipsDiv.className = 'team-members-chips';
+            player.members.forEach(m => {
+                const chip = document.createElement('span');
+                chip.className = 'team-member-chip';
+                chip.textContent = `👤 ${m}`;
+                chipsDiv.appendChild(chip);
+            });
+            card.appendChild(chipsDiv);
+        }
 
         const controlsRow = document.createElement('div');
         controlsRow.className = 'score-controls';
@@ -550,7 +731,6 @@ function renderPlayers() {
         controlsRow.appendChild(plusBtn);
         controlsRow.appendChild(plus5Btn);
 
-        card.appendChild(infoRow);
         card.appendChild(controlsRow);
         
         playersListEl.appendChild(card);
@@ -882,3 +1062,448 @@ if (eurekaSolutionInput) {
 
 renderBoard();
 renderPlayers();
+
+
+// ==========================================================================
+// TOAST NOTIFICATIONS
+// ==========================================================================
+function showToast(msg, type = 'info') {
+    const container = document.getElementById('toast-container');
+    if (!container) return;
+    const toast = document.createElement('div');
+    toast.className = `toast-notice ${type}`;
+    toast.textContent = msg;
+    container.appendChild(toast);
+    setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(15px)';
+        setTimeout(() => toast.remove(), 300);
+    }, 2600);
+}
+
+// ==========================================================================
+// 1. REGISTRA IN CLASSIFICA (Fine Manche)
+// ==========================================================================
+const registerScoresBtn = document.getElementById('register-scores-btn');
+const modalRegisterScores = document.getElementById('modal-register-scores');
+const closeRegisterScoresBtn = document.getElementById('close-register-scores-btn');
+const cancelRegisterScoresBtn = document.getElementById('cancel-register-scores-btn');
+const confirmRegisterScoresBtn = document.getElementById('confirm-register-scores-btn');
+const registerClassName = document.getElementById('register-class-name');
+const registerTeamsContainer = document.getElementById('register-teams-container');
+const registerResetRoundCheck = document.getElementById('register-reset-round-check');
+
+if (registerScoresBtn) {
+    registerScoresBtn.addEventListener('click', () => {
+        if (!currentClassName) {
+            showToast('Nessuna classe associata a questa partita!', 'error');
+            return;
+        }
+        if (players.length === 0) {
+            showToast('Nessun giocatore o squadra presente.', 'error');
+            return;
+        }
+
+        registerClassName.textContent = currentClassName;
+        registerTeamsContainer.innerHTML = '';
+
+        players.forEach((player, pIdx) => {
+            const card = document.createElement('div');
+            card.className = 'team-card-editable';
+            card.dataset.playerIdx = pIdx;
+
+            const isTeam = player.isTeam || (player.members && player.members.length > 0);
+            const members = Array.isArray(player.members) && player.members.length > 0 ? player.members : [player.name];
+            const memberCount = members.length;
+            const quota = memberCount > 0 ? Math.round(player.score / memberCount) : player.score;
+
+            const header = document.createElement('div');
+            header.style.display = 'flex';
+            header.style.justifyContent = 'space-between';
+            header.style.alignItems = 'center';
+
+            header.innerHTML = `
+                <div>
+                    <span style="font-weight: 800; font-size: 1.15rem; color: var(--accent-color);">${player.name}</span>
+                    ${isTeam ? '<span class="team-badge-tag" style="margin-left: 8px;">👥 Squadra</span>' : ''}
+                </div>
+                <div style="font-size: 1.25rem; font-weight: 800; color: #EF7D00;">
+                    ${player.score} punti manche
+                </div>
+            `;
+            card.appendChild(header);
+
+            if (isTeam && player.members && player.members.length > 0) {
+                const chipsDiv = document.createElement('div');
+                chipsDiv.className = 'team-members-chips';
+                player.members.forEach(m => {
+                    const chip = document.createElement('span');
+                    chip.className = 'team-member-chip';
+                    chip.textContent = `👤 ${m}`;
+                    chipsDiv.appendChild(chip);
+                });
+                card.appendChild(chipsDiv);
+            }
+
+            const quotaRow = document.createElement('div');
+            quotaRow.style.display = 'flex';
+            quotaRow.style.alignItems = 'center';
+            quotaRow.style.gap = '10px';
+            quotaRow.style.marginTop = '10px';
+            quotaRow.style.background = '#f8fafc';
+            quotaRow.style.padding = '8px 14px';
+            quotaRow.style.borderRadius = '8px';
+            quotaRow.style.border = '1px solid #e2e8f0';
+
+            quotaRow.innerHTML = `
+                <span style="font-weight: 700; font-size: 0.95rem; color: var(--text-secondary);">
+                    Quota calcolata per ciascun alunno (${player.score} / ${memberCount}):
+                </span>
+                <input type="number" class="score-edit-input team-quota-input" value="${quota}" min="0" style="background: #ffffff; border: 1.5px solid #cbd5e1; font-size: 1.05rem;">
+                <span style="font-weight: 800; color: var(--accent-color);">punti</span>
+            `;
+            card.appendChild(quotaRow);
+
+            registerTeamsContainer.appendChild(card);
+        });
+
+        modalRegisterScores.classList.remove('hidden');
+    });
+}
+
+function closeRegisterModal() {
+    if (modalRegisterScores) modalRegisterScores.classList.add('hidden');
+}
+
+if (closeRegisterScoresBtn) closeRegisterScoresBtn.addEventListener('click', closeRegisterModal);
+if (cancelRegisterScoresBtn) cancelRegisterScoresBtn.addEventListener('click', closeRegisterModal);
+
+if (confirmRegisterScoresBtn) {
+    confirmRegisterScoresBtn.addEventListener('click', async () => {
+        if (!currentClassName) return;
+
+        const teamCards = registerTeamsContainer.querySelectorAll('.team-card-editable');
+        const teamsPayload = [];
+
+        teamCards.forEach(card => {
+            const pIdx = parseInt(card.dataset.playerIdx, 10);
+            const player = players[pIdx];
+            if (!player) return;
+
+            const quotaInput = card.querySelector('.team-quota-input');
+            const customQuota = quotaInput ? (parseInt(quotaInput.value, 10) || 0) : 0;
+            const members = Array.isArray(player.members) && player.members.length > 0 ? player.members : [player.name];
+            const adjustedScore = customQuota * members.length;
+
+            teamsPayload.push({
+                name: player.name,
+                score: adjustedScore,
+                members: members
+            });
+        });
+
+        const resetRound = registerResetRoundCheck.checked;
+
+        confirmRegisterScoresBtn.disabled = true;
+        confirmRegisterScoresBtn.textContent = '⏳ Salvataggio...';
+
+        try {
+            const res = await fetch(`/api/classes/${encodeURIComponent(currentClassName)}/apply-team-scores`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    teams: teamsPayload,
+                    roundReset: resetRound
+                })
+            });
+
+            if (res.ok) {
+                showToast(`Punti accreditati alla classe ${currentClassName}!`, 'success');
+                if (resetRound) {
+                    players.forEach(p => p.score = 0);
+                    renderPlayers();
+                    socket.emit('sync_players', players);
+                }
+                closeRegisterModal();
+            } else {
+                const data = await res.json();
+                showToast(data.error || 'Errore salvataggio punteggi', 'error');
+            }
+        } catch (e) {
+            showToast('Errore di connessione', 'error');
+        } finally {
+            confirmRegisterScoresBtn.disabled = false;
+            confirmRegisterScoresBtn.textContent = '✅ Accredita Punti';
+        }
+    });
+}
+
+// ==========================================================================
+// 2. CLASSIFICA ALUNNI DURANTE LA PARTITA
+// ==========================================================================
+const classLeaderboardBtn = document.getElementById('class-leaderboard-btn');
+const modalClassLeaderboard = document.getElementById('modal-class-leaderboard');
+const closeGameLeaderboardBtn = document.getElementById('close-game-leaderboard-btn');
+const gameLeaderboardClassName = document.getElementById('game-leaderboard-class-name');
+const gameLeaderboardStudentsCount = document.getElementById('game-leaderboard-students-count');
+const gameLeaderboardTbody = document.getElementById('game-leaderboard-tbody');
+const btnSaveGameLeaderboard = document.getElementById('btn-save-game-leaderboard');
+
+let gameLeaderboardStudents = [];
+
+async function loadAndRenderGameLeaderboard() {
+    if (!currentClassName) {
+        showToast('Nessuna classe associata alla partita!', 'error');
+        return;
+    }
+
+    try {
+        const res = await fetch('/api/classes');
+        if (res.ok) {
+            const allClasses = await res.json();
+            const target = allClasses[currentClassName];
+            gameLeaderboardClassName.textContent = `Classe ${currentClassName}`;
+            gameLeaderboardStudents = target && Array.isArray(target.students) ? [...target.students] : [];
+            renderGameLeaderboardTable();
+            modalClassLeaderboard.classList.remove('hidden');
+        }
+    } catch (e) {
+        showToast('Errore caricamento classifica', 'error');
+    }
+}
+
+function renderGameLeaderboardTable() {
+    gameLeaderboardStudentsCount.textContent = `${gameLeaderboardStudents.length} alunni`;
+    const sorted = [...gameLeaderboardStudents].sort((a, b) => (b.score || 0) - (a.score || 0));
+
+    gameLeaderboardTbody.innerHTML = '';
+    if (sorted.length === 0) {
+        gameLeaderboardTbody.innerHTML = `<tr><td colspan="3" style="text-align: center; color: var(--text-secondary); padding: 25px;">Nessun alunno trovato.</td></tr>`;
+        return;
+    }
+
+    sorted.forEach((student, index) => {
+        const tr = document.createElement('tr');
+
+        // Rank con medaglie
+        const tdRank = document.createElement('td');
+        tdRank.style.textAlign = 'center';
+        const rankPill = document.createElement('span');
+        rankPill.className = 'rank-pill';
+        if (index === 0) { rankPill.classList.add('gold'); rankPill.innerHTML = '🥇'; }
+        else if (index === 1) { rankPill.classList.add('silver'); rankPill.innerHTML = '🥈'; }
+        else if (index === 2) { rankPill.classList.add('bronze'); rankPill.innerHTML = '🥉'; }
+        else { rankPill.textContent = index + 1; }
+        tdRank.appendChild(rankPill);
+
+        // Name
+        const tdName = document.createElement('td');
+        const nameInput = document.createElement('input');
+        nameInput.className = 'student-name-edit';
+        nameInput.value = student.name;
+        nameInput.addEventListener('change', (e) => {
+            student.name = e.target.value.trim();
+        });
+        tdName.appendChild(nameInput);
+
+        // Score with +1/-1
+        const tdScore = document.createElement('td');
+        tdScore.style.textAlign = 'center';
+        const scoreBox = document.createElement('div');
+        scoreBox.style.display = 'inline-flex';
+        scoreBox.style.alignItems = 'center';
+        scoreBox.style.gap = '4px';
+
+        const minusBtn = document.createElement('button');
+        minusBtn.type = 'button';
+        minusBtn.className = 'score-btn minus';
+        minusBtn.style.padding = '2px 8px';
+        minusBtn.style.fontSize = '0.9rem';
+        minusBtn.textContent = '-1';
+        minusBtn.addEventListener('click', () => {
+            student.score = Math.max(0, (student.score || 0) - 1);
+            scoreInput.value = student.score;
+        });
+
+        const scoreInput = document.createElement('input');
+        scoreInput.type = 'number';
+        scoreInput.className = 'score-edit-input';
+        scoreInput.value = student.score || 0;
+        scoreInput.addEventListener('change', (e) => {
+            student.score = parseInt(e.target.value, 10) || 0;
+        });
+
+        const plusBtn = document.createElement('button');
+        plusBtn.type = 'button';
+        plusBtn.className = 'score-btn plus';
+        plusBtn.style.padding = '2px 8px';
+        plusBtn.style.fontSize = '0.9rem';
+        plusBtn.textContent = '+1';
+        plusBtn.addEventListener('click', () => {
+            student.score = (student.score || 0) + 1;
+            scoreInput.value = student.score;
+        });
+
+        scoreBox.appendChild(minusBtn);
+        scoreBox.appendChild(scoreInput);
+        scoreBox.appendChild(plusBtn);
+        tdScore.appendChild(scoreBox);
+
+        tr.appendChild(tdRank);
+        tr.appendChild(tdName);
+        tr.appendChild(tdScore);
+        gameLeaderboardTbody.appendChild(tr);
+    });
+}
+
+if (classLeaderboardBtn) {
+    classLeaderboardBtn.addEventListener('click', loadAndRenderGameLeaderboard);
+}
+
+if (closeGameLeaderboardBtn) {
+    closeGameLeaderboardBtn.addEventListener('click', () => {
+        modalClassLeaderboard.classList.add('hidden');
+    });
+}
+
+if (btnSaveGameLeaderboard) {
+    btnSaveGameLeaderboard.addEventListener('click', async () => {
+        if (!currentClassName) return;
+
+        try {
+            const res = await fetch(`/api/classes/${encodeURIComponent(currentClassName)}/students`, {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ students: gameLeaderboardStudents })
+            });
+
+            if (res.ok) {
+                showToast('Classifica aggiornata con successo!', 'success');
+                modalClassLeaderboard.classList.add('hidden');
+            } else {
+                showToast('Errore nel salvataggio della classifica', 'error');
+            }
+        } catch (e) {
+            showToast('Errore di connessione', 'error');
+        }
+    });
+}
+
+// ==========================================================================
+// 3. DATABASE FRASI NELLA BARRA IN ALTO (Durante la Partita)
+// ==========================================================================
+const phrasesNavBtn = document.getElementById('phrases-nav-btn');
+const modalPhrasesGame = document.getElementById('modal-phrases-game');
+const closePhrasesGameBtn = document.getElementById('close-phrases-game-btn');
+const gamePhrasesSearch = document.getElementById('game-phrases-search');
+const gamePhrasesCatFilter = document.getElementById('game-phrases-cat-filter');
+const gamePhrasesList = document.getElementById('game-phrases-list');
+
+let gamePhrasesData = [];
+
+async function openGamePhrasesModal() {
+    try {
+        const res = await fetch('/api/phrases');
+        if (res.ok) {
+            gamePhrasesData = await res.json();
+            populateGamePhrasesCatFilter();
+            renderGamePhrasesList();
+            modalPhrasesGame.classList.remove('hidden');
+        }
+    } catch (e) {
+        showToast('Errore caricamento database frasi', 'error');
+    }
+}
+
+function populateGamePhrasesCatFilter() {
+    const cats = [...new Set(gamePhrasesData.map(p => (p.category || 'GENERALE').toUpperCase()))].sort();
+    gamePhrasesCatFilter.innerHTML = '<option value="">Tutte le Categorie</option>';
+    cats.forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c;
+        opt.textContent = c;
+        gamePhrasesCatFilter.appendChild(opt);
+    });
+}
+
+function renderGamePhrasesList() {
+    const query = (gamePhrasesSearch.value || '').trim().toUpperCase();
+    const cat = (gamePhrasesCatFilter.value || '').trim().toUpperCase();
+
+    const filtered = gamePhrasesData.filter(p => {
+        const matchQ = !query || p.phrase.toUpperCase().includes(query) || (p.category && p.category.toUpperCase().includes(query));
+        const matchC = !cat || (p.category && p.category.toUpperCase() === cat);
+        return matchQ && matchC;
+    });
+
+    gamePhrasesList.innerHTML = '';
+    if (filtered.length === 0) {
+        gamePhrasesList.innerHTML = `<p style="text-align: center; color: var(--text-secondary); padding: 25px;">Nessuna frase trovata.</p>`;
+        return;
+    }
+
+    filtered.forEach(p => {
+        const item = document.createElement('div');
+        item.className = 'phrase-item-card';
+
+        const left = document.createElement('div');
+        left.style.display = 'flex';
+        left.style.flexDirection = 'column';
+        left.style.gap = '4px';
+        left.style.flex = '1';
+
+        const badge = document.createElement('span');
+        badge.className = 'phrase-badge';
+        badge.textContent = p.category || 'GENERALE';
+
+        const text = document.createElement('div');
+        text.className = 'phrase-text';
+        text.textContent = p.phrase;
+
+        left.appendChild(badge);
+        left.appendChild(text);
+
+        const useBtn = document.createElement('button');
+        useBtn.className = 'primary-btn btn-compact';
+        useBtn.textContent = '✓ Usa Frase';
+        useBtn.addEventListener('click', () => {
+            currentPhrase = p.phrase;
+            currentCategory = p.category || '';
+            revealedLetters.clear();
+            usedLetters = [];
+            broadcastUsedLetters();
+            renderWrongLetters();
+            if (wrongLettersPanel) wrongLettersPanel.classList.add('hidden');
+            renderBoard();
+
+            socket.emit('update_room_phrase', {
+                category: currentCategory,
+                phrase: currentPhrase,
+                className: currentClassName
+            });
+
+            modalPhrasesGame.classList.add('hidden');
+            showToast('Nuova frase applicata al gioco!', 'success');
+        });
+
+        item.appendChild(left);
+        item.appendChild(useBtn);
+        gamePhrasesList.appendChild(item);
+    });
+}
+
+if (phrasesNavBtn) phrasesNavBtn.addEventListener('click', openGamePhrasesModal);
+if (closePhrasesGameBtn) closePhrasesGameBtn.addEventListener('click', () => modalPhrasesGame.classList.add('hidden'));
+if (gamePhrasesSearch) gamePhrasesSearch.addEventListener('input', renderGamePhrasesList);
+if (gamePhrasesCatFilter) gamePhrasesCatFilter.addEventListener('change', renderGamePhrasesList);
+
+// Chiudi modali cliccando all'esterno
+[modalRegisterScores, modalClassLeaderboard, modalPhrasesGame].forEach(modal => {
+    if (modal) {
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+            }
+        });
+    }
+});

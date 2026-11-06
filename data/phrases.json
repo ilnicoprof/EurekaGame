@@ -1,0 +1,4088 @@
+[
+  {
+    "id": "geo01",
+    "category": "GEOMETRIA",
+    "topic": "Poligoni e Quadrilateri",
+    "phrase": "IL QUADRATO È UN POLIGONO REGOLARE CON QUATTRO LATI UGUALI"
+  },
+  {
+    "id": "geo02",
+    "category": "GEOMETRIA",
+    "topic": "Poligoni e Quadrilateri",
+    "phrase": "IL RETTANGOLO HA I LATI OPPOSTI PARALLELI E CONGRUENTI"
+  },
+  {
+    "id": "geo03",
+    "category": "GEOMETRIA",
+    "topic": "Poligoni e Quadrilateri",
+    "phrase": "IL ROMBO HA QUATTRO LATI UGUALI E LE DIAGONALI PERPENDICOLARI"
+  },
+  {
+    "id": "geo04",
+    "category": "GEOMETRIA",
+    "topic": "Poligoni e Quadrilateri",
+    "phrase": "IL TRAPEZIO HA DUE BASI PARALLELE CHIAMATE MAGGIORE E MINORE"
+  },
+  {
+    "id": "geo05",
+    "category": "GEOMETRIA",
+    "topic": "Triangoli e Teoremi",
+    "phrase": "IL TRIANGOLO RETTANGOLO HA UN ANGOLO RETTO DI NOVANTA GRADI"
+  },
+  {
+    "id": "geo06",
+    "category": "GEOMETRIA",
+    "topic": "Triangoli e Teoremi",
+    "phrase": "LA SOMMA DEGLI ANGOLI INTERNI DI UN TRIANGOLO È CENTOTTANTA GRADI"
+  },
+  {
+    "id": "geo07",
+    "category": "GEOMETRIA",
+    "topic": "Triangoli e Teoremi",
+    "phrase": "IL TEOREMA DI PITAGORA SI APPLICA AI TRIANGOLI RETTANGOLI"
+  },
+  {
+    "id": "geo08",
+    "category": "GEOMETRIA",
+    "topic": "Triangoli e Teoremi",
+    "phrase": "IL TRIANGOLO EQUILATERO HA TRE LATI E TRE ANGOLI UGUALI"
+  },
+  {
+    "id": "geo09",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "LA CIRCONFERENZA È IL CONTORNO DI UN CERCHIO"
+  },
+  {
+    "id": "geo10",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "IL RAGGIO È IL SEGMENTO CHE UNISCE IL CENTRO ALLA CIRCONFERENZA"
+  },
+  {
+    "id": "geo11",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "IL DIAMETRO È IL DOPPIO DELLA MISURA DEL RAGGIO"
+  },
+  {
+    "id": "geo12",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "PI GRECO RAPPRESENTA IL RAPPORTO TRA CIRCONFERENZA E DIAMETRO"
+  },
+  {
+    "id": "geo13",
+    "category": "GEOMETRIA",
+    "topic": "Solidi Geometrici",
+    "phrase": "IL CUBO HA SEI FACCE QUADRATE E DODICI SPIGOLI UGUALI"
+  },
+  {
+    "id": "geo14",
+    "category": "GEOMETRIA",
+    "topic": "Solidi Geometrici",
+    "phrase": "LA PIRAMIDE HA UNA BASE POLIGONALE E FACCE LATERALI TRIANGOLARI"
+  },
+  {
+    "id": "geo15",
+    "category": "GEOMETRIA",
+    "topic": "Solidi Geometrici",
+    "phrase": "IL CILINDRO È UN SOLIDO DI ROTAZIONE CON DUE BASI CIRCOLARI"
+  },
+  {
+    "id": "sci01",
+    "category": "SCIENZE",
+    "topic": "Biologia e Cellula",
+    "phrase": "LA CELLULA È LA PIÙ PICCOLA UNITÀ FONDAMENTALE DEI VIVENTI"
+  },
+  {
+    "id": "sci02",
+    "category": "SCIENZE",
+    "topic": "Biologia e Cellula",
+    "phrase": "IL NUCLEO CELLULARE CUSTODISCE IL CODICE GENETICO DEL DNA"
+  },
+  {
+    "id": "sci03",
+    "category": "SCIENZE",
+    "topic": "Biologia e Cellula",
+    "phrase": "I MITOCONDRI SONO LE CENTRALI ENERGETICHE DELLA CELLULA"
+  },
+  {
+    "id": "sci04",
+    "category": "SCIENZE",
+    "topic": "Botanica e Fotosintesi",
+    "phrase": "LA FOTOSINTESI CLOROFILLIANA PRODUCE GLUCOSIO E OSSIGENO"
+  },
+  {
+    "id": "sci05",
+    "category": "SCIENZE",
+    "topic": "Botanica e Fotosintesi",
+    "phrase": "LA CLOROFILLA È IL PIGMENTO VERDE CONTENUTO NEI CLOROPLASTI"
+  },
+  {
+    "id": "sci06",
+    "category": "SCIENZE",
+    "topic": "Botanica e Fotosintesi",
+    "phrase": "LE PIANTE ASSORBONO ANIDRIDE CARBONICA ED EMETTONO OSSIGENO"
+  },
+  {
+    "id": "sci07",
+    "category": "SCIENZE",
+    "topic": "Corpo Umano e Anatomia",
+    "phrase": "IL CUORE È UN MUSCOLO INVOLONTARIO CHE POMPA IL SANGUE"
+  },
+  {
+    "id": "sci08",
+    "category": "SCIENZE",
+    "topic": "Corpo Umano e Anatomia",
+    "phrase": "I POLMONI SONO GLI ORGANI PRINCIPALI DELL APPARATO RESPIRATORIO"
+  },
+  {
+    "id": "sci09",
+    "category": "SCIENZE",
+    "topic": "Corpo Umano e Anatomia",
+    "phrase": "I GLOBULI ROSSI TRASPORTANO L OSSIGENO A TUTTE LE CELLULE"
+  },
+  {
+    "id": "sci10",
+    "category": "SCIENZE",
+    "topic": "Corpo Umano e Anatomia",
+    "phrase": "LO SCHELETRO UMANO È FORMATO DA PIÙ DI DUECENTO OSSA"
+  },
+  {
+    "id": "sci11",
+    "category": "SCIENZE",
+    "topic": "Astronomia e Sistema Solare",
+    "phrase": "IL SISTEMA SOLARE È FORMATO DA OTTO PIANETI PRINCIPALI"
+  },
+  {
+    "id": "sci12",
+    "category": "SCIENZE",
+    "topic": "Astronomia e Sistema Solare",
+    "phrase": "IL SOLE È UNA STELLA CHE IRRAGGIA LUCE E CALORE NELLO SPAZIO"
+  },
+  {
+    "id": "sci13",
+    "category": "SCIENZE",
+    "topic": "Astronomia e Sistema Solare",
+    "phrase": "LA LUNA È L UNICO SATELLITE NATURALE DEL PIANETA TERRA"
+  },
+  {
+    "id": "ari01",
+    "category": "ARITMETICA",
+    "topic": "Operazioni e Proprietà",
+    "phrase": "LA DIVISIONE È L OPERAZIONE INVERSA DELLA MOLTIPLICAZIONE"
+  },
+  {
+    "id": "ari02",
+    "category": "ARITMETICA",
+    "topic": "Operazioni e Proprietà",
+    "phrase": "LA PROPRIETÀ COMMUTATIVA AFFERMA CHE L ORDINE DEI FATTORI NON CAMBIA IL PRODOTTO"
+  },
+  {
+    "id": "ari03",
+    "category": "ARITMETICA",
+    "topic": "Operazioni e Proprietà",
+    "phrase": "LO ZERO È L ELEMENTO NEUTRO PER L ADDIZIONE"
+  },
+  {
+    "id": "ari04",
+    "category": "ARITMETICA",
+    "topic": "Numeri Primi e Divisibilità",
+    "phrase": "I NUMERI PRIMI SONO DIVISIBILI SOLO PER UNO E PER SE STESSI"
+  },
+  {
+    "id": "ari05",
+    "category": "ARITMETICA",
+    "topic": "Numeri Primi e Divisibilità",
+    "phrase": "IL CRITERIO DI DIVISIBILITÀ PER DUE RICHIEDE UN NUMERO PARI"
+  },
+  {
+    "id": "ari06",
+    "category": "ARITMETICA",
+    "topic": "Numeri Primi e Divisibilità",
+    "phrase": "IL MINIMO COMUNE MULTIPLO TRA DUE O PIÙ NUMERI NATURALI"
+  },
+  {
+    "id": "ari07",
+    "category": "ARITMETICA",
+    "topic": "Numeri Primi e Divisibilità",
+    "phrase": "IL MASSIMO COMUNE DIVISORE È IL PIÙ GRANDE DIVISORE CONDIVISO"
+  },
+  {
+    "id": "ari08",
+    "category": "ARITMETICA",
+    "topic": "Frazioni e Percentuali",
+    "phrase": "LA FRAZIONE RAPPRESENTA UNA PARTE DI UN INTERO DIVISO IN PARTI UGUALI"
+  },
+  {
+    "id": "ari09",
+    "category": "ARITMETICA",
+    "topic": "Frazioni e Percentuali",
+    "phrase": "UNA FRAZIONE PROPRIA HA IL NUMERATORE MINORE DEL DENOMINATORE"
+  },
+  {
+    "id": "ari10",
+    "category": "ARITMETICA",
+    "topic": "Frazioni e Percentuali",
+    "phrase": "LA PERCENTUALE RAPPRESENTA UN RAPPORTO CON DENOMINATORE CENTO"
+  },
+  {
+    "id": "ari11",
+    "category": "ARITMETICA",
+    "topic": "Potenze e Radici",
+    "phrase": "UNA POTENZA È IL PRODOTTO DI FATTORI TUTTI UGUALI TRA LORO"
+  },
+  {
+    "id": "ari12",
+    "category": "ARITMETICA",
+    "topic": "Potenze e Radici",
+    "phrase": "QUALSIASI NUMERO ELEVATO A ZERO È SEMPRE UGUALE A UNO"
+  },
+  {
+    "id": "ari13",
+    "category": "ARITMETICA",
+    "topic": "Potenze e Radici",
+    "phrase": "LA RADICE QUADRATA È L OPERAZIONE INVERSA DELL ELEVAMENTO AL QUADRATO"
+  },
+  {
+    "id": "alg01",
+    "category": "ALGEBRA",
+    "topic": "Monomi e Polinomi",
+    "phrase": "IL MONOMIO È IL PRODOTTO TRA UN COEFFICIENTE E UNA PARTE LETTERALE"
+  },
+  {
+    "id": "alg02",
+    "category": "ALGEBRA",
+    "topic": "Monomi e Polinomi",
+    "phrase": "DUE MONOMI SIMILI HANNO LA STESSA PARTE LETTERALE"
+  },
+  {
+    "id": "alg03",
+    "category": "ALGEBRA",
+    "topic": "Monomi e Polinomi",
+    "phrase": "IL POLINOMIO È LA SOMMA ALGEBRICA DI DUE O PIÙ MONOMI"
+  },
+  {
+    "id": "alg04",
+    "category": "ALGEBRA",
+    "topic": "Monomi e Polinomi",
+    "phrase": "IL GRADO DI UN MONOMIO È LA SOMMA DEGLI ESPONENTI DELLE SUE LETTERE"
+  },
+  {
+    "id": "alg05",
+    "category": "ALGEBRA",
+    "topic": "Prodotti Notevoli",
+    "phrase": "IL QUADRATO DI UN BINOMIO È UN PRODOTTO NOTEVOLE"
+  },
+  {
+    "id": "alg06",
+    "category": "ALGEBRA",
+    "topic": "Prodotti Notevoli",
+    "phrase": "LA SOMMA PER DIFFERENZA GENERA LA DIFFERENZA DI DUE QUADRATI"
+  },
+  {
+    "id": "alg07",
+    "category": "ALGEBRA",
+    "topic": "Prodotti Notevoli",
+    "phrase": "IL CUBO DI UN BINOMIO È FORMATO DA QUATTRO TERMINI"
+  },
+  {
+    "id": "alg08",
+    "category": "ALGEBRA",
+    "topic": "Equazioni di Primo Grado",
+    "phrase": "UNA EQUAZIONE È UNA UGUAGLIANZA TRA DUE ESPRESSIONI LETTERALI"
+  },
+  {
+    "id": "alg09",
+    "category": "ALGEBRA",
+    "topic": "Equazioni di Primo Grado",
+    "phrase": "IL PRIMO PRINCIPIO DI EQUIVALENZA PERMETTE DI SOMMARE UNO STESSO TERMINE"
+  },
+  {
+    "id": "alg10",
+    "category": "ALGEBRA",
+    "topic": "Equazioni di Primo Grado",
+    "phrase": "IL SECONDO PRINCIPIO DI EQUIVALENZA PERMETTE DI MOLTIPLICARE O DIVIDERE PER UN NUMERO"
+  },
+  {
+    "id": "alg11",
+    "category": "ALGEBRA",
+    "topic": "Equazioni di Primo Grado",
+    "phrase": "LA SOLUZIONE DI UN EQUAZIONE È IL VALORE CHE RENDE VERA L UGUAGLIANZA"
+  },
+  {
+    "id": "alg12",
+    "category": "ALGEBRA",
+    "topic": "Numeri Relativi",
+    "phrase": "IL PRODOTTO DI DUE NUMERI NEGATIVI È SEMPRE UN NUMERO POSITIVO"
+  },
+  {
+    "id": "alg13",
+    "category": "ALGEBRA",
+    "topic": "Numeri Relativi",
+    "phrase": "IL VALORE ASSOLUTO DI UN NUMERO RAPPRESENTA LA SUA DISTANZA DALLO ZERO"
+  },
+  {
+    "id": "alg14",
+    "category": "ALGEBRA",
+    "topic": "Numeri Relativi",
+    "phrase": "DUE NUMERI OPPOSTI HANNO LO STESSO VALORE ASSOLUTO E SEGNO DIVERSO"
+  },
+  {
+    "id": "sci_atom_01",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "L'ATOMO È LA PARTE PIÙ PICCOLA DI UN ELEMENTO FATTO DA UN NUCLEO AL CENTRO E GLI ELETTRONI INTORNO"
+  },
+  {
+    "id": "sci_atom_02",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "IL PROTONE HA CARICA POSITIVA E SI TROVA NEL NUCLEO DELL'ATOMO"
+  },
+  {
+    "id": "sci_atom_03",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "IL NEUTRONE NON HA CARICA E FORMA IL NUCLEO INSIEME AI PROTONI"
+  },
+  {
+    "id": "sci_atom_04",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "L'ELETTRONE HA CARICA NEGATIVA E SI MUOVE INTORNO AL NUCLEO"
+  },
+  {
+    "id": "sci_atom_05",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "LA MASSA DELL'ATOMO È CONCENTRATA QUASI TUTTA NEL NUCLEO"
+  },
+  {
+    "id": "sci_atom_06",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "THOMSON IMMAGINAVA IL MODELLO DELL'ATOMO SIMILE A UN PANETTONE"
+  },
+  {
+    "id": "sci_atom_07",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "RUTHERFORD HA PROPOSTO IL MODELLO DELL'ATOMO A SISTEMA SOLARE"
+  },
+  {
+    "id": "sci_atom_08",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "GLI ORBITALI SONO LE ZONE INTORNO AL NUCLEO DOVE SI MUOVONO GLI ELETTRONI"
+  },
+  {
+    "id": "sci_atom_09",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "IL NUMERO ATOMICO Z INDICA IL NUMERO DI PROTONI DI UN ELEMENTO"
+  },
+  {
+    "id": "sci_atom_10",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "IL NUMERO DI MASSA A È LA SOMMA TRA PROTONI E NEUTRONI"
+  },
+  {
+    "id": "sci_atom_11",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "I NEUTRONI SI TROVANO SOTTRAENDO IL NUMERO ATOMICO DAL NUMERO DI MASSA"
+  },
+  {
+    "id": "sci_atom_12",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "GLI ISOTOPI SONO ATOMI DELLO STESSO ELEMENTO CON DIVERSO NUMERO DI NEUTRONI"
+  },
+  {
+    "id": "sci_atom_13",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "IL CARBONIO QUATTORDICI È UN ISOTOPO CHE SERVE A SCOPRIRE L'ETÀ DEI FOSSILI"
+  },
+  {
+    "id": "sci_atom_14",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "LA TAVOLA PERIODICA ORDINA GLI ELEMENTI SECONDO IL NUMERO ATOMICO CRESCENTE"
+  },
+  {
+    "id": "sci_atom_15",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "IL GRUPPO È UNA COLONNA DELLA TAVOLA PERIODICA CON ELEMENTI DALLE PROPRIETÀ SIMILI"
+  },
+  {
+    "id": "sci_atom_16",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "IL PERIODO È UNA RIGA DELLA TAVOLA PERIODICA CON ELEMENTI CHE HANNO LO STESSO NUMERO DI GUSCI"
+  },
+  {
+    "id": "sci_atom_17",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "GLI ELETTRONI DI VALENZA SI TROVANO NEL GUSCIO ESTERNO E DECIDONO COME REAGISCE L'ATOMO"
+  },
+  {
+    "id": "sci_atom_18",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "LA REGOLA DELL'OTTETTO DICE CHE GLI ATOMI CERCANO DI AVERE OTTO ELETTRONI FUORI"
+  },
+  {
+    "id": "sci_atom_19",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "I GAS NOBILI HANNO IL GUSCIO ESTERNO COMPLETO DI OTTO ELETTRONI E NON REAGISCONO"
+  },
+  {
+    "id": "sci_atom_20",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "LA SCRITTURA DI LEWIS USA IL SIMBOLO CON UN PUNTINO PER OGNI ELETTRONE DI VALENZA"
+  },
+  {
+    "id": "sci_atom_21",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "IL LEGAME CHIMICO È LO SCAMBIO O LA CONDIVISIONE DI ELETTRONI PER COMPLETARE IL GUSCIO ESTERNO"
+  },
+  {
+    "id": "sci_atom_22",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "NEL LEGAME IONICO UN ATOMO CEDE ELETTRONI E L'ALTRO LI PRENDE FORMANDO CATIONE E ANIONE"
+  },
+  {
+    "id": "sci_atom_23",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "IL SALE DA CUCINA È FORMATO DA UN LEGAME IONICO TRA SODIO E CLORO"
+  },
+  {
+    "id": "sci_atom_24",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "NEL LEGAME COVALENTE PURO DUE ATOMI UGUALI METTONO IN COMUNE GLI ELETTRONI"
+  },
+  {
+    "id": "sci_atom_25",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "NEL LEGAME COVALENTE POLARE GLI ELETTRONI IN COMUNE SONO SPOSTATI VERSO L'ATOMO CHE TIRA DI PIÙ"
+  },
+  {
+    "id": "sci_atom_26",
+    "category": "SCIENZE",
+    "topic": "L'Atomo",
+    "phrase": "NEL LEGAME METALLICO I CATIONI SONO IMMERSI IN UN MARE DI ELETTRONI LIBERI DI MUOVERSI"
+  },
+  {
+    "id": "sci_reaz_01",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "NELLA TRASFORMAZIONE FISICA CAMBIA L'ASPETTO MA LA SOSTANZA RESTA LA STESSA"
+  },
+  {
+    "id": "sci_reaz_02",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "NELLA TRASFORMAZIONE CHIMICA LE SOSTANZE DI PARTENZA SI TRASFORMANO IN SOSTANZE NUOVE"
+  },
+  {
+    "id": "sci_reaz_03",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "UNA REAZIONE ESOERGONICA È UNA TRASFORMAZIONE CHE LIBERA ENERGIA NELL'AMBIENTE"
+  },
+  {
+    "id": "sci_reaz_04",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "UNA REAZIONE ENDOERGONICA È UNA TRASFORMAZIONE CHE ASSORBE ENERGIA DALL'AMBIENTE"
+  },
+  {
+    "id": "sci_reaz_05",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "NELL'EQUAZIONE CHIMICA I REAGENTI SI TROVANO A SINISTRA E I PRODOTTI A DESTRA DELLA FRECCIA"
+  },
+  {
+    "id": "sci_reaz_06",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "IL COEFFICIENTE È IL NUMERO GRANDE DAVANTI CHE INDICA IL NUMERO DI MOLECOLE"
+  },
+  {
+    "id": "sci_reaz_07",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "IL PEDICE È IL NUMERO PICCOLO IN BASSO CHE CONTA GLI ATOMI DI OGNI ELEMENTO"
+  },
+  {
+    "id": "sci_reaz_08",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "BILANCIARE UNA REAZIONE SIGNIFICA AVERE LO STESSO NUMERO DI ATOMI PRIMA E DOPO LA FRECCIA"
+  },
+  {
+    "id": "sci_reaz_09",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "LA LEGGE DI LAVOISIER DICE CHE LA MASSA DEI REAGENTI È SEMPRE UGUALE ALLA MASSA DEI PRODOTTI"
+  },
+  {
+    "id": "sci_reaz_10",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "IL PRINCIPIO DI CONSERVAZIONE DELLA MASSA DICE CHE NULLA SI CREA E NULLA SI DISTRUGGE"
+  },
+  {
+    "id": "sci_reaz_11",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "LA LEGGE DI PROUST DICE CHE IN UN COMPOSTO GLI ELEMENTI STANNO SEMPRE NELLO STESSO RAPPORTO DI MASSA"
+  },
+  {
+    "id": "sci_reaz_12",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "NELL'ACQUA CI SONO SEMPRE UN GRAMMO DI IDROGENO OGNI OTTO GRAMMI DI OSSIGENO"
+  },
+  {
+    "id": "sci_reaz_13",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "L'OSSIDAZIONE È UNA REAZIONE CHIMICA IN CUI UNA SOSTANZA SI COMBINA CON L'OSSIGENO"
+  },
+  {
+    "id": "sci_reaz_14",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "LA COMBUSTIONE È UN'OSSIDAZIONE RAPIDISSIMA CHE SVILUPPA LUCE E CALORE"
+  },
+  {
+    "id": "sci_reaz_15",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "NEL TRIANGOLO DEL FUOCO PER BRUCIARE SERVONO COMBUSTIBILE COMBURENTE E INNESCO"
+  },
+  {
+    "id": "sci_reaz_16",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "SE COPRI LA FIAMMA CON UNA COPERTA TOGLI L'OSSIGENO COMBURENTE E IL FUOCO SI SPEGNE"
+  },
+  {
+    "id": "sci_reaz_17",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "NELLA REAZIONE DI SINTESI DA SOSTANZE SEMPLICI SI OTTIENE UNA SOSTANZA PIÙ COMPLESSA"
+  },
+  {
+    "id": "sci_reaz_18",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "NELLA REAZIONE DI DECOMPOSIZIONE UNA SOSTANZA SI SPEZZA IN SOSTANZE PIÙ SEMPLICI"
+  },
+  {
+    "id": "sci_reaz_19",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "UN ACIDO È UNA SOSTANZA CHE SCIOLTA IN ACQUA LIBERA IONI IDROGENO POSITIVI"
+  },
+  {
+    "id": "sci_reaz_20",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "UNA BASE È UNA SOSTANZA CHE SCIOLTA IN ACQUA LIBERA IONI IDROSSIDO NEGATIVI"
+  },
+  {
+    "id": "sci_reaz_21",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "LA REAZIONE DI NEUTRALIZZAZIONE TRA UN ACIDO E UNA BASE FORMA SALE E ACQUA"
+  },
+  {
+    "id": "sci_reaz_22",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "LA SCALA DEL PH MISURA L'ACIDITÀ DA ZERO A QUATTORDICI DOVE IL VALORE SETTE È NEUTRO"
+  },
+  {
+    "id": "sci_reaz_23",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "UN OSSIDO BASICO SI FORMA QUANDO L'OSSIGENO REAGISCE CON UN ELEMENTO METALLICO"
+  },
+  {
+    "id": "sci_reaz_24",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "UN OSSIDO ACIDO SI FORMA QUANDO L'OSSIGENO REAGISCE CON UN ELEMENTO NON METALLICO"
+  },
+  {
+    "id": "sci_reaz_25",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "L'ATOMO DI CARBONIO HA QUATTRO ELETTRONI ESTERNI E FORMA QUATTRO LEGAMI COVALENTI"
+  },
+  {
+    "id": "sci_reaz_26",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "GLI IDROCARBURI SONO COMPOSTI CHIMICI FORMATI SOLTANTO DA CARBONIO E IDROGENO"
+  },
+  {
+    "id": "sci_reaz_27",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "IL METANO È L'IDROCARBURO PIÙ SEMPLICE ED È IL GAS COMBUSTIBILE DEI NOSTRI FORNELLI"
+  },
+  {
+    "id": "sci_reaz_28",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "UN POLIMERO È UNA GRANDE MOLECOLA FORMATA DA UNA LUNGA CATENA DI MONOMERI"
+  },
+  {
+    "id": "sci_reaz_29",
+    "category": "SCIENZE",
+    "topic": "Le Reazioni Chimiche",
+    "phrase": "GLI ALCOLI HANNO IL GRUPPO FUNZIONALE OSSIDRILE MENTRE GLI ACIDI HANNO IL GRUPPO CARBOSSILICO"
+  },
+  {
+    "id": "sci_nerv_01",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL SISTEMA NERVOSO RICEVE LE INFORMAZIONI LE ELABORA E DIRIGE TUTTO IL CORPO"
+  },
+  {
+    "id": "sci_nerv_02",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL NEURONE È LA CELLULA NERVOSA FORMATA DA DENDRITI CORPO CELLULARE E ASSONE"
+  },
+  {
+    "id": "sci_nerv_03",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "I DENDRITI RICEVONO I SEGNALI E L'ASSONE TRASMETTE L'IMPULSO NERVOSO"
+  },
+  {
+    "id": "sci_nerv_04",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "LA GUAINA MIELINICA ISOLA L'ASSONE E RENDE LA TRASMISSIONE MOLTO PIÙ VELOCE"
+  },
+  {
+    "id": "sci_nerv_05",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "LA SINAPSI È IL PUNTO DI COLLEGAMENTO IN CUI IL SEGNALE PASSA DA UN NEURONE ALL'ALTRO"
+  },
+  {
+    "id": "sci_nerv_06",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "NELLA SINAPSI CHIMICA IL SEGNALE PASSA GRAZIE AI NEUROTRASMETTITORI"
+  },
+  {
+    "id": "sci_nerv_07",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "I NEURONI SENSORIALI RACCOLGONO LE INFORMAZIONI PROVENIENTI DAI CINQUE SENSI"
+  },
+  {
+    "id": "sci_nerv_08",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "GLI INTERNEURONI ELABORANO LE INFORMAZIONI E PRENDONO LE DECISIONI"
+  },
+  {
+    "id": "sci_nerv_09",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "I NEURONI MOTORI TRASMETTONO I COMANDI AI MUSCOLI PER IL MOVIMENTO"
+  },
+  {
+    "id": "sci_nerv_10",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "L'ARCO RIFLESSO È UNA RISPOSTA AUTOMATICA E VELOCISSIMA CHE PARTE DAL MIDOLLO SPINALE"
+  },
+  {
+    "id": "sci_nerv_11",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL SISTEMA NERVOSO CENTRALE È FORMATO DALL'ENCEFALO E DAL MIDOLLO SPINALE"
+  },
+  {
+    "id": "sci_nerv_12",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL SISTEMA NERVOSO PERIFERICO È FORMATO DAI NERVI CHE ATTRAVERSANO TUTTO IL CORPO"
+  },
+  {
+    "id": "sci_nerv_13",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "L'ENCEFALO SI TROVA DENTRO IL CRANIO ED È FORMATO DA CERVELLO CERVELLETTO E TRONCO"
+  },
+  {
+    "id": "sci_nerv_14",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL CERVELLO È DIVISO IN DUE EMISFERI ED È LA SEDE DEL PENSIERO E DELLA MEMORIA"
+  },
+  {
+    "id": "sci_nerv_15",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "LA CORTECCIA CEREBRALE È FORMATA DA SOSTANZA GRIGIA CON I CORPI DEI NEURONI"
+  },
+  {
+    "id": "sci_nerv_16",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "LA SOSTANZA BIANCA SI TROVA ALL'INTERNO ED È FORMATA DA ASSONI CON MIELINA"
+  },
+  {
+    "id": "sci_nerv_17",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL CERVELLETTO HA IL COMPITO FONDAMENTALE DI COORDINARE IL MOVIMENTO E L'EQUILIBRIO"
+  },
+  {
+    "id": "sci_nerv_18",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL TRONCO ENCEFALICO REGOLA LE FUNZIONI VITALI INVOLONTARIE COME IL RESPIRO E IL BATTITO"
+  },
+  {
+    "id": "sci_nerv_19",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL MIDOLLO SPINALE SI TROVA DENTRO LA COLONNA VERTEBRALE E TRASMETTE I MESSAGGI"
+  },
+  {
+    "id": "sci_nerv_20",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "I NERVI CRANICI SONO DODICI PAIA CHE PARTONO DALL'ENCEFALO VERSO OCCHI E VISO"
+  },
+  {
+    "id": "sci_nerv_21",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "I NERVI SPINALI SONO TRENTUNO PAIA CHE ESCONO DAL MIDOLLO VERSO TUTTO IL CORPO"
+  },
+  {
+    "id": "sci_nerv_22",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL SISTEMA SOMATICO COMANDA TUTTE LE AZIONI VOLONTARIE DEI NOSTRI MUSCOLI"
+  },
+  {
+    "id": "sci_nerv_23",
+    "category": "SCIENZE",
+    "topic": "Sistema nervoso",
+    "phrase": "IL SISTEMA AUTONOMO REGOLA LE FUNZIONI INVOLONTARIE COME IL CUORE E LA DIGESTIONE"
+  },
+  {
+    "id": "sci_ripr_01",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "I GAMETI SONO LE CELLULE SESSUALI CHIAMATE SPERMATOZOI NEI MASCHI E OVOCITI NELLE FEMMINE"
+  },
+  {
+    "id": "sci_ripr_02",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "LO SPERMATOZOO È FORMATO DA UNA TESTA CON IL DNA UN COLLO E UNA CODA PER NUOTARE"
+  },
+  {
+    "id": "sci_ripr_03",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "I TESTICOLI SONO GLI ORGANI MASCHILI CHE PRODUCONO GLI SPERMATOZOI E IL TESTOSTERONE"
+  },
+  {
+    "id": "sci_ripr_04",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "GLI SPERMATOZOI COMPLETANO LA MATURAZIONE ALL'INTERNO DEGLI EPIDIDIMI"
+  },
+  {
+    "id": "sci_ripr_05",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "LE VESCICOLE SEMINALI E LA PROSTATA PRODUCONO IL LIQUIDO NUTRITIVO DELLO SPERMA"
+  },
+  {
+    "id": "sci_ripr_06",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "LE OVAIE SONO GLI ORGANI FEMMINILI CHE PRODUCONO LE CELLULE UOVO E GLI ORMONI SESSUALI"
+  },
+  {
+    "id": "sci_ripr_07",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "LE TUBE DI FALLOPPIO COLLEGANO LE OVAIE ALL'UTERO ED È QUI CHE AVVIENE LA FECONDAZIONE"
+  },
+  {
+    "id": "sci_ripr_08",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "L'UTERO È UN ORGANO MUSCOLARE CAVO DESTINATO AD ACCOGLIERE IL FETO IN GRAVIDANZA"
+  },
+  {
+    "id": "sci_ripr_09",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "IL CICLO MESTRUALE E IL CICLO OVARICO HANNO UNA DURATA MEDIA DI CIRCA VENTOTTO GIORNI"
+  },
+  {
+    "id": "sci_ripr_10",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "L'OVULAZIONE È IL MOMENTO A METÀ CICLO IN CUI LA CELLULA UOVO MATURA ED ESCE DALL'OVAIA"
+  },
+  {
+    "id": "sci_ripr_11",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "L'ENDOMETRIO È LA MUCOSA UTERINA CHE SI ISPESSISCE PER ACCOGLIERE L'OVOCITA FECONDATO"
+  },
+  {
+    "id": "sci_ripr_12",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "SENZA FECONDAZIONE L'ENDOMETRIO SI SFALDA E VIENE ESPULSO CON LA MESTRUAZIONE"
+  },
+  {
+    "id": "sci_ripr_13",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "IL MENARCA RAPPRESENTA LA PRIMA MESTRUAZIONE NELLA VITA DI UNA RAGAZZA"
+  },
+  {
+    "id": "sci_ripr_14",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "L'IPOFISI È UNA GHIANDOLA CHE PRODUCE GLI ORMONI PER LA MATURAZIONE DELL'UOVO"
+  },
+  {
+    "id": "sci_ripr_15",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "GLI ESTROGENI E IL PROGESTERONE SONO GLI ORMONI FEMMINILI CHE REGOLANO IL CICLO"
+  },
+  {
+    "id": "sci_ripr_16",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "LA FECONDAZIONE AVVIENE QUANDO UN SINGOLO SPERMATOZOO SI UNISCE ALL'OVOCITA"
+  },
+  {
+    "id": "sci_ripr_17",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "DALL'UNIONE DEI DUE GAMETI NASCE LO ZIGOTE CHE È LA PRIMA CELLULA DEL NUOVO INDIVIDUO"
+  },
+  {
+    "id": "sci_ripr_18",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "LO ZIGOTE SI DIVIDE RAPIDAMENTE DIVENTANDO PRIMA MORULA E POI BLASTOCISTI"
+  },
+  {
+    "id": "sci_ripr_19",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "LA BLASTOCISTI SI IMPIANTA NELL'ENDOMETRIO DELLA PARETE UTERINA CIRCA SEI GIORNI DOPO"
+  },
+  {
+    "id": "sci_ripr_20",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "FINO ALL'OTTAVA SETTIMANA SI PARLA DI EMBRIONE E DALLA NONA SETTIMANA DIVENTA FETO"
+  },
+  {
+    "id": "sci_ripr_21",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "LA PLACENTA È L'ORGANO CHE CONSENTE GLI SCAMBI DI OSSIGENO E NUTRIMENTO CON LA MADRE"
+  },
+  {
+    "id": "sci_ripr_22",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "IL CORDONE OMBELICALE COLLEGA DIRETTAMENTE IL FETO ALLA PLACENTA DELLA MAMMA"
+  },
+  {
+    "id": "sci_ripr_23",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "IL SACCO AMNIOTICO CONTIENE IL LIQUIDO CHE PROTEGGE IL FETO DA URTI E PRESSIONI"
+  },
+  {
+    "id": "sci_ripr_24",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "IL PARTO AVVIENE DOPO CIRCA QUARANTA SETTIMANE DI GRAVIDANZA CON LE CONTRAZIONI DELLE DOGLIE"
+  },
+  {
+    "id": "sci_ripr_25",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "L'OSSITOCINA È L'ORMONE NATURALE CHE PROVOCA LE CONTRAZIONI DELL'UTERO DURANTE IL PARTO"
+  },
+  {
+    "id": "sci_ripr_26",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "IL COLOSTRO È IL PRIMO LATTE DELLA MAMMA RICCHISSIMO DI PROTEINE E ANTICORPI DIFENSIVI"
+  },
+  {
+    "id": "sci_ripr_27",
+    "category": "SCIENZE",
+    "topic": "Apparato riproduttore",
+    "phrase": "IL PRESERVATIVO È L'UNICO METODO CHE PROTEGGE DALLE INFEZIONI SESSUALMENTE TRASMISSIBILI"
+  },
+  {
+    "id": "sci_met_01",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "IL METODO SCIENTIFICO SPERIMENTALE È STATO INTRODOTTO DA GALILEO GALILEI"
+  },
+  {
+    "id": "sci_met_02",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "LE TAPPE DEL METODO SONO OSSERVARE CHIEDERSI IL PERCHÉ FARE UN'IPOTESI E SPERIMENTARE"
+  },
+  {
+    "id": "sci_met_03",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "L'IPOTESI È UNA POSSIBILE RISPOSTA CHE DEVE ESSERE VERIFICATA CON UN ESPERIMENTO"
+  },
+  {
+    "id": "sci_met_04",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "CLASSIFICARE SIGNIFICA DIVIDERE GLI OGGETTI IN GRUPPI SEGUENDO UN CRITERIO PRECISO"
+  },
+  {
+    "id": "sci_met_05",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "UNA GRANDEZZA FISICA È QUALUNQUE PROPRIETÀ DELLA MATERIA CHE SI PUÒ MISURARE"
+  },
+  {
+    "id": "sci_met_06",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "UNA MISURA È FORMATA SEMPRE DA UN VALORE NUMERICO E DA UN'UNITÀ DI MISURA"
+  },
+  {
+    "id": "sci_met_07",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "LE GRANDEZZE ESTENSIVE CAMBIANO IL LORO VALORE SE CAMBIA LA QUANTITÀ DI MATERIA"
+  },
+  {
+    "id": "sci_met_08",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "LE GRANDEZZE INTENSIVE NON DIPENDONO DALLA QUANTITÀ DI MATERIA PRESA IN ESAME"
+  },
+  {
+    "id": "sci_met_09",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "LA TEMPERATURA E LA DENSITÀ SONO ESEMPI DI GRANDEZZE FISICHE INTENSIVE"
+  },
+  {
+    "id": "sci_met_10",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "MISURARE SIGNIFICA CONFRONTARE UNA GRANDEZZA CON L'UNITÀ DI MISURA SCELTA COME CAMPIONE"
+  },
+  {
+    "id": "sci_met_11",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "NEL SISTEMA INTERNAZIONALE LA LUNGHEZZA SI MISURA IN METRI E IL TEMPO IN SECONDI"
+  },
+  {
+    "id": "sci_met_12",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "NEL SISTEMA INTERNAZIONALE LA MASSA SI MISURA IN CHILOGRAMMI E LA TEMPERATURA IN KELVIN"
+  },
+  {
+    "id": "sci_met_13",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "NELLE EQUIVALENZE SE SCENDI DI UN GRADINO MOLTIPLICHI PER DIECI E SE SALI DIVIDI PER DIECI"
+  },
+  {
+    "id": "sci_met_14",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "LA SENSIBILITÀ È LA PIÙ PICCOLA MISURA CHE UNO STRUMENTO È IN GRADO DI RILEVARE"
+  },
+  {
+    "id": "sci_met_15",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "LA PORTATA È IL VALORE PIÙ GRANDE CHE UNO STRUMENTO DI MISURA PUÒ INDICARE"
+  },
+  {
+    "id": "sci_met_16",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "GLI ERRORI SISTEMATICI SBAGLIANO SEMPRE NELLO STESSO SENSO PER UN DIFETTO DELLO STRUMENTO"
+  },
+  {
+    "id": "sci_met_17",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "GLI ERRORI ACCIDENTALI CAMBIANO OGNI VOLTA E SI RIDUCONO FACENDO LA MEDIA DELLE MISURE"
+  },
+  {
+    "id": "sci_met_18",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "LA SUPERFICIE INDICA L'ESTENSIONE DI UNA FIGURA PIANA E SI MISURA IN METRI QUADRATI"
+  },
+  {
+    "id": "sci_met_19",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "IL VOLUME È LO SPAZIO OCCUPATO DA UN CORPO E SI MISURA IN METRI CUBI O LITRI"
+  },
+  {
+    "id": "sci_met_20",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "LA MASSA INDICA LA QUANTITÀ DI MATERIA DI UN CORPO E RESTA UGUALE OVUNQUE"
+  },
+  {
+    "id": "sci_met_21",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "IL PESO È LA FORZA CON CUI LA GRAVITÀ DEL PIANETA ATTIRA VERSO IL CENTRO UNA MASSA"
+  },
+  {
+    "id": "sci_met_22",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "SULLA SUPERFICIE DELLA LUNA IL PESO DI UN CORPO DIVENTA CIRCA UN SESTO DI QUELLO TERRESTRE"
+  },
+  {
+    "id": "sci_met_23",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "LA DENSITÀ È IL RAPPORTO TRA LA MASSA DI UN CORPO E IL SUO VOLUME"
+  },
+  {
+    "id": "sci_met_24",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "L'OLIO HA UNA DENSITÀ MINORE DI QUELLA DELL'ACQUA E PER QUESTO GALLEGGIA"
+  },
+  {
+    "id": "sci_met_25",
+    "category": "SCIENZE",
+    "topic": "Metodo, grandezze e misure",
+    "phrase": "IL TEMPO SI MISURA IN SECONDI E PER PASSARE ALLE ORE SI MOLTIPLICA O SI DIVIDE PER SESSANTA"
+  },
+  {
+    "id": "sci_stati_01",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "LA MATERIA È TUTTO CIÒ CHE HA UNA PROPRIA MASSA OCCUPA UNO SPAZIO ED È IMPENETRABILE"
+  },
+  {
+    "id": "sci_stati_02",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "L'IMPENETRABILITÀ DELLA MATERIA SIGNIFICA CHE DUE CORPI NON POSSONO OCCUPARE LO STESSO SPAZIO"
+  },
+  {
+    "id": "sci_stati_03",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "L'ATOMO È LA PARTICELLA PICCOLISSIMA FONDAMENTALE DI CUI È FORMATA OGNI SOSTANZA"
+  },
+  {
+    "id": "sci_stati_04",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "UN ELEMENTO È UNA SOSTANZA PURA FORMATA DA UN SOLO TIPO DI ATOMI"
+  },
+  {
+    "id": "sci_stati_05",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "UNA MOLECOLA È FORMATA DA DUE O PIÙ ATOMI UNITI INSIEME DA LEGAMI CHIMICI"
+  },
+  {
+    "id": "sci_stati_06",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "UN COMPOSTO È UNA SOSTANZA FORMATA DA ATOMI DI ELEMENTI DIVERSI LEGATI TRA LORO"
+  },
+  {
+    "id": "sci_stati_07",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "L'ACQUA È UN COMPOSTO FORMATO DA DUE ATOMI DI IDROGENO E UNO DI OSSIGENO"
+  },
+  {
+    "id": "sci_stati_08",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "UN MISCUGLIO È L'INSIEME DI PIÙ SOSTANZE DIVERSE CHE MANTENGONO LE LORO PROPRIETÀ"
+  },
+  {
+    "id": "sci_stati_09",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "IN UN MISCUGLIO OMOGENEO I COMPONENTI NON SI POSSONO DISTINGUERE AD OCCHIO NUDO"
+  },
+  {
+    "id": "sci_stati_10",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "IN UN MISCUGLIO ETEROGENEO COME ACQUA E OLIO SI RICONOSCONO CHIARAMENTE LE DIVERSE SOSTANZE"
+  },
+  {
+    "id": "sci_stati_11",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "UNA SOLUZIONE È UN MISCUGLIO OMOGENEO FORMATO DA UN SOLVENTE E DA UNO O PIÙ SOLUTI"
+  },
+  {
+    "id": "sci_stati_12",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "IN UNA SOLUZIONE IL SOLVENTE È LA SOSTANZA PIÙ ABBONDANTE E IL SOLUTO QUELLA MENO ABBONDANTE"
+  },
+  {
+    "id": "sci_stati_13",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "UNA SOLUZIONE SI DICE SATURA QUANDO IL SOLVENTE NON PUÒ PIÙ SCIOGLIERE ALTRO SOLUTO"
+  },
+  {
+    "id": "sci_stati_14",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "NELLO STATO SOLIDO LE PARTICELLE VIBRANO ATTORNO A POSIZIONI FISSE CON FORMA E VOLUME PROPRI"
+  },
+  {
+    "id": "sci_stati_15",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "NELLO STATO LIQUIDO IL VOLUME È COSTANTE MA LA FORMA SI ADATTA A QUELLA DEL CONTENITORE"
+  },
+  {
+    "id": "sci_stati_16",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "I LIQUIDI SONO QUASI DEL TUTTO INCOMPRIMIBILI E SEGUONO IL PRINCIPIO DEI VASI COMUNICANTI"
+  },
+  {
+    "id": "sci_stati_17",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "NELLO STATO AERIFORME LE PARTICELLE SONO LIBERE DI MUOVERSI OCCUPANDO TUTTO LO SPAZIO"
+  },
+  {
+    "id": "sci_stati_18",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "GLI AERIFORMI NON HANNO FORMA NÉ VOLUME PROPRI E SONO FACILMENTE COMPRIMIBILI"
+  },
+  {
+    "id": "sci_stati_19",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "LE FORZE DI COESIONE TENGONO UNITE LE PARTICELLE DI UNA STESSA SOSTANZA"
+  },
+  {
+    "id": "sci_stati_20",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "IL LEGAME A IDROGENO RENDE LA MOLECOLA DELL'ACQUA FORTEMENTE POLARE"
+  },
+  {
+    "id": "sci_stati_21",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "LA TENSIONE SUPERFICIALE FA COMPORTARE LA SUPERFICIE DELL'ACQUA COME UNA PELLICOLA ELASTICA"
+  },
+  {
+    "id": "sci_stati_22",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "LA CAPILLARITÀ PERMETTE ALL'ACQUA DI RISALIRE LUNGO TUBI E SPAZI STRETTISSIMI"
+  },
+  {
+    "id": "sci_stati_23",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "IL GHIACCIO HA UNA DENSITÀ MINORE RISPETTO ALL'ACQUA LIQUIDA E PER QUESTO GALLEGGIA"
+  },
+  {
+    "id": "sci_stati_24",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "L'ACQUA È UN OTTIMO SOLVENTE PER LE SOSTANZE POLARI COME IL SALE E LO ZUCCHERO"
+  },
+  {
+    "id": "sci_stati_25",
+    "category": "SCIENZE",
+    "topic": "Gli stati di aggregazione della materia",
+    "phrase": "L'OSMOSI È IL PASSAGGIO SPONTANEO DELL'ACQUA ATTRAVERSO UNA MEMBRANA SEMIPERMEABILE"
+  },
+  {
+    "id": "alg_numrel_01",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "UNA GRANDEZZA ORIENTATA VARIA IN DUE SENSI DIVERSI RISPETTO ALLO ZERO DI RIFERIMENTO"
+  },
+  {
+    "id": "alg_numrel_02",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "I NUMERI RELATIVI SONO FORMATI DAI NUMERI POSITIVI DAI NUMERI NEGATIVI E DALLO ZERO"
+  },
+  {
+    "id": "alg_numrel_03",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "LO ZERO È L'ORIGINE DEI NUMERI RELATIVI E NON HA ALCUN SEGNO"
+  },
+  {
+    "id": "alg_numrel_04",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "L'INSIEME DEI NUMERI NATURALI È CONTENUTO NELL'INSIEME DEI NUMERI INTERI RELATIVI"
+  },
+  {
+    "id": "alg_numrel_05",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "L'INSIEME DEI NUMERI INTERI È CONTENUTO NELL'INSIEME DEI NUMERI RAZIONALI"
+  },
+  {
+    "id": "alg_numrel_06",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "I NUMERI REALI COMPRENDONO TUTTI I NUMERI RAZIONALI E I NUMERI IRRAZIONALI"
+  },
+  {
+    "id": "alg_numrel_07",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "PI GRECO È UN NUMERO IRRAZIONALE CON INFINITE CIFRE DECIMALI NON PERIODICHE"
+  },
+  {
+    "id": "alg_numrel_08",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "SULLA RETTA ORIENTATA I NUMERI POSITIVI STANNO A DESTRA E I NEGATIVI A SINISTRA"
+  },
+  {
+    "id": "alg_numrel_09",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "DUE NUMERI RELATIVI SI DICONO CONCORDI QUANDO HANNO LO STESSO SEGNO"
+  },
+  {
+    "id": "alg_numrel_10",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "DUE NUMERI RELATIVI SI DICONO DISCORDI QUANDO HANNO SEGNO DIVERSO"
+  },
+  {
+    "id": "alg_numrel_11",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "DUE NUMERI RELATIVI SI DICONO OPPOSTI QUANDO HANNO LO STESSO VALORE ASSOLUTO E SEGNO DIVERSO"
+  },
+  {
+    "id": "alg_numrel_12",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "IL VALORE ASSOLUTO DI UN NUMERO RAPPRESENTA LA SUA DISTANZA DALLO ZERO SULLA RETTA"
+  },
+  {
+    "id": "alg_numrel_13",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "IL VALORE ASSOLUTO DI UN NUMERO RELATIVO NON È MAI NEGATIVO"
+  },
+  {
+    "id": "alg_numrel_14",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "SULLA RETTA ORIENTATA È SEMPRE MAGGIORE IL NUMERO CHE SI TROVA PIÙ A DESTRA"
+  },
+  {
+    "id": "alg_numrel_15",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "TRA DUE NUMERI NEGATIVI È SEMPRE MAGGIORE QUELLO PIÙ VICINO ALLO ZERO"
+  },
+  {
+    "id": "alg_numrel_16",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "TRA UN NUMERO POSITIVO E UNO NEGATIVO È SEMPRE MAGGIORE IL NUMERO POSITIVO"
+  },
+  {
+    "id": "alg_numrel_17",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "LO ZERO È SEMPRE MAGGIORE DI QUALSIASI NUMERO NEGATIVO"
+  },
+  {
+    "id": "alg_numrel_18",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "OGNI NUMERO NATURALE È ANCHE UN NUMERO INTERO RELATIVO POSITIVO"
+  },
+  {
+    "id": "alg_numrel_19",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "ORDINARE I NUMERI IN SENSO CRESCENTE SIGNIFICA DISPORLI DAL PIÙ PICCOLO AL PIÙ GRANDE"
+  },
+  {
+    "id": "alg_numrel_20",
+    "category": "ALGEBRA",
+    "topic": "I numeri relativi",
+    "phrase": "UNA FRAZIONE CON IL SEGNO MENO RAPPRESENTA UN NUMERO RAZIONALE NEGATIVO"
+  },
+  {
+    "id": "alg_calc_01",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "UN'ESPRESSIONE LETTERALE CONTIENE NUMERI E LETTERE COLLEGATI DALLE OPERAZIONI"
+  },
+  {
+    "id": "alg_calc_02",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "IN ALGEBRA OGNI LETTERA RAPPRESENTA UNA SCATOLA CHE PUÒ CONTENERE UN NUMERO"
+  },
+  {
+    "id": "alg_calc_03",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "UNA FORMULA È UN'ESPRESSIONE LETTERALE GENERALE CHE VALE IN TUTTI I CASI POSSIBILI"
+  },
+  {
+    "id": "alg_calc_04",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "IL VALORE NUMERICO SI OTTIENE SOSTITUENDO LE LETTERE CON NUMERI TRA PARENTESI"
+  },
+  {
+    "id": "alg_calc_05",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "UN MONOMIO È IL PRODOTTO TRA UN FATTORE NUMERICO E UNA PARTE LETTERALE"
+  },
+  {
+    "id": "alg_calc_06",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "NEL MONOMIO IL COEFFICIENTE È IL NUMERO CHE PRECEDE LA PARTE LETTERALE"
+  },
+  {
+    "id": "alg_calc_07",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "UN MONOMIO È IN FORMA NORMALE QUANDO HA UN SOLO COEFFICIENTE E OGNI LETTERA SCRITTA UNA VOLTA"
+  },
+  {
+    "id": "alg_calc_08",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "IL GRADO COMPLESSIVO DI UN MONOMIO È LA SOMMA DEGLI ESPONENTI DI TUTTE LE SUE LETTERE"
+  },
+  {
+    "id": "alg_calc_09",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "DUE MONOMI SI DICONO SIMILI QUANDO HANNO ESATTAMENTE LA STESSA PARTE LETTERALE"
+  },
+  {
+    "id": "alg_calc_10",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "DUE MONOMI SIMILI CON COEFFICIENTI OPPOSTI SI DICONO MONOMI OPPOSTI"
+  },
+  {
+    "id": "alg_calc_11",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "LA SOMMA ALGEBRICA È POSSIBILE SOLTANTO TRA MONOMI SIMILI SOMMANDO I COEFFICIENTI"
+  },
+  {
+    "id": "alg_calc_12",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "NEL PRODOTTO DI MONOMI SI MOLTIPLICANO I COEFFICIENTI E SI SOMMANO GLI ESPONENTI"
+  },
+  {
+    "id": "alg_calc_13",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "NEL QUOZIENTE DI DUE MONOMI SI DIVIDONO I COEFFICIENTI E SI SOTTRAGGONO GLI ESPONENTI"
+  },
+  {
+    "id": "alg_calc_14",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "NELLA POTENZA DI UN MONOMIO SI ELEVA IL COEFFICIENTE E SI MOLTIPLICANO GLI ESPONENTI"
+  },
+  {
+    "id": "alg_calc_15",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "UN POLINOMIO È LA SOMMA ALGEBRICA DI DUE O PIÙ MONOMI NON SIMILI"
+  },
+  {
+    "id": "alg_calc_16",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "IL GRADO DI UN POLINOMIO È DATO DAL GRADO PIÙ ALTO TRA TUTTI I SUOI TERMINI"
+  },
+  {
+    "id": "alg_calc_17",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "QUANDO C'È UN SEGNO MENO DAVANTI ALLA PARENTESI TUTTI I SEGNI INTERNI CAMBIANO"
+  },
+  {
+    "id": "alg_calc_18",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "NEL PRODOTTO TRA POLINOMI SI MOLTIPLICA OGNI TERMINE DEL PRIMO PER OGNI TERMINE DEL SECONDO"
+  },
+  {
+    "id": "alg_calc_19",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "LA SOMMA PER DIFFERENZA DI DUE TERMINI DÀ COME RISULTATO LA DIFFERENZA DEI LORO QUADRATI"
+  },
+  {
+    "id": "alg_calc_20",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "IL QUADRATO DI UN BINOMIO È UGUALE AL QUADRATO DEL PRIMO PIÙ IL DOPPIO PRODOTTO PIÙ IL QUADRATO DEL SECONDO"
+  },
+  {
+    "id": "alg_calc_21",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "NEL QUADRATO DI UN BINOMIO NON BISOGNA MAI DIMENTICARE IL DOPPIO PRODOTTO"
+  },
+  {
+    "id": "alg_calc_22",
+    "category": "ALGEBRA",
+    "topic": "Il calcolo letterale",
+    "phrase": "IL CUBO DI UN BINOMIO GENERA UN POLINOMIO FORMATO DA QUATTRO TERMINI"
+  },
+  {
+    "id": "alg_piano_01",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "IL PIANO CARTESIANO È FORMATO DA DUE RETTE GRADUATE PERPENDICOLARI TRA LORO"
+  },
+  {
+    "id": "alg_piano_02",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "L'ASSE ORIZZONTALE È L'ASSE DELLE ASCISSE INDICATO DALLA LETTERA X"
+  },
+  {
+    "id": "alg_piano_03",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "L'ASSE VERTICALE È L'ASSE DELLE ORDINATE INDICATO DALLA LETTERA Y"
+  },
+  {
+    "id": "alg_piano_04",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "IL PUNTO DI INTERSEZIONE DEI DUE ASSI SI CHIAMA ORIGINE E HA COORDINATE ZERO ZERO"
+  },
+  {
+    "id": "alg_piano_05",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "LE COORDINATE DI UN PUNTO SONO UNA COPPIA ORDINATA DOVE LA X VIENE PRIMA DELLA Y"
+  },
+  {
+    "id": "alg_piano_06",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "I DUE ASSI DIVIDONO IL PIANO CARTESIANO IN QUATTRO QUADRANTI NUMERATI IN SENSO ANTIORARIO"
+  },
+  {
+    "id": "alg_piano_07",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "NEL PRIMO QUADRANTE SIA L'ASCISSA SIA L'ORDINATA SONO NUMERI POSITIVI"
+  },
+  {
+    "id": "alg_piano_08",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "LA BISETTRICE DEL PRIMO E TERZO QUADRANTE HA EQUAZIONE Y UGUALE A X"
+  },
+  {
+    "id": "alg_piano_09",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "LA BISETTRICE DEL SECONDO E QUARTO QUADRANTE HA EQUAZIONE Y UGUALE A MENO X"
+  },
+  {
+    "id": "alg_piano_10",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "DUE PUNTI SIMMETRICI RISPETTO ALL'ASSE X HANNO LA STESSA ASCISSA E ORDINATA OPPOSTA"
+  },
+  {
+    "id": "alg_piano_11",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "DUE PUNTI SIMMETRICI RISPETTO ALL'ASSE Y HANNO ASCISSA OPPOSTA E LA STESSA ORDINATA"
+  },
+  {
+    "id": "alg_piano_12",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "DUE PUNTI SIMMETRICI RISPETTO ALL'ORIGINE HANNO ENTRAMBE LE COORDINATE OPPOSTE"
+  },
+  {
+    "id": "alg_piano_13",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "LE COORDINATE DEL PUNTO MEDIO DI UN SEGMENTO SONO LE MEDIE DELLE COORDINATE DEGLI ESTREMI"
+  },
+  {
+    "id": "alg_piano_14",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "PER CALCOLARE LA LUNGHEZZA DI UN SEGMENTO OBLIQUO SI APPLICA IL TEOREMA DI PITAGORA"
+  },
+  {
+    "id": "alg_piano_15",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "L'EQUAZIONE DI UNA RETTA PASSANTE PER L'ORIGINE HA FORMA Y UGUALE A M PER X"
+  },
+  {
+    "id": "alg_piano_16",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "IL COEFFICIENTE ANGOLARE M INDICA LA PENDENZA DELLA RETTA RISPETTO ALL'ASSE X"
+  },
+  {
+    "id": "alg_piano_17",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "SE IL COEFFICIENTE ANGOLARE È POSITIVO LA RETTA SALE DA SINISTRA VERSO DESTRA"
+  },
+  {
+    "id": "alg_piano_18",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "SE IL COEFFICIENTE ANGOLARE È NEGATIVO LA RETTA SCENDE DA SINISTRA VERSO DESTRA"
+  },
+  {
+    "id": "alg_piano_19",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "IL TERMINE NOTO Q RAPPRESENTA IL PUNTO IN CUI LA RETTA INTERSECA L'ASSE DELLE ORDINATE"
+  },
+  {
+    "id": "alg_piano_20",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "DUE RETTE SONO PARALLELE QUANDO HANNO LO STESSO IDENTICO COEFFICIENTE ANGOLARE"
+  },
+  {
+    "id": "alg_piano_21",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "DUE RETTE SONO PERPENDICOLARI QUANDO IL PRODOTTO DEI LORO COEFFICIENTI ANGOLARI VALE MENO UNO"
+  },
+  {
+    "id": "alg_piano_22",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "UNA RETTA PARALLELA ALL'ASSE DELLE ASCISSE HA EQUAZIONE Y UGUALE A UNA COSTANTE"
+  },
+  {
+    "id": "alg_piano_23",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "UNA RETTA PARALLELA ALL'ASSE DELLE ORDINATE HA EQUAZIONE X UGUALE A UNA COSTANTE"
+  },
+  {
+    "id": "alg_piano_24",
+    "category": "ALGEBRA",
+    "topic": "Il piano cartesiano",
+    "phrase": "PER TROVARE IL PUNTO DI INCONTRO TRA DUE RETTE SI EGUAGLIANO LE LORO EQUAZIONI"
+  },
+  {
+    "id": "alg_eq_01",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "UN'IDENTITÀ È UN'UGUAGLIANZA TRA DUE ESPRESSIONI VERA PER QUALSIASI VALORE DELLE LETTERE"
+  },
+  {
+    "id": "alg_eq_02",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "UN'EQUAZIONE È UN'UGUAGLIANZA TRA DUE MEMBRI VERA SOLO PER PARTICOLARI VALORI DELL'INCOGNITA"
+  },
+  {
+    "id": "alg_eq_03",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "L'INCOGNITA È LA LETTERA DI CUI SI VUOLE TROVARE IL VALORE NUMERICO SCONOSCIUTO"
+  },
+  {
+    "id": "alg_eq_04",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "I TERMINI NOTI DI UN'EQUAZIONE SONO TUTTI I NUMERI PRIVI DELLA LETTERA INCOGNITA"
+  },
+  {
+    "id": "alg_eq_05",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "LA SOLUZIONE È IL VALORE CHE SOSTITUITO ALL'INCOGNITA RENDE UGUALI IL PRIMO E SECONDO MEMBRO"
+  },
+  {
+    "id": "alg_eq_06",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "DUE EQUAZIONI SI DICONO EQUIVALENTI QUANDO AMMETTONO ESATTAMENTE LA STESSA SOLUZIONE"
+  },
+  {
+    "id": "alg_eq_07",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "IL PRIMO PRINCIPIO DI EQUIVALENZA PERMETTE DI AGGIUNGERE O SOTTRARRE LO STESSO NUMERO AI DUE MEMBRI"
+  },
+  {
+    "id": "alg_eq_08",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "PER LA REGOLA DEL TRASPORTO UN TERMINE CHE PASSA DA UN MEMBRO ALL'ALTRO CAMBIA IL PROPRIO SEGNO"
+  },
+  {
+    "id": "alg_eq_09",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "IL SECONDO PRINCIPIO DI EQUIVALENZA PERMETTE DI MOLTIPLICARE O DIVIDERE I DUE MEMBRI PER UN NUMERO DIVERSO DA ZERO"
+  },
+  {
+    "id": "alg_eq_10",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "MOLTIPLICANDO TUTTI I TERMINI PER MENO UNO SI POSSONO CAMBIARE TUTTI I SEGNI DELL'EQUAZIONE"
+  },
+  {
+    "id": "alg_eq_11",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "PER ELIMINARE I DENOMINATORI SI MOLTIPLICANO ENTRAMBI I MEMBRI PER IL MINIMO COMUNE MULTIPLO"
+  },
+  {
+    "id": "alg_eq_12",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "UN'EQUAZIONE DI PRIMO GRADO IN FORMA NORMALE SI SCRIVE NELLA FORMA A PER X UGUALE A B"
+  },
+  {
+    "id": "alg_eq_13",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "UN'EQUAZIONE SI DICE DETERMINATA QUANDO AMMETTE UNA SOLA E UNICA SOLUZIONE REALE"
+  },
+  {
+    "id": "alg_eq_14",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "UN'EQUAZIONE SI DICE INDETERMINATA QUANDO ZERO PER X È UGUALE A ZERO E HA INFINITE SOLUZIONI"
+  },
+  {
+    "id": "alg_eq_15",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "UN'EQUAZIONE SI DICE IMPOSSIBILE QUANDO ZERO PER X È UGUALE A UN NUMERO DIVERSO DA ZERO"
+  },
+  {
+    "id": "alg_eq_16",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "LA VERIFICA CONSISTE NEL SOSTITUIRE LA SOLUZIONE TROVATA NELL'EQUAZIONE DI PARTENZA"
+  },
+  {
+    "id": "alg_eq_17",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "NEI PROBLEMI CON LE EQUAZIONI SI INDIVIDUA L'INCOGNITA E SI TRADUCE IL TESTO IN FORMULA"
+  },
+  {
+    "id": "alg_eq_18",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "UNA SOLUZIONE DI UN PROBLEMA DEVE ESSERE SEMPRE ACCETTABILE RISPETTO ALLA REALTÀ"
+  },
+  {
+    "id": "alg_eq_19",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "UNA DISEQUAZIONE È UNA DISUGUAGLIANZA TRA DUE ESPRESSIONI CONTENENTE UN'INCOGNITA"
+  },
+  {
+    "id": "alg_eq_20",
+    "category": "ALGEBRA",
+    "topic": "Le equazioni",
+    "phrase": "SE SI MOLTIPLICA O SI DIVIDE UNA DISEQUAZIONE PER UN NUMERO NEGATIVO IL VERSO SI CAPOVOLGE"
+  },
+  {
+    "id": "alg_op_01",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "NELL'ADDIZIONE TRA DUE NUMERI CONCORDI SI SOMMANO I VALORI ASSOLUTI E SI MANTIENE IL SEGNO"
+  },
+  {
+    "id": "alg_op_02",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "NELL'ADDIZIONE TRA DUE NUMERI DISCORDI SI SOTTRAGGONO I VALORI ASSOLUTI CON IL SEGNO DEL MAGGIORE"
+  },
+  {
+    "id": "alg_op_03",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "LA SOMMA DI DUE NUMERI OPPOSTI È SEMPRE UGUALE A ZERO CHE È L'ELEMENTO NEUTRO"
+  },
+  {
+    "id": "alg_op_04",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "NELLA SOTTRAZIONE TRA NUMERI RELATIVI SI ADDIZIONA AL PRIMO L'OPPOSTO DEL SECONDO NUMERO"
+  },
+  {
+    "id": "alg_op_05",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "SE DAVANTI A UNA PARENTESI C'È IL SEGNO PIÙ I SEGNI DEI TERMINI INTERNI RIMANGONO INVARIATI"
+  },
+  {
+    "id": "alg_op_06",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "SE DAVANTI A UNA PARENTESI C'È IL SEGNO MENO TUTTI I TERMINI INTERNI CAMBIANO DI SEGNO"
+  },
+  {
+    "id": "alg_op_07",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "L'ADDIZIONE ALGEBRICA UNIFICA LE OPERAZIONI DI ADDIZIONE E SOTTRAZIONE IN UN'UNICA SEQUENZA"
+  },
+  {
+    "id": "alg_op_08",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "IL PRODOTTO DI DUE NUMERI CONCORDI È SEMPRE UN NUMERO CON SEGNO POSITIVO"
+  },
+  {
+    "id": "alg_op_09",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "IL PRODOTTO DI DUE NUMERI DISCORDI È SEMPRE UN NUMERO CON SEGNO NEGATIVO"
+  },
+  {
+    "id": "alg_op_10",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "IL QUOZIENTE DI DUE NUMERI RELATIVI SEGUE LA STESSA REGOLA DEI SEGNI DELLA MOLTIPLICAZIONE"
+  },
+  {
+    "id": "alg_op_11",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "CON TANTI FATTORI IL SEGNO È POSITIVO SE I SEGNI MENO SONO PARI E NEGATIVO SE SONO DISPARI"
+  },
+  {
+    "id": "alg_op_12",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "IN MATEMATICA NON È MAI POSSIBILE DIVIDERE UN NUMERO PER ZERO"
+  },
+  {
+    "id": "alg_op_13",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "ZERO DIVISO PER QUALSIASI NUMERO DIVERSO DA ZERO DÀ SEMPRE COME RISULTATO ZERO"
+  },
+  {
+    "id": "alg_op_14",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "NELLE ESPRESSIONI ALGEBRICHE SI RISOLVONO PRIMA LE PARENTESI TONDE POI LE QUADRE E LE GRAFFE"
+  },
+  {
+    "id": "alg_op_15",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "L'ORDINE DELLE OPERAZIONI PREVEDE PRIMA LE POTENZE POI MOLTIPLICAZIONI E DIVISIONI INFINE LE SOMME"
+  },
+  {
+    "id": "alg_op_16",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "UNA POTENZA CON BASE NEGATIVA ED ESPONENTE PARI DÀ SEMPRE UN RISULTATO POSITIVO"
+  },
+  {
+    "id": "alg_op_17",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "UNA POTENZA CON BASE NEGATIVA ED ESPONENTE DISPARI DÀ SEMPRE UN RISULTATO NEGATIVO"
+  },
+  {
+    "id": "alg_op_18",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "SENZA LE PARENTESI L'ESPONENTE AGISCE SOLTANTO SUL NUMERO E NON SUL SEGNO MENO DAVANTI"
+  },
+  {
+    "id": "alg_op_19",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "UN NUMERO ELEVATO A UN ESPONENTE NEGATIVO DIVENTA IL RECIPROCO CON ESPONENTE POSITIVO"
+  },
+  {
+    "id": "alg_op_20",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "LA NOTAZIONE SCIENTIFICA SCRIVE UN NUMERO COME PRODOTTO TRA UN VALORE TRA UNO E DIECI E UNA POTENZA DI DIECI"
+  },
+  {
+    "id": "alg_op_21",
+    "category": "ALGEBRA",
+    "topic": "Le operazioni con i numeri relativi",
+    "phrase": "LA RADICE QUADRATA DI UN NUMERO NEGATIVO NON ESISTE NELL'INSIEME DEI NUMERI REALI"
+  },
+  {
+    "id": "ari_ins_01",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "UN INSIEME È UN GRUPPO DI ELEMENTI DETERMINATO DA UN CRITERIO OGGETTIVO E PRECISO"
+  },
+  {
+    "id": "ari_ins_02",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "UN ELEMENTO APPARTIENE A UN INSIEME SE RISPETTA LA PROPRIETÀ FONDAMENTALE DI QUEL GRUPPO"
+  },
+  {
+    "id": "ari_ins_03",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "UN INSIEME SI DICE FINITO QUANDO È POSSIBILE CONTARE TUTTI I SUOI ELEMENTI"
+  },
+  {
+    "id": "ari_ins_04",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "UN INSIEME SI DICE INFINITO QUANDO I SUOI ELEMENTI NON FINISCONO MAI COME I NUMERI NATURALI"
+  },
+  {
+    "id": "ari_ins_05",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "L'INSIEME VUOTO È UN INSIEME SPECIALE CHE NON CONTIENE ALCUN ELEMENTO"
+  },
+  {
+    "id": "ari_ins_06",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "NELLA RAPPRESENTAZIONE PER ELENCAZIONE TUTTI GLI ELEMENTI VENGONO SCRITTI TRA PARENTESI GRAFFE"
+  },
+  {
+    "id": "ari_ins_07",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "NELLA RAPPRESENTAZIONE PER CARATTERISTICA SI ENUNCIA LA REGOLA COMUNE A TUTTI GLI ELEMENTI"
+  },
+  {
+    "id": "ari_ins_08",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "IL DIAGRAMMA DI EULERO VENN RAPPRESENTA GLI ELEMENTI ALL'INTERNO DI UNA LINEA CHIUSA"
+  },
+  {
+    "id": "ari_ins_09",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "UN INSIEME B È UN SOTTOINSIEME DI A QUANDO TUTTI I SUOI ELEMENTI STANNO ANCHE IN A"
+  },
+  {
+    "id": "ari_ins_10",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "L'INTERSEZIONE TRA DUE INSIEMI CONTIENE SOLTANTO GLI ELEMENTI IN COMUNE TRA ENTRAMBI"
+  },
+  {
+    "id": "ari_ins_11",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "L'UNIONE TRA DUE INSIEMI CONTIENE TUTTI GLI ELEMENTI DI ENTRAMBI PRESI UNA VOLTA SOLA"
+  },
+  {
+    "id": "ari_ins_12",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "DUE INSIEMI SI DICONO DISGIUNTI QUANDO NON HANNO ALCUN ELEMENTO IN COMUNE"
+  },
+  {
+    "id": "ari_ins_13",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "LA FREQUENZA INDICA IL NUMERO DI VOLTE CHE UN DATO SI RIPETE IN UN'INDAGINE STATISTICA"
+  },
+  {
+    "id": "ari_ins_14",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "L'IDEOGRAMMA È UN GRAFICO IN CUI UN SIMBOLO O DISEGNO RAPPRESENTA UNA QUANTITÀ FISSA"
+  },
+  {
+    "id": "ari_ins_15",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "NEL DIAGRAMMA A BARRE L'ALTEZZA DI CIASCUNA COLONNA È PROPORZIONALE AL DATO MISURATO"
+  },
+  {
+    "id": "ari_ins_16",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "IL DIAGRAMMA CARTESIANO MOSTRA COME VARIA UN FENOMENO NEL CORSO DEL TEMPO"
+  },
+  {
+    "id": "ari_ins_17",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "SULL'ASSE DELLE ASCISSE SI METTE LA VARIABILE INDIPENDENTE COME IL TEMPO"
+  },
+  {
+    "id": "ari_ins_18",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "SULL'ASSE DELLE ORDINATE SI RIPORTA IL VALORE DELLA GRANDEZZA OSSERVATA"
+  },
+  {
+    "id": "ari_ins_19",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "UNA TABELLA DI DATI PERMETTE DI ORGANIZZARE LE INFORMAZIONI IN RIGHE E COLONNE ORDINATE"
+  },
+  {
+    "id": "ari_ins_20",
+    "category": "ARITMETICA",
+    "topic": "Insiemi, tabelle e grafici",
+    "phrase": "OGNI INSIEME SI INDICA DI SOLITO CON UNA LETTERA MAIUSCOLA DELL'ALFABETO"
+  },
+  {
+    "id": "ari_fraz_01",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "UNA FRAZIONE DIVIDE UN INTERO IN PARTI UGUALI E NE CONSIDERA ALCUNE"
+  },
+  {
+    "id": "ari_fraz_02",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "IL NUMERATORE SI TROVA SOPRA LA LINEA DI FRAZIONE E CONTA LE PARTI PRESE IN ESAME"
+  },
+  {
+    "id": "ari_fraz_03",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "IL DENOMINATORE SI TROVA SOTTO LA LINEA DI FRAZIONE E INDICA LE PARTI IN CUI È DIVISO L'INTERO"
+  },
+  {
+    "id": "ari_fraz_04",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "L'UNITÀ FRAZIONARIA È UNA SOLA DELLE PARTI UGUALI IN CUI È DIVISO L'INTERO"
+  },
+  {
+    "id": "ari_fraz_05",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "PER CALCOLARE LA FRAZIONE DI UN NUMERO SI DIVIDE PER IL DENOMINATORE E SI MOLTIPLICA PER IL NUMERATORE"
+  },
+  {
+    "id": "ari_fraz_06",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "UNA FRAZIONE PROPRIA HA IL NUMERATORE MINORE DEL DENOMINATORE E VALE MENO DI UN INTERO"
+  },
+  {
+    "id": "ari_fraz_07",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "UNA FRAZIONE IMPROPRIA HA IL NUMERATORE MAGGIORE DEL DENOMINATORE E VALE PIÙ DI UN INTERO"
+  },
+  {
+    "id": "ari_fraz_08",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "UNA FRAZIONE APPARENTE HA IL NUMERATORE MULTIPLO DEL DENOMINATORE E RAPPRESENTA UNO O PIÙ INTERI"
+  },
+  {
+    "id": "ari_fraz_09",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "UN NUMERO MISTO È FORMATO DA UN NUMERO INTERO PIÙ UNA FRAZIONE PROPRIA"
+  },
+  {
+    "id": "ari_fraz_10",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "LA FRAZIONE COMPLEMENTARE RAPPRESENTA LA PARTE CHE MANCA PER FORMARE L'INTERO COMPLETO"
+  },
+  {
+    "id": "ari_fraz_11",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "DUE FRAZIONI SI DICONO EQUIVALENTI QUANDO RAPPRESENTANO LA STESSA QUANTITÀ DELL'INTERO"
+  },
+  {
+    "id": "ari_fraz_12",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "LA PROPRIETÀ INVARIANTIVA DICE CHE MOLTIPLICANDO O DIVIDENDO ENTRAMBI I TERMINI IL VALORE NON CAMBIA"
+  },
+  {
+    "id": "ari_fraz_13",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "SEMPLIFICARE UNA FRAZIONE SIGNIFICA DIVIDERE NUMERATORE E DENOMINATORE PER UNO STESSO DIVISORE"
+  },
+  {
+    "id": "ari_fraz_14",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "UNA FRAZIONE È IRRIDUCIBILE QUANDO NUMERATORE E DENOMINATORE SONO NUMERI PRIMI TRA LORO"
+  },
+  {
+    "id": "ari_fraz_15",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "UNA PERCENTUALE È UNA FRAZIONE SPECIALE CHE HA COME DENOMINATORE IL NUMERO CENTO"
+  },
+  {
+    "id": "ari_fraz_16",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "TRA DUE FRAZIONI CON LO STESSO DENOMINATORE È MAGGIORE QUELLA CON IL NUMERATORE PIÙ GRANDE"
+  },
+  {
+    "id": "ari_fraz_17",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "TRA DUE FRAZIONI CON LO STESSO NUMERATORE È MAGGIORE QUELLA CON IL DENOMINATORE PIÙ PICCOLO"
+  },
+  {
+    "id": "ari_fraz_18",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "UNA FRAZIONE PROPRIA È SEMPRE MINORE DI QUALSIASI FRAZIONE IMPROPRIA"
+  },
+  {
+    "id": "ari_fraz_19",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "IL PRODOTTO A CROCE PERMETTE DI CONFRONTARE FACILMENTE DUE FRAZIONI CON DENOMINATORI DIVERSI"
+  },
+  {
+    "id": "ari_fraz_20",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "SULLA RETTA DEI NUMERI DUE FRAZIONI EQUIVALENTI OCCUPANO ESATTAMENTE LA STESSA POSIZIONE"
+  },
+  {
+    "id": "ari_fraz_21",
+    "category": "ARITMETICA",
+    "topic": "Le frazioni",
+    "phrase": "NEL MODELLO A BARRE L'INTERO VIENE RAPPRESENTATO CON UNA STRISCIA SUDDIVISA IN PARTI UGUALI"
+  },
+  {
+    "id": "ari_opfraz_01",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "PER SOMMARE FRAZIONI CON LO STESSO DENOMINATORE SI SOMMANO I NUMERATORI E IL DENOMINATORE RESTA UGUALE"
+  },
+  {
+    "id": "ari_opfraz_02",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "QUANDO I DENOMINATORI SONO DIVERSI SI CALCOLA IL MINIMO COMUNE DENOMINATORE CON IL MINIMO COMUNE MULTIPLO"
+  },
+  {
+    "id": "ari_opfraz_03",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "NELLA SOMMA DI FRAZIONI I DENOMINATORI NON SI DEVONO MAI ADDIZIONARE TRA LORO"
+  },
+  {
+    "id": "ari_opfraz_04",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "PER SOMMARE UN NUMERO INTERO A UNA FRAZIONE SI TRASFORMA L'INTERO IN FRAZIONE CON LO STESSO DENOMINATORE"
+  },
+  {
+    "id": "ari_opfraz_05",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "NEL PRODOTTO DI FRAZIONI SI MOLTIPLICANO TRA LORO I NUMERATORI E TRA LORO I DENOMINATORI"
+  },
+  {
+    "id": "ari_opfraz_06",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "QUANDO SI CALCOLA LA FRAZIONE DI UN NUMERO LA PAROLA DI EQUIVALE ALL'OPERAZIONE DI MOLTIPLICAZIONE"
+  },
+  {
+    "id": "ari_opfraz_07",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "PRIMA DI MOLTIPLICARE CONVIENE SEMPRE ESEGUIRE LA SEMPLIFICAZIONE A CROCE"
+  },
+  {
+    "id": "ari_opfraz_08",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "LA FRAZIONE INVERSA O RECIPROCA SI OTTIENE SCAMBIANDO DI POSTO IL NUMERATORE CON IL DENOMINATORE"
+  },
+  {
+    "id": "ari_opfraz_09",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "LA DIVISIONE TRA FRAZIONI SI TRASFORMA NELLA MOLTIPLICAZIONE DELLA PRIMA FRAZIONE PER L'INVERSA DELLA SECONDA"
+  },
+  {
+    "id": "ari_opfraz_10",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "DIVIDERE UN NUMERO PER UNA FRAZIONE SIGNIFICA SCOPRIRE QUANTE VOLTE LA FRAZIONE È CONTENUTA IN ESSO"
+  },
+  {
+    "id": "ari_opfraz_11",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "PER ELEVARE A POTENZA UNA FRAZIONE SI ELEVANO ALL'ESPONENTE SIA IL NUMERATORE SIA IL DENOMINATORE"
+  },
+  {
+    "id": "ari_opfraz_12",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "ALLE POTENZE DI FRAZIONI SI APPLICANO LE STESSE IDENTICHE PROPRIETÀ DELLE POTENZE CON I NUMERI NATURALI"
+  },
+  {
+    "id": "ari_opfraz_13",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "NELLE ESPRESSIONI CON LE FRAZIONI SI ESEGUONO PRIMA LE POTENZE POI MOLTIPLICAZIONI E DIVISIONI INFINE LE SOMME"
+  },
+  {
+    "id": "ari_opfraz_14",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "L'ORDINE DELLE PARENTESI PREVEDE DI RISOLVERE PRIMA LE TONDE POI LE QUADRE E INFINE LE GRAFFE"
+  },
+  {
+    "id": "ari_opfraz_15",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "SEMPLIFICARE LE FRAZIONI APPENA POSSIBILE RENDE I CALCOLI PIÙ RAPIDI E SICURI"
+  },
+  {
+    "id": "ari_opfraz_16",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "NEI PROBLEMI CON I SEGMENTI LA FRAZIONE INDICA IL RAPPORTO TRA LE PARTI DELLE DUE GRANDEZZE"
+  },
+  {
+    "id": "ari_opfraz_17",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "QUANDO SI CONOSCE LA SOMMA SI DIVIDE PER LA SOMMA DELLE PARTI PER TROVARE UNA PARTE"
+  },
+  {
+    "id": "ari_opfraz_18",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "QUANDO SI CONOSCE LA DIFFERENZA SI DIVIDE PER LA DIFFERENZA DELLE PARTI PER TROVARE UNA PARTE"
+  },
+  {
+    "id": "ari_opfraz_19",
+    "category": "ARITMETICA",
+    "topic": "Le operazioni con le frazioni",
+    "phrase": "PER VERIFICARE UN PROBLEMA SUI SEGMENTI SI RICALCOLA LA SOMMA O LA DIFFERENZA DEI DUE RISULTATI"
+  },
+  {
+    "id": "ari_pot_01",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "UNA POTENZA È UNA MOLTIPLICAZIONE ABBREVIATA FORMATA DA TUTTI FATTORI UGUALI TRA LORO"
+  },
+  {
+    "id": "ari_pot_02",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "LA BASE DI UNA POTENZA È IL FATTORE NUMERICO CHE VIENE MOLTIPLICATO PIÙ VOLTE"
+  },
+  {
+    "id": "ari_pot_03",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "L'ESPONENTE DI UNA POTENZA INDICA QUANTE VOLTE LA BASE DEVE ESSERE MOLTIPLICATA PER SE STESSA"
+  },
+  {
+    "id": "ari_pot_04",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "IL CALCOLO DI UNA POTENZA NON È MAI LA MOLTIPLICAZIONE TRA LA BASE E L'ESPONENTE"
+  },
+  {
+    "id": "ari_pot_05",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "ELEVARE UN NUMERO AL QUADRATO SIGNIFICA ASSEGNARE L'ESPONENTE DUE COME L'AREA DEL QUADRATO"
+  },
+  {
+    "id": "ari_pot_06",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "ELEVARE UN NUMERO AL CUBO SIGNIFICA ASSEGNARE L'ESPONENTE TRE COME IL VOLUME DI UN CUBO"
+  },
+  {
+    "id": "ari_pot_07",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "UNA POTENZA DI DIECI SI SCRIVE CON IL NUMERO UNO SEGUITO DA TANTI ZERI QUANTI INDICATI DALL'ESPONENTE"
+  },
+  {
+    "id": "ari_pot_08",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "QUALSIASI NUMERO ELEVATO ALL'ESPONENTE UNO RESTA SEMPRE UGUALE A SE STESSO"
+  },
+  {
+    "id": "ari_pot_09",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "OGNI NUMERO DIVERSO DA ZERO ELEVATO ALL'ESPONENTE ZERO È SEMPRE UGUALE A UNO"
+  },
+  {
+    "id": "ari_pot_10",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "IL NUMERO UNO ELEVATO A QUALUNQUE ESPONENTE DÀ SEMPRE COME RISULTATO UNO"
+  },
+  {
+    "id": "ari_pot_11",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "IL NUMERO ZERO ELEVATO A QUALSIASI ESPONENTE POSITIVO DÀ SEMPRE COME RISULTATO ZERO"
+  },
+  {
+    "id": "ari_pot_12",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "NEL PRODOTTO DI POTENZE CON LA STESSA BASE SI MANTIENE LA BASE E SI SOMMANO GLI ESPONENTI"
+  },
+  {
+    "id": "ari_pot_13",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "NEL QUOZIENTE DI POTENZE CON LA STESSA BASE SI MANTIENE LA BASE E SI SOTTRAGGONO GLI ESPONENTI"
+  },
+  {
+    "id": "ari_pot_14",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "NELLA POTENZA DI POTENZA SI MANTIENE LA BASE E SI MOLTIPLICANO TRA LORO GLI ESPONENTI"
+  },
+  {
+    "id": "ari_pot_15",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "NEL PRODOTTO DI POTENZE CON LO STESSO ESPONENTE SI MOLTIPLICANO LE BASI E SI MANTIENE L'ESPONENTE"
+  },
+  {
+    "id": "ari_pot_16",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "NEL QUOZIENTE DI POTENZE CON LO STESSO ESPONENTE SI DIVIDONO LE BASI E SI MANTIENE L'ESPONENTE"
+  },
+  {
+    "id": "ari_pot_17",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "NON ESISTE ALCUNA SCORCIATOIA PER LA SOMMA O DIFFERENZA DI POTENZE CHE VANNO PRIMA CALCOLATE"
+  },
+  {
+    "id": "ari_pot_18",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "LA NOTAZIONE SCIENTIFICA RAPPRESENTA UN NUMERO CON UNA SOLA CIFRA DIVERSA DA ZERO PRIMA DELLA VIRGOLA E UNA POTENZA DI DIECI"
+  },
+  {
+    "id": "ari_pot_19",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "L'ORDINE DI GRANDEZZA DI UN NUMERO È LA POTENZA DI DIECI CHE PIÙ SI AVVICINA AL SUO VALORE"
+  },
+  {
+    "id": "ari_pot_20",
+    "category": "ARITMETICA",
+    "topic": "Le potenze",
+    "phrase": "NELLA NOTAZIONE ESPONENZIALE SI POSSONO SCRIVERE COMODAMENTE NUMERI MOLTO GRANDI"
+  },
+  {
+    "id": "ari_4op_01",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "NELL'ADDIZIONE I NUMERI CHE SI METTONO INSIEME SI CHIAMANO ADDENDI E IL RISULTATO È LA SOMMA"
+  },
+  {
+    "id": "ari_4op_02",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "LA PROPRIETÀ COMMUTATIVA DELL'ADDIZIONE AFFERMA CHE CAMBIANDO L'ORDINE DEGLI ADDENDI IL RISULTATO NON CAMBIA"
+  },
+  {
+    "id": "ari_4op_03",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "LA PROPRIETÀ ASSOCIATIVA PERMETTE DI SOSTITUIRE DUE O PIÙ ADDENDI CON LA LORO SOMMA"
+  },
+  {
+    "id": "ari_4op_04",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "NEI CALCOLI IN COLONNA È FONDAMENTALE INCOLONNARE PERFETTAMENTE LE UNITÀ E LE VIRGOLE"
+  },
+  {
+    "id": "ari_4op_05",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "NELLA SOTTRAZIONE IL PRIMO NUMERO È IL MINUENDO IL SECONDO È IL SOTTRAENDO E IL RISULTATO È LA DIFFERENZA"
+  },
+  {
+    "id": "ari_4op_06",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "LA PROPRIETÀ INVARIANTIVA DELLA SOTTRAZIONE NON MODIFICA LA DIFFERENZA AGGIUNGENDO O TOGLIENDO LO STESSO NUMERO A ENTRAMBI"
+  },
+  {
+    "id": "ari_4op_07",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "LA PROVA DELLA SOTTRAZIONE SI ESEGUE ADDIZIONANDO LA DIFFERENZA AL SOTTRAENDO PER OTTENERE IL MINUENDO"
+  },
+  {
+    "id": "ari_4op_08",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "NELLA MOLTIPLICAZIONE I NUMERI CHE SI MOLTIPLICANO SONO I FATTORI E IL RISULTATO SI CHIAMA PRODOTTO"
+  },
+  {
+    "id": "ari_4op_09",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "LA PROPRIETÀ DISTRIBUTIVA PERMETTE DI SCOMPORRE UN FATTORE E MOLTIPLICARE CIASCUNA PARTE PER L'ALTRO"
+  },
+  {
+    "id": "ari_4op_10",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "IL NUMERO UNO È L'ELEMENTO NEUTRO DELLA MOLTIPLICAZIONE PERCHÉ NON CAMBIA IL VALORE DEL FATTORE"
+  },
+  {
+    "id": "ari_4op_11",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "IL NUMERO ZERO È L'ELEMENTO ASSORBENTE DELLA MOLTIPLICAZIONE PERCHÉ IL RISULTATO È SEMPRE ZERO"
+  },
+  {
+    "id": "ari_4op_12",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "NELLA DIVISIONE IL NUMERO DA DIVIDERE È IL DIVIDENDO E QUELLO CHE DIVIDE È IL DIVISORE"
+  },
+  {
+    "id": "ari_4op_13",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "IL RISULTATO DELLA DIVISIONE ESATTA SI CHIAMA QUOZIENTE MENTRE QUELLO CON IL RESTO È IL QUOTO"
+  },
+  {
+    "id": "ari_4op_14",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "IL RESTO DI UNA DIVISIONE INTERA DEVE ESSERE SEMPRE MINORE DEL DIVISORE"
+  },
+  {
+    "id": "ari_4op_15",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "NON È MAI POSSIBILE ESEGUIRE UNA DIVISIONE AVENDO ZERO COME DIVISORE"
+  },
+  {
+    "id": "ari_4op_16",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "NELLE ESPRESSIONI SENZA PARENTESI SI RISOLVONO PRIMA LE MOLTIPLICAZIONI E LE DIVISIONI POI ADDIZIONI E SOTTRAZIONI"
+  },
+  {
+    "id": "ari_4op_17",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "LE OPERAZIONI DENTRO LE PARENTESI SI RISOLVONO PARTENDO DALLE TONDE POI LE QUADRE E INFINE LE GRAFFE"
+  },
+  {
+    "id": "ari_4op_18",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "NEL METODO DEI PROBLEMI SI INDIVIDUANO I DATI LA DOMANDA E SI IMPOSTA LA STRATEGIA RISOLUTIVA"
+  },
+  {
+    "id": "ari_4op_19",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "IL MODELLO DEI SEGMENTI PERMETTE DI VISUALIZZARE CON CHIAREZZA LE RELAZIONI TRA LE QUANTITÀ"
+  },
+  {
+    "id": "ari_4op_20",
+    "category": "ARITMETICA",
+    "topic": "Le quattro operazioni",
+    "phrase": "LA PROVA DI UN'OPERAZIONE SERVE A VERIFICARE LA CORRETTEZZA DEI CALCOLI APPENA ESEGUITI"
+  },
+  {
+    "id": "ari_muldiv_01",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "I MULTIPLI DI UN NUMERO SI OTTENGONO MOLTIPLICANDOLO PER TUTTI I NUMERI NATURALI E SONO INFINITI"
+  },
+  {
+    "id": "ari_muldiv_02",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "UN NUMERO È DIVISORE DI UN ALTRO SE LA DIVISIONE TRA I DUE DÀ COME RESTO ZERO"
+  },
+  {
+    "id": "ari_muldiv_03",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "I DIVISORI DI UN QUALSIASI NUMERO NATURALE DIVERSO DA ZERO SONO SEMPRE IN NUMERO FINITO"
+  },
+  {
+    "id": "ari_muldiv_04",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "IL PIÙ PICCOLO DIVISORE DI OGNI NUMERO È UNO E IL PIÙ GRANDE È IL NUMERO STESSO"
+  },
+  {
+    "id": "ari_muldiv_05",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "UN NUMERO È DIVISIBILE PER DUE SE LA SUA ULTIMA CIFRA È PARI CIOÈ ZERO DUE QUATTRO SEI O OTTO"
+  },
+  {
+    "id": "ari_muldiv_06",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "UN NUMERO È DIVISIBILE PER CINQUE SE LA SUA ULTIMA CIFRA TERMINA CON ZERO OPPURE CON CINQUE"
+  },
+  {
+    "id": "ari_muldiv_07",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "UN NUMERO È DIVISIBILE PER DIECI SE LA SUA ULTIMA CIFRA TERMINA ESATTAMENTE CON ZERO"
+  },
+  {
+    "id": "ari_muldiv_08",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "UN NUMERO È DIVISIBILE PER TRE O PER NOVE SE LA SOMMA DELLE SUE CIFRE È DIVISIBILE PER TRE O NOVE"
+  },
+  {
+    "id": "ari_muldiv_09",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "UN NUMERO È DIVISIBILE PER QUATTRO SE LE SUE ULTIME DUE CIFRE FORMANO UN MULTIPLO DI QUATTRO"
+  },
+  {
+    "id": "ari_muldiv_10",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "UN NUMERO SI DICE PRIMO SE HA ESATTAMENTE DUE SOLI DIVISORI CHE SONO UNO E SE STESSO"
+  },
+  {
+    "id": "ari_muldiv_11",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "UN NUMERO SI DICE COMPOSTO QUANDO POSSIEDE ALTRI DIVISORI OLTRE A UNO E A SE STESSO"
+  },
+  {
+    "id": "ari_muldiv_12",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "IL NUMERO UNO NON È UN NUMERO PRIMO E IL NUMERO DUE È L'UNICO NUMERO PRIMO PARI"
+  },
+  {
+    "id": "ari_muldiv_13",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "SCOMPORRE IN FATTORI PRIMI SIGNIFICA SCRIVERE UN NUMERO SOTTO FORMA DI PRODOTTO DI SOLI NUMERI PRIMI"
+  },
+  {
+    "id": "ari_muldiv_14",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "NEL METODO DELLE DIVISIONI SUCCESSIVE SI DIVIDE SEMPRE PER IL PIÙ PICCOLO NUMERO PRIMO POSSIBILE"
+  },
+  {
+    "id": "ari_muldiv_15",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "OGNI ZERO ALLA FINE DI UN NUMERO CORRISPONDE AL PRODOTTO TRA UN FATTORE DUE E UN FATTORE CINQUE"
+  },
+  {
+    "id": "ari_muldiv_16",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "IL MASSIMO COMUNE DIVISORE È IL PIÙ GRANDE TRA TUTTI I DIVISORI COMUNI A PIÙ NUMERI"
+  },
+  {
+    "id": "ari_muldiv_17",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "PER CALCOLARE IL MASSIMO COMUNE DIVISORE SI PRENDONO I SOLI FATTORI COMUNI CON L'ESPONENTE PIÙ PICCOLO"
+  },
+  {
+    "id": "ari_muldiv_18",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "DUE NUMERI SI DICONO PRIMI TRA LORO QUANDO IL LORO MASSIMO COMUNE DIVISORE È UGUALE A UNO"
+  },
+  {
+    "id": "ari_muldiv_19",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "IL MINIMO COMUNE MULTIPLO È IL PIÙ PICCOLO MULTIPLO POSITIVO IN COMUNE TRA PIÙ NUMERI"
+  },
+  {
+    "id": "ari_muldiv_20",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "PER CALCOLARE IL MINIMO COMUNE MULTIPLO SI PRENDONO TUTTI I FATTORI COMUNI E NON COMUNI CON IL MASSIMO ESPONENTE"
+  },
+  {
+    "id": "ari_muldiv_21",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "IL MASSIMO COMUNE DIVISORE SERVE PER SUDDIVIDERE QUANTITÀ DIVERSE NEL MAGGIOR NUMERO DI PARTI UGUALI"
+  },
+  {
+    "id": "ari_muldiv_22",
+    "category": "ARITMETICA",
+    "topic": "Multipli e divisori",
+    "phrase": "IL MINIMO COMUNE MULTIPLO SERVE PER CALCOLARE QUANDO DUE O PIÙ EVENTI PERIODICI ACCADRANNO INSIEME"
+  },
+  {
+    "id": "ari_natdec_01",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "I NUMERI NATURALI SERVONO PER CONTARE INIZIANO DALLO ZERO E FORMANO UN INSIEME INFINITO"
+  },
+  {
+    "id": "ari_natdec_02",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "OGNI NUMERO NATURALE HA UN PRECEDENTE CHE VALE MENO UNO E UN SUCCESSIVO CHE VALE PIÙ UNO"
+  },
+  {
+    "id": "ari_natdec_03",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "SULLA SEMIRETTA GRADUATA IL PUNTO ZERO RAPPRESENTA L'ORIGINE E I PASSI SONO TUTTI UGUALI"
+  },
+  {
+    "id": "ari_natdec_04",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "I NUMERI CARDINALI INDICANO UNA QUANTITÀ MENTRE I NUMERI ORDINALI INDICANO UNA POSIZIONE"
+  },
+  {
+    "id": "ari_natdec_05",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "IL NOSTRO SISTEMA DI NUMERAZIONE È DECIMALE PERCHÉ SI BASA SU RAGGRUPPAMENTI DI DIECI UNITÀ"
+  },
+  {
+    "id": "ari_natdec_06",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "DIECI UNITÀ FORMANO UNA DECINA E DIECI DECINE FORMANO UN CENTINAIO"
+  },
+  {
+    "id": "ari_natdec_07",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "DIECI CENTINAIA FORMANO UN MIGLIAIO CHE EQUIVALE A MILLE UNITÀ SEMPLICI"
+  },
+  {
+    "id": "ari_natdec_08",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "IL SISTEMA È POSIZIONALE PERCHÉ IL VALORE DI UNA CIFRA DIPENDE DAL POSTO CHE OCCUPA NEL NUMERO"
+  },
+  {
+    "id": "ari_natdec_09",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "I NUMERI GRANDI SI LEGGONO SUDDIVIDENDO LE CIFRE IN CLASSI DI TRE PARTENDO DA DESTRA"
+  },
+  {
+    "id": "ari_natdec_10",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "IL SIMBOLO MINORE HA LA PUNTA RIVOLTA SEMPRE VERSO IL NUMERO PIÙ PICCOLO"
+  },
+  {
+    "id": "ari_natdec_11",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "CONFRONTANDO DUE NUMERI NATURALI È SEMPRE MAGGIORE QUELLO FORMATO DA PIÙ CIFRE"
+  },
+  {
+    "id": "ari_natdec_12",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "UN NUMERO DECIMALE È FORMATO DA UNA PARTE INTERA E DA UNA PARTE DECIMALE SEPARATE DALLA VIRGOLA"
+  },
+  {
+    "id": "ari_natdec_13",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "I DECIMI I CENTESIMI E I MILLESIMI RAPPRESENTANO L'UNITÀ DIVISA IN DIECI CENTO E MILLE PARTI UGUALI"
+  },
+  {
+    "id": "ari_natdec_14",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "GLI ZERI AGGIUNTI IN FONDO ALLA PARTE DECIMALE DI UN NUMERO NON NE MODIFICANO IL VALORE"
+  },
+  {
+    "id": "ari_natdec_15",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "NEL CONFRONTO TRA DECIMALI SI OSSERVA PRIMA LA PARTE INTERA E POI LE CIFRE DECIMALI DA SINISTRA"
+  },
+  {
+    "id": "ari_natdec_16",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "AVERE PIÙ CIFRE DOPO LA VIRGOLA NON SIGNIFICA ESSERE AUTOMATICAMENTE UN NUMERO PIÙ GRANDE"
+  },
+  {
+    "id": "ari_natdec_17",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "NELLA SCRITTURA POLINOMIALE UN NUMERO SI SCRIVE COME SOMMA DEI VALORI DI TUTTE LE SUE CIFRE"
+  },
+  {
+    "id": "ari_natdec_18",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "SE IN UN NUMERO MANCA UNA POSIZIONE DI UN ORDINE SI INSERISCE LA CIFRA ZERO COME SEGNAPOSTO"
+  },
+  {
+    "id": "ari_natdec_19",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "ARROTONDARE UN NUMERO SIGNIFICA SOSTITUIRLO CON UN VALORE VICINO PIÙ COMODO PER I CALCOLI"
+  },
+  {
+    "id": "ari_natdec_20",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "SE LA PRIMA CIFRA ELIMINATA È MINORE DI CINQUE SI ARROTONDA PER DIFETTO LASCIANDO LA CIFRA UGUALE"
+  },
+  {
+    "id": "ari_natdec_21",
+    "category": "ARITMETICA",
+    "topic": "Numeri naturali e decimali",
+    "phrase": "SE LA PRIMA CIFRA ELIMINATA È CINQUE O SUPERIORE SI ARROTONDA PER ECCESSO AUMENTANDO LA CIFRA DI UNO"
+  },
+  {
+    "id": "geo_ang_01",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "UN ANGOLO È LA PARTE DI PIANO COMPRESA TRA DUE SEMIRETTE AVENTI LA STESSA ORIGINE"
+  },
+  {
+    "id": "geo_ang_02",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "IL VERTICE È IL PUNTO DI ORIGINE COMUNE ALLE DUE SEMIRETTE CHE FORMANO L'ANGOLO"
+  },
+  {
+    "id": "geo_ang_03",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "UN ANGOLO SI DICE CONVESSO QUANDO NON CONTIENE I PROLUNGAMENTI DEI SUOI LATI"
+  },
+  {
+    "id": "geo_ang_04",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "UN ANGOLO SI DICE CONCAVO QUANDO CONTIENE AL SUO INTERNO I PROLUNGAMENTI DEI LATI"
+  },
+  {
+    "id": "geo_ang_05",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "L'UNITÀ DI MISURA DEGLI ANGOLI È IL GRADO CHE CORRISPONDE ALLA TRECENTOSESSANTESIMA PARTE DELL'ANGOLO GIRO"
+  },
+  {
+    "id": "geo_ang_06",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "UN ANGOLO ACUTO HA UN'AMPIEZZA MINORE DI NOVANTA GRADI"
+  },
+  {
+    "id": "geo_ang_07",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "UN ANGOLO RETTO MISURA ESATTAMENTE NOVANTA GRADI E HA I LATI PERPENDICOLARI"
+  },
+  {
+    "id": "geo_ang_08",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "UN ANGOLO OTTUSO HA UN'AMPIEZZA COMPRESA TRA NOVANTA E CENTOOTTANTA GRADI"
+  },
+  {
+    "id": "geo_ang_09",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "L'ANGOLO PIATTO MISURA CENTOOTTANTA GRADI E I SUOI LATI SONO SEMIRETTE OPPOSTE"
+  },
+  {
+    "id": "geo_ang_10",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "L'ANGOLO GIRO MISURA TRECENTOSESSANTA GRADI E I SUOI LATI SONO SEMIRETTE COINCIDENTI"
+  },
+  {
+    "id": "geo_ang_11",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "IL GONIOMETRO È LO STRUMENTO GRADUATO USATO PER MISURARE E DISEGNARE GLI ANGOLI"
+  },
+  {
+    "id": "geo_ang_12",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "DUE ANGOLI SI DICONO CONSECUTIVI QUANDO HANNO LO STESSO VERTICE E UN LATO IN COMUNE"
+  },
+  {
+    "id": "geo_ang_13",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "DUE ANGOLI SI DICONO ADIACENTI SE SONO CONSECUTIVI E I LATI NON COMUNI STANNO SULLA STESSA RETTA"
+  },
+  {
+    "id": "geo_ang_14",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "DUE ANGOLI OPPOSTI AL VERTICE SONO SEMPRE PERFETTAMENTE CONGRUENTI TRA LORO"
+  },
+  {
+    "id": "geo_ang_15",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "LA BISETTRICE DI UN ANGOLO È LA SEMIRETTA CHE ESCE DAL VERTICE E LO DIVIDE IN DUE PARTI UGUALI"
+  },
+  {
+    "id": "geo_ang_16",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "DUE ANGOLI SI DICONO COMPLEMENTARI QUANDO LA LORO SOMMA È UN ANGOLO RETTO DI NOVANTA GRADI"
+  },
+  {
+    "id": "geo_ang_17",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "DUE ANGOLI SI DICONO SUPPLEMENTARI QUANDO LA LORO SOMMA È UN ANGOLO PIATTO DI CENTOOTTANTA GRADI"
+  },
+  {
+    "id": "geo_ang_18",
+    "category": "GEOMETRIA",
+    "topic": "Gli angoli",
+    "phrase": "DUE ANGOLI SI DICONO ESPLEMENTARI QUANDO LA LORO SOMMA È UN ANGOLO GIRO DI TRECENTOSESSANTA GRADI"
+  },
+  {
+    "id": "geo_mis_01",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "UNA GRANDEZZA È QUALSIASI PROPRIETÀ DI UN CORPO CHE PUÒ ESSERE MISURATA OGGETTIVAMENTE"
+  },
+  {
+    "id": "geo_mis_02",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "MISURARE SIGNIFICA STABILIRE QUANTE VOLTE L'UNITÀ DI MISURA SCELTA È CONTENUTA NELLA GRANDEZZA"
+  },
+  {
+    "id": "geo_mis_03",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "NEL SISTEMA INTERNAZIONALE L'UNITÀ FONDAMENTALE DI LUNGHEZZA È IL METRO"
+  },
+  {
+    "id": "geo_mis_04",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "NEL SISTEMA INTERNAZIONALE L'UNITÀ FONDAMENTALE DI MASSA È IL CHILOGRAMMO"
+  },
+  {
+    "id": "geo_mis_05",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "L'UNITÀ DI MISURA FONDAMENTALE PER LA CAPACITÀ DEI RECIPIENTI È IL LITRO"
+  },
+  {
+    "id": "geo_mis_06",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "DUE GRANDEZZE SI DICONO OMOGENEE QUANDO APPARTENGONO ALLA STESSA SPECIE E SI POSSONO CONFRONTARE"
+  },
+  {
+    "id": "geo_mis_07",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "NELLE EQUIVALENZE DI LUNGHEZZA OGNI GRADINO VERSO DESTRA SI MOLTIPLICA PER DIECI"
+  },
+  {
+    "id": "geo_mis_08",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "NELLE EQUIVALENZE DI LUNGHEZZA OGNI GRADINO VERSO SINISTRA SI DIVIDE PER DIECI"
+  },
+  {
+    "id": "geo_mis_09",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "NELLE EQUIVALENZE DI SUPERFICIE OGNI GRADINO RICHIEDE DI MOLTIPLICARE O DIVIDERE PER CENTO"
+  },
+  {
+    "id": "geo_mis_10",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "NELLE EQUIVALENZE DI VOLUME OGNI GRADINO RICHIEDE DI MOLTIPLICARE O DIVIDERE PER MILLE"
+  },
+  {
+    "id": "geo_mis_11",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "UN DECIMETRO CUBO DI VOLUME CORRISPONDE ESATTAMENTE ALLA CAPACITÀ DI UN LITRO"
+  },
+  {
+    "id": "geo_mis_12",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "LA MISURA DEL TEMPO NON È DECIMALE MA SEGUE IL SISTEMA SESSAGESIMALE DI SESSANTA IN SESSANTA"
+  },
+  {
+    "id": "geo_mis_13",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "UN MINUTO È FORMATO DA SESSANTA SECONDI E UN'ORA È FORMATA DA SESSANTA MINUTI"
+  },
+  {
+    "id": "geo_mis_14",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "UN CHILOMETRO CORRISPONDE ESATTAMENTE A UNA LUNGHEZZA DI MILLE METRI"
+  },
+  {
+    "id": "geo_mis_15",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "UN CHILOGRAMMO EQUIVALE ALLA MASSA DI MILLE GRAMMI"
+  },
+  {
+    "id": "geo_mis_16",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "UN METRO QUADRATO È L'AREA DI UN QUADRATO AVENTE IL LATO LUNGO UN METRO"
+  },
+  {
+    "id": "geo_mis_17",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "UN METRO CUBO RAPPRESENTA IL VOLUME DI UN CUBO CON LO SPIGOLO DI UN METRO"
+  },
+  {
+    "id": "geo_mis_18",
+    "category": "GEOMETRIA",
+    "topic": "Grandezze e misure",
+    "phrase": "LE GRANDEZZE ETEROGENEE APPARTENGONO A SPECIE DIVERSE E NON SI POSSONO MAI SOMMARE"
+  },
+  {
+    "id": "geo_pol_01",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "UN POLIGONO È LA PARTE DI PIANO DELIMITATA DA UNA LINEA SPEZZATA CHIUSA SEMPLICE"
+  },
+  {
+    "id": "geo_pol_02",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "I SEGMENTI CHE FORMANO LA SPEZZATA CHIUSA SONO I LATI DEL POLIGONO"
+  },
+  {
+    "id": "geo_pol_03",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "I PUNTI DI INCONTRO DEI LATI CONSECUTIVI SI CHIAMANO VERTICI DEL POLIGONO"
+  },
+  {
+    "id": "geo_pol_04",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "UN POLIGONO SI DICE CONVESSO SE NON VIENE ATTRAVERSATO DAL PROLUNGAMENTO DI ALCUN LATO"
+  },
+  {
+    "id": "geo_pol_05",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "UN POLIGONO SI DICE CONCAVO SE ALMENO UN PROLUNGAMENTO DEI SUOI LATI LO ATTRAVERSA"
+  },
+  {
+    "id": "geo_pol_06",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "IN OGNI POLIGONO OGNI LATO DEVE ESSERE MINORE DELLA SOMMA DI TUTTI GLI ALTRI LATI"
+  },
+  {
+    "id": "geo_pol_07",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "IL PERIMETRO DI UN POLIGONO È LA MISURA DELLA LUNGHEZZA COMPLESSIVA DEL SUO CONTORNO"
+  },
+  {
+    "id": "geo_pol_08",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "IL SEMIPERIMETRO DI UNA FIGURA CORRISPONDE ALLA METÀ ESATTA DEL SUO PERIMETRO"
+  },
+  {
+    "id": "geo_pol_09",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "DUE POLIGONI DIVERSI SI DICONO ISOPERIMETRICI QUANDO HANNO LO STESSO PERIMETRO"
+  },
+  {
+    "id": "geo_pol_10",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "UNA DIAGONALE È UN SEGMENTO CHE UNISCE DUE VERTICI NON CONSECUTIVI DI UN POLIGONO"
+  },
+  {
+    "id": "geo_pol_11",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "IL TRIANGOLO È L'UNICO POLIGONO CHE NON POSSIEDE ALCUNA DIAGONALE"
+  },
+  {
+    "id": "geo_pol_12",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "UN POLIGONO EQUILATERO HA TUTTI I LATI DELLA STESSA LUNGHEZZA COME IL ROMBO"
+  },
+  {
+    "id": "geo_pol_13",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "UN POLIGONO EQUIANGOLO HA TUTTI GLI ANGOLI INTERNI DELLA STESSA AMPIEZZA COME IL RETTANGOLO"
+  },
+  {
+    "id": "geo_pol_14",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "UN POLIGONO REGOLARE HA CONTEMPORANEAMENTE TUTTI I LATI E TUTTI GLI ANGOLI UGUALI"
+  },
+  {
+    "id": "geo_pol_15",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "L'ANGOLO INTERNO E IL CORRISPONDENTE ANGOLO ESTERNO DI UN POLIGONO SONO ADIACENTI E FANNO CENTOOTTANTA GRADI"
+  },
+  {
+    "id": "geo_pol_16",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "LA SOMMA DEGLI ANGOLI INTERNI DI UN TRIANGOLO È SEMPRE CENTOOTTANTA GRADI"
+  },
+  {
+    "id": "geo_pol_17",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "LA SOMMA DEGLI ANGOLI ESTERNI DI QUALSIASI POLIGONO CONVESSO È SEMPRE TRECENTOSESSANTA GRADI"
+  },
+  {
+    "id": "geo_pol_18",
+    "category": "GEOMETRIA",
+    "topic": "I poligoni",
+    "phrase": "PER CALCOLARE IL PERIMETRO DI UN POLIGONO REGOLARE SI MOLTIPLICA IL LATO PER IL NUMERO DEI LATI"
+  },
+  {
+    "id": "geo_elem_01",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "LA GEOMETRIA È LA SCIENZA CHE STUDIA LA FORMA E L'ESTENSIONE DELLE FIGURE E DEI SOLIDI"
+  },
+  {
+    "id": "geo_elem_02",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "IL PUNTO È L'ENTE GEOMETRICO FONDAMENTALE PRIVATO DI QUALSIASI DIMENSIONE"
+  },
+  {
+    "id": "geo_elem_03",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "I PUNTI SI INDICANO TRADIZIONALMENTE CON LE LETTERE MAIUSCOLE DELL'ALFABETO"
+  },
+  {
+    "id": "geo_elem_04",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "LA RETTA È UNA LINEA CHE HA UNA SOLA DIMENSIONE CHE È LA LUNGHEZZA ED È ILLIMITATA"
+  },
+  {
+    "id": "geo_elem_05",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "LE RETTE SI INDICANO DI SOLITO CON LE LETTERE MINUSCOLE DELL'ALFABETO"
+  },
+  {
+    "id": "geo_elem_06",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "UNA SEMIRETTA HA UN PUNTO DI INIZIO CHIAMATO ORIGINE MA NON HA UNA FINE"
+  },
+  {
+    "id": "geo_elem_07",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "IL PIANO È UNA SUPERFICIE A DUE DIMENSIONI ILLIMITATA IN TUTTE LE DIREZIONI"
+  },
+  {
+    "id": "geo_elem_08",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "I PIANI SI INDICANO TRADIZIONALMENTE CON LE LETTERE MINUSCOLE DELL'ALFABETO GRECO"
+  },
+  {
+    "id": "geo_elem_09",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "UN ASSIOMA È UNA VERITÀ EVIDENTE CHE SI ACCETTA COME VERA SENZA BISOGNO DI DIMOSTRAZIONE"
+  },
+  {
+    "id": "geo_elem_10",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "PER UN SINGOLO PUNTO DEL PIANO PASSANO INFINITE RETTE DIVERSE CHE FORMANO UN FASCIO PROPRIO"
+  },
+  {
+    "id": "geo_elem_11",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "PER DUE PUNTI DISTINTI DEL PIANO PASSA UNA SOLA E UNICA RETTA"
+  },
+  {
+    "id": "geo_elem_12",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "TRE PUNTI NON ALLINEATI INDIVIDUANO UN UNICO PIANO NELLO SPAZIO"
+  },
+  {
+    "id": "geo_elem_13",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "TRE O PIÙ PUNTI SI DICONO ALLINEATI SE APPARTENGONO TUTTI ALLA STESSA RETTA"
+  },
+  {
+    "id": "geo_elem_14",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "UNA FIGURA PIANA HA DUE DIMENSIONI CHE SONO LA LUNGHEZZA E LA LARGHEZZA"
+  },
+  {
+    "id": "geo_elem_15",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "UN SOLIDO HA TRE DIMENSIONI CHE SONO LUNGHEZZA LARGHEZZA E ALTEZZA"
+  },
+  {
+    "id": "geo_elem_16",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "UNA LINEA CHIUSA DIVIDE IL PIANO IN DUE REGIONI UNA INTERNA E UNA ESTERNA"
+  },
+  {
+    "id": "geo_elem_17",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "DUE PUNTI COINCIDENTI OCCUPANO ESATTAMENTE LA STESSA POSIZIONE SUL PIANO"
+  },
+  {
+    "id": "geo_elem_18",
+    "category": "GEOMETRIA",
+    "topic": "I primi elementi della geometria",
+    "phrase": "NEL PIANO CARTESIANO OGNI PUNTO È INDIVIDUATO DA UNA COPPIA ORDINATA DI COORDINATE"
+  },
+  {
+    "id": "geo_quad_01",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "UN QUADRILATERO È UN POLIGONO FORMATO DA QUATTRO LATI QUATTRO VERTICI E DUE DIAGONALI"
+  },
+  {
+    "id": "geo_quad_02",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "A DIFFERENZA DEL TRIANGOLO IL QUADRILATERO NON È UNA STRUTTURA RIGIDA MA DEFORMABILE"
+  },
+  {
+    "id": "geo_quad_03",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IN QUALSIASI QUADRILATERO LA SOMMA DEGLI ANGOLI INTERNI VALE SEMPRE TRECENTOSESSANTA GRADI"
+  },
+  {
+    "id": "geo_quad_04",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IN OGNI QUADRILATERO OGNI LATO È SEMPRE MINORE DELLA SOMMA DEGLI ALTRI TRE LATI"
+  },
+  {
+    "id": "geo_quad_05",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IL TRAPEZIO È UN QUADRILATERO CHE HA SOLTANTO UNA COPPIA DI LATI OPPOSTI PARALLELI DETTI BASI"
+  },
+  {
+    "id": "geo_quad_06",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "NEL TRAPEZIO I LATI PARALLELI SI CHIAMANO BASE MAGGIORE E BASE MINORE"
+  },
+  {
+    "id": "geo_quad_07",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IL TRAPEZIO ISOSCELE HA I DUE LATI OBLIQUI UGUALI E GLI ANGOLI ADIACENTI ALLE BASI CONGRUENTI"
+  },
+  {
+    "id": "geo_quad_08",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "NEL TRAPEZIO RETTANGOLO UNO DEI LATI OBLIQUI È PERPENDICOLARE ALLE BASI E COINCIDE CON L'ALTEZZA"
+  },
+  {
+    "id": "geo_quad_09",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "GLI ANGOLI ADIACENTI A CIASCUN LATO OBLIQUO DI UN TRAPEZIO SONO SUPPLEMENTARI E FANNO CENTOOTTANTA GRADI"
+  },
+  {
+    "id": "geo_quad_10",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IL PARALLELOGRAMMA È UN QUADRILATERO CON I LATI OPPOSTI PARALLELI E CONGRUENTI A DUE A DUE"
+  },
+  {
+    "id": "geo_quad_11",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IN UN PARALLELOGRAMMA GLI ANGOLI OPPOSTI SONO UGUALI E GLI ANGOLI CONSECUTIVI SONO SUPPLEMENTARI"
+  },
+  {
+    "id": "geo_quad_12",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "LE DIAGONALI DI UN PARALLELOGRAMMA SI TAGLIANO SCAMBIEVOLMENTE NEL LORO PUNTO MEDIO"
+  },
+  {
+    "id": "geo_quad_13",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IL RETTANGOLO È UN PARALLELOGRAMMA CON QUATTRO ANGOLI RETTI E LE DIAGONALI CONGRUENTI"
+  },
+  {
+    "id": "geo_quad_14",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IL ROMBO È UN PARALLELOGRAMMA CON QUATTRO LATI UGUALI E LE DIAGONALI PERPENDICOLARI"
+  },
+  {
+    "id": "geo_quad_15",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "LE DIAGONALI DEL ROMBO SONO ANCHE LE BISETTRICI DEI SUOI QUATTRO ANGOLI INTERNI"
+  },
+  {
+    "id": "geo_quad_16",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IL QUADRATO È UN POLIGONO REGOLARE CHE HA QUATTRO LATI UGUALI E QUATTRO ANGOLI RETTI"
+  },
+  {
+    "id": "geo_quad_17",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "IL QUADRATO È CONTEMPORANEAMENTE UN RETTANGOLO E UN ROMBO PARTICOLARE"
+  },
+  {
+    "id": "geo_quad_18",
+    "category": "GEOMETRIA",
+    "topic": "I quadrilateri",
+    "phrase": "LE DIAGONALI DEL QUADRATO SONO CONGRUENTI PERPENDICOLARI E SI DIVIDONO A METÀ"
+  },
+  {
+    "id": "geo_seg_01",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "UN SEGMENTO È LA PARTE DI RETTA DELIMITATA DA DUE PUNTI DISTINTI CHIAMATI ESTREMI"
+  },
+  {
+    "id": "geo_seg_02",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "LA LUNGHEZZA DI UN SEGMENTO INDICA LA DISTANZA COMPRESA TRA I SUOI DUE ESTREMI"
+  },
+  {
+    "id": "geo_seg_03",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "DUE SEGMENTI SI DICONO CONSECUTIVI QUANDO HANNO UN SOLO ESTREMO IN COMUNE"
+  },
+  {
+    "id": "geo_seg_04",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "DUE SEGMENTI SI DICONO ADIACENTI SE SONO CONSECUTIVI E APPARTENGONO ALLA STESSA RETTA"
+  },
+  {
+    "id": "geo_seg_05",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "UNA SPEZZATA È UNA FIGURA FORMATA DA PIÙ SEGMENTI CONSECUTIVI DISPOSTI IN SUCCESSIONE"
+  },
+  {
+    "id": "geo_seg_06",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "DUE SEGMENTI SI DICONO CONGRUENTI QUANDO HANNO ESATTAMENTE LA STESSA LUNGHEZZA"
+  },
+  {
+    "id": "geo_seg_07",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "IL COMPASSO È LO STRUMENTO CHE PERMETTE DI TRASPORTARE E CONFRONTARE LE LUNGHEZZE DEI SEGMENTI"
+  },
+  {
+    "id": "geo_seg_08",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "LA SOMMA DI DUE SEGMENTI SI OTTIENE DISPONENDOLI UNO DOPO L'ALTRO IN MODO ADIACENTE"
+  },
+  {
+    "id": "geo_seg_09",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "LA DIFFERENZA TRA DUE SEGMENTI È IL SEGMENTO CHE BISOGNA AGGIUNGERE AL MINORE PER OTTENERE IL MAGGIORE"
+  },
+  {
+    "id": "geo_seg_10",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "IL PUNTO MEDIO DI UN SEGMENTO È IL PUNTO INTERNO CHE LO DIVIDE IN DUE PARTI CONGRUENTI"
+  },
+  {
+    "id": "geo_seg_11",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "UN SEGMENTO MULTIPLO SI OTTIENE RIPETENDO IL SEGMENTO DI PARTENZA PIÙ VOLTE DI SEGUITO"
+  },
+  {
+    "id": "geo_seg_12",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "UN SEGMENTO SOTTOMULTIPLO È UNA FRAZIONE ESATTA DEL SEGMENTO ORIGINARIO"
+  },
+  {
+    "id": "geo_seg_13",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "PER RISOLVERE I PROBLEMI CON SOMMA E DIFFERENZA SI SOTTRAE LA DIFFERENZA DALLA SOMMA E SI DIVIDE PER DUE"
+  },
+  {
+    "id": "geo_seg_14",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "NEI PROBLEMI CON I SEGMENTI IL DISEGNO IN SCALA AIUTA A CAPIRE LE RELAZIONI TRA LE MISURE"
+  },
+  {
+    "id": "geo_seg_15",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "PRIMA DI SOMMARE O SOTTRARRE DUE SEGMENTI BISOGNA ESPRIMERLI NELLA STESSA UNITÀ DI MISURA"
+  },
+  {
+    "id": "geo_seg_16",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "SUL PIANO CARTESIANO LE COORDINATE DEL PUNTO MEDIO SONO LA MEDIA DELLE COORDINATE DEGLI ESTREMI"
+  },
+  {
+    "id": "geo_seg_17",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "LA DISTANZA PIÙ BREVE TRA DUE PUNTI È RAPPRESENTATA DAL SEGMENTO DI RETTA CHE LI UNISCE"
+  },
+  {
+    "id": "geo_seg_18",
+    "category": "GEOMETRIA",
+    "topic": "I segmenti",
+    "phrase": "PIEGANDO UN FOGLIO IN MODO DA SOVRAPPORRE I DUE ESTREMI SI INDIVIDUA IL PUNTO MEDIO DEL SEGMENTO"
+  },
+  {
+    "id": "geo_tri_01",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "UN TRIANGOLO È UN POLIGONO DI TRE LATI TRE VERTICI E TRE ANGOLI INTERNI"
+  },
+  {
+    "id": "geo_tri_02",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "LA SOMMA DEGLI ANGOLI INTERNI DI QUALUNQUE TRIANGOLO È SEMPRE UGUALE A CENTOOTTANTA GRADI"
+  },
+  {
+    "id": "geo_tri_03",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "LA SOMMA DEGLI ANGOLI ESTERNI DI UN TRIANGOLO VALE COMPLESSIVAMENTE TRECENTOSESSANTA GRADI"
+  },
+  {
+    "id": "geo_tri_04",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "IN OGNI TRIANGOLO CIASCUN LATO È SEMPRE MINORE DELLA SOMMA DEGLI ALTRI DUE LATI"
+  },
+  {
+    "id": "geo_tri_05",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "UN TRIANGOLO SCALENO HA TUTTI E TRE I LATI E TUTTI E TRE GLI ANGOLI DIVERSI TRA LORO"
+  },
+  {
+    "id": "geo_tri_06",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "UN TRIANGOLO ISOSCELE HA DUE LATI UGUALI E GLI ANGOLI ALLA BASE CONGRUENTI"
+  },
+  {
+    "id": "geo_tri_07",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "UN TRIANGOLO EQUILATERO HA TRE LATI UGUALI E TRE ANGOLI CONGRUENTI DI SESSANTA GRADI"
+  },
+  {
+    "id": "geo_tri_08",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "UN TRIANGOLO ACUTANGOLO POSSIEDE TUTTI E TRE GLI ANGOLI ACUTI"
+  },
+  {
+    "id": "geo_tri_09",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "UN TRIANGOLO RETTANGOLO HA UN ANGOLO RETTO E I DUE LATI CHE LO FORMANO SI CHIAMANO CATETI"
+  },
+  {
+    "id": "geo_tri_10",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "NEL TRIANGOLO RETTANGOLO IL LATO PIÙ LUNGO OPPOSTO ALL'ANGOLO RETTO È L'IPOTENUSA"
+  },
+  {
+    "id": "geo_tri_11",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "UN TRIANGOLO OTTUSANGOLO HA UN ANGOLO OTTUSO E DUE ANGOLI ACUTI"
+  },
+  {
+    "id": "geo_tri_12",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "L'ALTEZZA DI UN TRIANGOLO È IL SEGMENTO CONDOTTO DA UN VERTICE PERPENDICOLARE AL LATO OPPOSTO"
+  },
+  {
+    "id": "geo_tri_13",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "IL PUNTO DI INCONTRO DELLE TRE ALTEZZE DI UN TRIANGOLO SI CHIAMA ORTOCENTRO"
+  },
+  {
+    "id": "geo_tri_14",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "LA MEDIANA È IL SEGMENTO CHE UNISCE UN VERTICE CON IL PUNTO MEDIO DEL LATO OPPOSTO"
+  },
+  {
+    "id": "geo_tri_15",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "IL PUNTO DI INCONTRO DELLE TRE MEDIANE DI UN TRIANGOLO SI CHIAMA BARICENTRO"
+  },
+  {
+    "id": "geo_tri_16",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "IL BARICENTRO È IL CENTRO DI GRAVITÀ DEL TRIANGOLO E SI TROVA SEMPRE ALL'INTERNO DELLA FIGURA"
+  },
+  {
+    "id": "geo_tri_17",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "L'INCENTRO È IL PUNTO DI INCONTRO DELLE TRE BISETTRICI ED È EQUIDISTANTE DAI LATI"
+  },
+  {
+    "id": "geo_tri_18",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "IL CIRCOCENTRO È IL PUNTO DI INCONTRO DEGLI ASSI DEI TRE LATI ED È IL CENTRO DELLA CIRCONFERENZA CIRCOSCRITTA"
+  },
+  {
+    "id": "geo_tri_19",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "IL PRIMO CRITERIO DI CONGRUENZA DEI TRIANGOLI RICHIEDE DUE LATI E L'ANGOLO COMPRESO UGUALI"
+  },
+  {
+    "id": "geo_tri_20",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "IL SECONDO CRITERIO DI CONGRUENZA DEI TRIANGOLI RICHIEDE UN LATO E I DUE ANGOLI ADIACENTI UGUALI"
+  },
+  {
+    "id": "geo_tri_21",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "IL TERZO CRITERIO DI CONGRUENZA DEI TRIANGOLI STABILISCE CHE BASTA AVERE I TRE LATI RISPETTIVAMENTE UGUALI"
+  },
+  {
+    "id": "geo_tri_22",
+    "category": "GEOMETRIA",
+    "topic": "I triangoli",
+    "phrase": "IL TRIANGOLO È UNA FIGURA INDEFORMABILE ED È LA BASE DI TUTTE LE STRUTTURE RETICOLARI"
+  },
+  {
+    "id": "geo_iso_01",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "UN'ISOMETRIA È UNA TRASFORMAZIONE GEOMETRICA CHE CONSERVA LA FORMA E LE DIMENSIONI DELLE FIGURE"
+  },
+  {
+    "id": "geo_iso_02",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "DUE FIGURE TRASFORMATE MEDIANTE UN'ISOMETRIA SONO PERFETTAMENTE CONGRUENTI TRA LORO"
+  },
+  {
+    "id": "geo_iso_03",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "NELLE ISOMETRIE LE LUNGHEZZE DEI SEGMENTI E LE AMPIEZZE DEGLI ANGOLI RIMANGONO INVARIATE"
+  },
+  {
+    "id": "geo_iso_04",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "UN MOVIMENTO DIRETTO PERMETTE DI SOVRAPPORRE LE FIGURE FACENDOLE SCIVOLARE SUL PIANO SENZA RIBALTARLE"
+  },
+  {
+    "id": "geo_iso_05",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "UN MOVIMENTO INVERSO RICHIEDE DI RIBALTARE LA FIGURA NELLO SPAZIO PER POTERLA SOVRAPPORRE"
+  },
+  {
+    "id": "geo_iso_06",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "LA TRASLAZIONE È UN'ISOMETRIA DIRETTA CHE SPOSTA TUTTI I PUNTI DI UNA FIGURA SECONDO UN VETTORE"
+  },
+  {
+    "id": "geo_iso_07",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "UN VETTORE È UN SEGMENTO ORIENTATO CARATTERIZZATO DA DIREZIONE VERSO E MODULO"
+  },
+  {
+    "id": "geo_iso_08",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "NELLA TRASLAZIONE TUTTI I SEGMENTI CORRISPONDENTI SONO PARALLELI E CONGRUENTI TRA LORO"
+  },
+  {
+    "id": "geo_iso_09",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "LA ROTAZIONE È UN'ISOMETRIA DIRETTA CHE FA GIRARE UNA FIGURA ATTORNO A UN PUNTO FISSO DETTO CENTRO"
+  },
+  {
+    "id": "geo_iso_10",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "GLI ELEMENTI CHE DEFINISCONO UNA ROTAZIONE SONO IL CENTRO IL VERSO DI ROTAZIONE E L'AMPIEZZA IN GRADI"
+  },
+  {
+    "id": "geo_iso_11",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "LA SIMMETRIA CENTRALE È UNA ROTAZIONE DI CENTOOTTANTA GRADI ATTORNO AL CENTRO DI SIMMETRIA"
+  },
+  {
+    "id": "geo_iso_12",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "NELLA SIMMETRIA CENTRALE IL CENTRO DI SIMMETRIA RAPPRESENTA IL PUNTO MEDIO TRA OGNI PUNTO E IL SUO SIMMETRICO"
+  },
+  {
+    "id": "geo_iso_13",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "LA SIMMETRIA ASSIALE È UN MOVIMENTO INVERSO CHE RIBALTA UNA FIGURA ATTORNO A UNA RETTA DETTA ASSE"
+  },
+  {
+    "id": "geo_iso_14",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "NELLA SIMMETRIA ASSIALE OGNI PUNTO E IL SUO SIMMETRICO HANNO LA STESSA DISTANZA DALL'ASSE"
+  },
+  {
+    "id": "geo_iso_15",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "L'ASSE DI SIMMETRIA DI UNA FIGURA È LA RETTA CHE LA DIVIDE IN DUE PARTI SPECULARI E SOVRAPPONIBILI"
+  },
+  {
+    "id": "geo_iso_16",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "IL RETTANGOLO POSSIEDE DUE ASSI DI SIMMETRIA CHE PASSANO PER I PUNTI MEDI DEI LATI OPPOSTI"
+  },
+  {
+    "id": "geo_iso_17",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "IL QUADRATO POSSIEDE QUATTRO ASSI DI SIMMETRIA CHE SONO LE DUE DIAGONALI E LE DUE MEDIANE"
+  },
+  {
+    "id": "geo_iso_18",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "UN POLIGONO REGOLARE HA UN NUMERO DI ASSI DI SIMMETRIA PARI AL NUMERO DEI SUOI LATI"
+  },
+  {
+    "id": "geo_iso_19",
+    "category": "GEOMETRIA",
+    "topic": "Le isometrie",
+    "phrase": "IL CERCHIO POSSIEDE INFINITI ASSI DI SIMMETRIA CORRISPONDENTI A TUTTI I SUOI DIAMETRI"
+  },
+  {
+    "id": "geo_ret_01",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "DUE RETTE NEL PIANO SI DICONO INCIDENTI QUANDO HANNO UN SOLO PUNTO IN COMUNE"
+  },
+  {
+    "id": "geo_ret_02",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "DUE RETTE SI DICONO PARALLELE SE APPARTENGONO ALLO STESSO PIANO E NON HANNO ALCUN PUNTO IN COMUNE"
+  },
+  {
+    "id": "geo_ret_03",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "DUE RETTE SI DICONO COINCIDENTI QUANDO HANNO TUTTI I LORO PUNTI IN COMUNE"
+  },
+  {
+    "id": "geo_ret_04",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "DUE RETTE SI DICONO PERPENDICOLARI QUANDO INCIDENDOSI FORMANO QUATTRO ANGOLI RETTI DI NOVANTA GRADI"
+  },
+  {
+    "id": "geo_ret_05",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "IL PIEDE DELLA PERPENDICOLARE È IL PUNTO PRECISO IN CUI LA RETTA PERPENDICOLARE INTERSECA L'ALTRA RETTA"
+  },
+  {
+    "id": "geo_ret_06",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "LA DISTANZA DI UN PUNTO DA UNA RETTA È LA LUNGHEZZA DEL SEGMENTO DI PERPENDICOLARE CONDOTTO DAL PUNTO ALLA RETTA"
+  },
+  {
+    "id": "geo_ret_07",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "IL SEGMENTO DI PERPENDICOLARE È SEMPRE PIÙ CORTO DI QUALSIASI ALTRO SEGMENTO OBLIQUO"
+  },
+  {
+    "id": "geo_ret_08",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "L'ASSE DI UN SEGMENTO È LA RETTA PERPENDICOLARE AL SEGMENTO CONDOTTA PER IL SUO PUNTO MEDIO"
+  },
+  {
+    "id": "geo_ret_09",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "QUALSIASI PUNTO APPARTENENTE ALL'ASSE DI UN SEGMENTO È EQUIDISTANTE DAI DUE ESTREMI DEL SEGMENTO"
+  },
+  {
+    "id": "geo_ret_10",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "DUE RETTE PARALLELE MANTENGONO SEMPRE LA STESSA DISTANZA COSTANTE LUNGO TUTTO IL LORO PERCORSO"
+  },
+  {
+    "id": "geo_ret_11",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "PER UN PUNTO ESTERNO A UNA RETTA PASSA UNA SOLA E UNICA RETTA PARALLELA A QUELLA DATA"
+  },
+  {
+    "id": "geo_ret_12",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "DUE RETTE PERPENDICOLARI ALLA STESSA RETTA SONO TRA LORO PARALLELE"
+  },
+  {
+    "id": "geo_ret_13",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "UNA RETTA TRASVERSALE CHE TAGLIA DUE RETTE PARALLELE FORMA OTTO ANGOLI PARTICOLARI"
+  },
+  {
+    "id": "geo_ret_14",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "GLI ANGOLI ALTERNI INTERNI E GLI ANGOLI ALTERNI ESTERNI FORMATI DA DUE RETTE PARALLELE SONO CONGRUENTI"
+  },
+  {
+    "id": "geo_ret_15",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "GLI ANGOLI CORRISPONDENTI FORMATI DA DUE RETTE PARALLELE E DA UNA TRASVERSALE SONO CONGRUENTI"
+  },
+  {
+    "id": "geo_ret_16",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "GLI ANGOLI CONIUGATI INTERNI ED ESTERNI FORMATI DA RETTE PARALLELE SONO SUPPLEMENTARI E FANNO CENTOOTTANTA GRADI"
+  },
+  {
+    "id": "geo_ret_17",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "UN FASCIO IMPROPRIO DI RETTE È FORMATO DA UN INSIEME INFINITO DI RETTE TUTTE PARALLELE TRA LORO"
+  },
+  {
+    "id": "geo_ret_18",
+    "category": "GEOMETRIA",
+    "topic": "Le rette",
+    "phrase": "UN FASCIO PROPRIO DI RETTE È FORMATO DA TUTTE LE INFINITE RETTE CHE PASSANO PER UNO STESSO PUNTO"
+  },
+  {
+    "id": "geo_circ_01",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "LA CIRCONFERENZA È L'INSIEME DEI PUNTI DEL PIANO CHE HANNO TUTTI LA STESSA DISTANZA DAL CENTRO"
+  },
+  {
+    "id": "geo_circ_02",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "IL CERCHIO È LA PARTE DI PIANO DELIMITATA DALLA CIRCONFERENZA COMPRESA LA LINEA STESSA"
+  },
+  {
+    "id": "geo_circ_03",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "IL RAGGIO È IL SEGMENTO CHE UNISCE IL CENTRO DEL CERCHIO CON UN QUALSIASI PUNTO DELLA CIRCONFERENZA"
+  },
+  {
+    "id": "geo_circ_04",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "LA CORDA È UN SEGMENTO CHE UNISCE DUE PUNTI QUALSIASI APPARTENENTI ALLA CIRCONFERENZA"
+  },
+  {
+    "id": "geo_circ_05",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "IL DIAMETRO È UNA CORDA CHE PASSA PER IL CENTRO ED È PARI AL DOPPIO DEL RAGGIO"
+  },
+  {
+    "id": "geo_circ_06",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "IL DIAMETRO È LA CORDA PIÙ LUNGA CHE SI PUÒ TRACCIARE ALL'INTERNO DI UNA CIRCONFERENZA"
+  },
+  {
+    "id": "geo_circ_07",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "UN ARCO DI CIRCONFERENZA È UNA DELLE DUE PARTI IN CUI UNA CIRCONFERENZA È DIVISA DA DUE SUOI PUNTI"
+  },
+  {
+    "id": "geo_circ_08",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "IL NUMERO PI GRECO RAPPRESENTA IL RAPPORTO COSTANTE TRA LA CIRCONFERENZA E IL SUO DIAMETRO"
+  },
+  {
+    "id": "geo_circ_09",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "PI GRECO È UN NUMERO IRRAZIONALE CHE NEI CALCOLI VIENE APPROSSIMATO CON IL VALORE DI TRE VIRGOLA QUATTORDICI"
+  },
+  {
+    "id": "geo_circ_10",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "LA LUNGHEZZA DELLA CIRCONFERENZA SI CALCOLA MOLTIPLICANDO IL DIAMETRO PER PI GRECO O IL RAGGIO PER DUE PI GRECO"
+  },
+  {
+    "id": "geo_circ_11",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "L'AREA DEL CERCHIO SI CALCOLA MOLTIPLICANDO IL QUADRATO DEL RAGGIO PER IL NUMERO PI GRECO"
+  },
+  {
+    "id": "geo_circ_12",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "SE IL RAGGIO DI UN CERCHIO RADDOPPIA LA SUA AREA DIVENTA QUATTRO VOLTE PIÙ GRANDE"
+  },
+  {
+    "id": "geo_circ_13",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "UN SETTORE CIRCOLARE È LA PORZIONE DI CERCHIO RACCHIUSA TRA DUE RAGGI E UN ARCO"
+  },
+  {
+    "id": "geo_circ_14",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "UN ANGOLO AL CENTRO HA IL PROPRIO VERTICE NEL CENTRO ESATTO DELLA CIRCONFERENZA"
+  },
+  {
+    "id": "geo_circ_15",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "LA CORONA CIRCOLARE È LA REGIONE DI PIANO COMPRESA TRA DUE CIRCONFERENZE CONCENTRICHE CON RAGGI DIVERSI"
+  },
+  {
+    "id": "geo_circ_16",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "L'AREA DELLA CORONA CIRCOLARE SI TROVA SOTTRAENDO L'AREA DEL CERCHIO MINORE DALL'AREA DEL CERCHIO MAGGIORE"
+  },
+  {
+    "id": "geo_circ_17",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "UN SEGMENTO CIRCOLARE È LA PARTE DI CERCHIO DELIMITATA DA UNA CORDA E DALL'ARCO CORRISPONDENTE"
+  },
+  {
+    "id": "geo_circ_18",
+    "category": "GEOMETRIA",
+    "topic": "Circonferenza e cerchio",
+    "phrase": "UNA RETTA SI DICE TANGENTE ALLA CIRCONFERENZA QUANDO HA UN SOLO PUNTO DI CONTATTO CON ESSA"
+  },
+  {
+    "id": "geo_solrot_01",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "I SOLIDI DI ROTAZIONE SI GENERANO DALLA ROTAZIONE COMPLETA DI UNA FIGURA PIANA ATTORNO A UN SUO ASSE"
+  },
+  {
+    "id": "geo_solrot_02",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "IL CILINDRO È IL SOLIDO GENERATO DALLA ROTAZIONE COMPLETA DI UN RETTANGOLO ATTORNO A UNO DEI SUOI LATI"
+  },
+  {
+    "id": "geo_solrot_03",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "IL CILINDRO HA DUE BASI CIRCOLARI PARALLELE E UGUALI E UNA SUPERFICIE LATERALE CURVA"
+  },
+  {
+    "id": "geo_solrot_04",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "LO SVILUPPO DELLA SUPERFICIE LATERALE DI UN CILINDRO È UN RETTANGOLO AVENTE COME BASE LA CIRCONFERENZA"
+  },
+  {
+    "id": "geo_solrot_05",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "L'AREA LATERALE DEL CILINDRO SI CALCOLA MOLTIPLICANDO LA CIRCONFERENZA DI BASE PER L'ALTEZZA"
+  },
+  {
+    "id": "geo_solrot_06",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "L'AREA TOTALE DEL CILINDRO SI OTTIENE SOMMANDO ALL'AREA LATERALE LE AREE DELLE DUE BASI CIRCOLARI"
+  },
+  {
+    "id": "geo_solrot_07",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "IL VOLUME DEL CILINDRO SI CALCOLA MOLTIPLICANDO L'AREA DEL CERCHIO DI BASE PER L'ALTEZZA"
+  },
+  {
+    "id": "geo_solrot_08",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "UN CILINDRO SI DICE EQUILATERO QUANDO L'ALTEZZA È ESATTAMENTE UGUALE AL DIAMETRO DELLA BASE"
+  },
+  {
+    "id": "geo_solrot_09",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "IL CONO È IL SOLIDO GENERATO DALLA ROTAZIONE COMPLETA DI UN TRIANGOLO RETTANGOLO ATTORNO A UN CATETO"
+  },
+  {
+    "id": "geo_solrot_10",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "L'APOTEMA DEL CONO È L'IPOTENUSA DEL TRIANGOLO RETTANGOLO E SI CALCOLA CON IL TEOREMA DI PITAGORA"
+  },
+  {
+    "id": "geo_solrot_11",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "L'AREA LATERALE DEL CONO SI CALCOLA MOLTIPLICANDO IL RAGGIO DI BASE PER L'APOTEMA E PER PI GRECO"
+  },
+  {
+    "id": "geo_solrot_12",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "IL VOLUME DEL CONO È PARI A UN TERZO DEL VOLUME DI UN CILINDRO CON LA STESSA BASE E LA STESSA ALTEZZA"
+  },
+  {
+    "id": "geo_solrot_13",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "OCCORRONO ESATTAMENTE TRE CONI PIENI PER RIEMPIRE UN CILINDRO AVENTE LE STESSE DIMENSIONI"
+  },
+  {
+    "id": "geo_solrot_14",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "UN CONO SI DICE EQUILATERO QUANDO IL SUO APOTEMA È UGUALE AL DIAMETRO DELLA BASE CIRCOLARE"
+  },
+  {
+    "id": "geo_solrot_15",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "LA SFERA È IL SOLIDO GENERATO DALLA ROTAZIONE COMPLETA DI UN SEMICERCHIO ATTORNO AL SUO DIAMETRO"
+  },
+  {
+    "id": "geo_solrot_16",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "IL CERCHIO MASSIMO È LA SEZIONE OTTENUTA TAGLIANDO LA SFERA CON UN PIANO PASSANTE PER IL SUO CENTRO"
+  },
+  {
+    "id": "geo_solrot_17",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "L'AREA DELLA SUPERFICIE SFERICA È UGUALE ALL'AREA DI QUATTRO CERCHI MASSIMI"
+  },
+  {
+    "id": "geo_solrot_18",
+    "category": "GEOMETRIA",
+    "topic": "I solidi di rotazione",
+    "phrase": "IL VOLUME DELLA SFERA È UGUALE A QUATTRO TERZI DI PI GRECO PER IL RAGGIO ELEVATO AL CUBO"
+  },
+  {
+    "id": "geo_poliedri_01",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "UN POLIEDRO È UN SOLIDO DELLO SPAZIO DELIMITATO ESCLUSIVAMENTE DA POLIGONI PIATTI DETTI FACCE"
+  },
+  {
+    "id": "geo_poliedri_02",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "I SOLIDI ROTONDI HANNO ALMENO UNA SUPERFICIE CURVA E SONO IN GRADO DI ROTOLARE SUL PIANO"
+  },
+  {
+    "id": "geo_poliedri_03",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "GLI SPIGOLI DI UN POLIEDRO SONO I LATI DEI POLIGONI CHE NE COSTITUISCONO LE FACCE"
+  },
+  {
+    "id": "geo_poliedri_04",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "I VERTICI DI UN POLIEDRO SONO LE PUNTE IN CUI SI INCONTRANO ALMENO TRE SPIGOLI"
+  },
+  {
+    "id": "geo_poliedri_05",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "LA RELAZIONE DI EULERO PER I POLIEDRI STABILISCE CHE IL NUMERO DELLE FACCE PIÙ I VERTICI È UGUALE AGLI SPIGOLI PIÙ DUE"
+  },
+  {
+    "id": "geo_poliedri_06",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "IL CUBO È UN POLIEDRO REGOLARE FORMATO DA SEI FACCE QUADRATE OTTO VERTICI E DODICI SPIGOLI"
+  },
+  {
+    "id": "geo_poliedri_07",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "IL VOLUME DI UN SOLIDO MISURA LO SPAZIO OCCUPATO ESPRESSO IN METRI CUBI O SUOI SOTTOMULTIPLI"
+  },
+  {
+    "id": "geo_poliedri_08",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "DUE SOLIDI SI DICONO EQUIVALENTI QUANDO HANNO LO STESSO IDENTICO VOLUME ANCHE CON FORMA DIVERSA"
+  },
+  {
+    "id": "geo_poliedri_09",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "LA DENSITÀ DI UN MATERIALE RAPPRESENTA IL RAPPORTO TRA LA SUA MASSA E IL SUO VOLUME"
+  },
+  {
+    "id": "geo_poliedri_10",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "UN PRISMA È UN POLIEDRO FORMATO DA DUE BASI POLIGONALI UGUALI E PARALLELE E DA FACCE LATERALI A FORMA DI PARALLELOGRAMMA"
+  },
+  {
+    "id": "geo_poliedri_11",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "L'AREA LATERALE DI UN PRISMA RETTO SI CALCOLA MOLTIPLICANDO IL PERIMETRO DI BASE PER L'ALTEZZA"
+  },
+  {
+    "id": "geo_poliedri_12",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "IL VOLUME DI UN PRISMA RETTO È DATO DAL PRODOTTO TRA L'AREA DI BASE E L'ALTEZZA"
+  },
+  {
+    "id": "geo_poliedri_13",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "IL PARALLELEPIPEDO RETTANGOLO HA SEI FACCE TUTTE RETTANGOLARI A DUE A DUE PARALLELE E UGUALI"
+  },
+  {
+    "id": "geo_poliedri_14",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "PER CALCOLARE LA DIAGONALE DI UN PARALLELEPIPEDO RETTANGOLO SI APPLICA IL TEOREMA DI PITAGORA NELLO SPAZIO"
+  },
+  {
+    "id": "geo_poliedri_15",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "UNA PIRAMIDE È UN POLIEDRO CHE HA PER BASE UN POLIGONO E PER FACCE LATERALI DEI TRIANGOLI CON UN VERTICE COMUNE"
+  },
+  {
+    "id": "geo_poliedri_16",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "L'APOTEMA DELLA PIRAMIDE È L'ALTEZZA DI UNO DEI TRIANGOLI CHE FORMANO LA SUPERFICIE LATERALE"
+  },
+  {
+    "id": "geo_poliedri_17",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "L'AREA LATERALE DELLA PIRAMIDE SI CALCOLA MOLTIPLICANDO IL PERIMETRO DI BASE PER L'APOTEMA DIVISO DUE"
+  },
+  {
+    "id": "geo_poliedri_18",
+    "category": "GEOMETRIA",
+    "topic": "I solidi e i poliedri",
+    "phrase": "IL VOLUME DELLA PIRAMIDE È UGUALE A UN TERZO DEL VOLUME DI UN PRISMA CON LA STESSA BASE E LA STESSA ALTEZZA"
+  }
+]

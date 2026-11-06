@@ -1,25 +1,49 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eureka!</title>
+    <title>Eureka! — LIM Docente</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Nunito:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
+    <div id="toast-container" class="toast-container"></div>
+
     <div class="app-container">
         <!-- Sidebar per i giocatori -->
         <aside class="sidebar">
             <div class="sidebar-header">
-                <h2>🧑‍🔬 Giocatori</h2>
-                <button id="reset-scores-btn" class="secondary-btn" style="width: 100%; margin-top: 10px; padding: 8px; font-size: 0.9rem; border-color: #fbbf24; color: #fbbf24;">🔄 Azzera Punteggi</button>
-                <button id="export-results-btn" class="secondary-btn" style="width: 100%; margin-top: 8px; padding: 8px; font-size: 0.9rem; border-color: #0070B8; color: #0070B8;">📄 Esporta Risultati</button>
-                <button id="import-results-btn" class="secondary-btn" style="width: 100%; margin-top: 8px; padding: 8px; font-size: 0.9rem; border-color: #26A69A; color: #26A69A;">📥 Importa Risultati</button>
+                <h2>🧑‍🔬 Giocatori & Squadre</h2>
+                <button id="register-scores-btn" class="secondary-btn"
+                    style="width: 100%; margin-top: 10px; padding: 10px; font-size: 0.95rem; font-weight: 800; border-color: #f59e0b; color: #92400e; background: #fffbeb;">🏆
+                    Registra in Classifica</button>
+                <button id="class-leaderboard-btn" class="secondary-btn"
+                    style="width: 100%; margin-top: 8px; padding: 8px; font-size: 0.9rem; font-weight: 700; border-color: #0070B8; color: #0070B8; background: #eff6ff;">📊
+                    Classifica Alunni</button>
+                <button id="export-results-btn" class="primary-btn"
+                    style="width: 100%; margin-top: 8px; padding: 9px; font-size: 0.9rem; font-weight: 800; background: #0070B8;">📄
+                    Scarica Classifica (.txt)</button>
+
+                <div style="display: flex; gap: 6px; margin-top: 8px;">
+                    <button id="reset-scores-btn" class="secondary-btn"
+                        style="flex: 1; padding: 6px; font-size: 0.8rem; border-color: #cbd5e1; color: var(--text-secondary);">🔄
+                        Azzera</button>
+                    <button id="clear-game-btn" class="secondary-btn"
+                        style="flex: 1; padding: 6px; font-size: 0.8rem; border-color: #fca5a5; color: #ef4444;">🗑️
+                        Svuota</button>
+                    <button id="import-results-btn" class="secondary-btn"
+                        style="padding: 6px 10px; font-size: 0.8rem; border-color: #26A69A; color: #26A69A;">📥
+                        Importa</button>
+                </div>
                 <input type="file" id="import-results-input" accept=".txt" style="display: none;">
             </div>
             <div id="players-list" class="players-list">
-                <!-- I giocatori appariranno qui -->
+                <!-- I giocatori o squadre appariranno qui -->
                 <div class="empty-players">Nessun giocatore.<br>Aggiungili dalle impostazioni.</div>
             </div>
         </aside>
@@ -31,24 +55,32 @@
                     <h1>Eureka!</h1>
                     <span id="class-display" class="class-display hidden"></span>
                 </div>
-                <div style="display: flex; gap: 12px; align-items: center; position: relative;">
-                    <button id="wrong-letters-btn" class="icon-btn" title="Lettere sbagliate" style="font-size: 1.4rem;">
+                <div style="display: flex; gap: 10px; align-items: center; position: relative;">
+                    <!-- Pulsante Frasi nella barra in alto -->
+                    <button id="phrases-nav-btn" class="icon-btn" title="Database Frasi Pronte"
+                        style="font-size: 1.25rem;">📚</button>
+
+                    <button id="wrong-letters-btn" class="icon-btn" title="Lettere sbagliate"
+                        style="font-size: 1.3rem;">
                         ❌<span id="wrong-letters-count" class="wrong-letters-count hidden">0</span>
                     </button>
                     <div id="wrong-letters-panel" class="wrong-letters-panel hidden">
                         <div class="wrong-letters-title">Lettere sbagliate</div>
                         <div id="wrong-letters-list" class="wrong-letters-list">Nessuna lettera sbagliata ancora.</div>
                     </div>
+
                     <button id="settings-btn" class="icon-btn" title="Impostazioni Insegnante">⚙️</button>
                 </div>
             </header>
 
             <!-- Banner link studenti -->
-            <div id="student-link-banner" style="width: 100%; max-width: 1100px; margin-bottom: 15px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); border-radius: 12px; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 15px; flex-wrap: wrap;">
+            <div id="student-link-banner"
+                style="width: 100%; max-width: 1100px; margin-bottom: 15px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); border-radius: 12px; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 15px; flex-wrap: wrap;">
                 <div style="display: flex; align-items: center; gap: 10px;">
                     <span style="font-size: 1.3rem;">📱</span>
                     <span style="color: #10b981; font-weight: 700; font-size: 0.95rem;">Link Studenti:</span>
-                    <span id="student-link-display" style="color: #6ee7b7; font-size: 0.9rem; word-break: break-all; cursor: pointer; text-decoration: underline dotted;"></span>
+                    <span id="student-link-display"
+                        style="color: #6ee7b7; font-size: 0.9rem; word-break: break-all; cursor: pointer; text-decoration: underline dotted;"></span>
                 </div>
             </div>
 
@@ -70,24 +102,117 @@
                     </div>
                 </div>
                 <div class="eureka-panel-actions">
-                    <input type="text" id="eureka-solution-input" class="text-input eureka-panel-input" placeholder="Soluzione dell'alunno...">
+                    <input type="text" id="eureka-solution-input" class="text-input eureka-panel-input"
+                        placeholder="Soluzione dell'alunno...">
                     <button id="eureka-solve-btn" class="primary-btn eureka-panel-verify">Verifica</button>
                     <button id="eureka-dismiss-btn" class="primary-btn eureka-panel-next">▶ Avanti</button>
                     <button id="eureka-dismiss-all-btn" class="secondary-btn eureka-panel-close">✕ Chiudi Tutti</button>
                 </div>
             </div>
 
-            <div class="teacher-controls" style="margin-bottom: 20px; display: flex; gap: 15px; justify-content: center; align-items: center; background: rgba(0,0,0,0.3); padding: 15px 25px; border-radius: 12px; border: 1px solid rgba(59, 130, 246, 0.3);">
-                <span style="color: #bfdbfe; font-size: 1.2rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Tastiere Alunni:</span>
-                <button id="toggle-consonants-btn" class="secondary-btn" style="margin: 0; border-color: #ef4444; color: #ef4444; min-width: 160px;">🔤 Consonanti OFF</button>
-                <button id="toggle-vowels-btn" class="secondary-btn" style="margin: 0; border-color: #ef4444; color: #ef4444; min-width: 160px;">🅰️ Vocali OFF</button>
+            <div class="teacher-controls"
+                style="margin-bottom: 20px; display: flex; gap: 15px; justify-content: center; align-items: center; background: rgba(0,0,0,0.3); padding: 15px 25px; border-radius: 12px; border: 1px solid rgba(59, 130, 246, 0.3);">
+                <span
+                    style="color: #bfdbfe; font-size: 1.2rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Tastiere
+                    Alunni:</span>
+                <button id="toggle-consonants-btn" class="secondary-btn"
+                    style="margin: 0; border-color: #ef4444; color: #ef4444; min-width: 160px;">🔤 Consonanti
+                    OFF</button>
+                <button id="toggle-vowels-btn" class="secondary-btn"
+                    style="margin: 0; border-color: #ef4444; color: #ef4444; min-width: 160px;">🅰️ Vocali OFF</button>
             </div>
-
-
         </main>
     </div>
 
-    <!-- Hidden Teacher Menu Modal -->
+    <!-- 1. MODAL REGISTRA PUNTI IN CLASSIFICA (Fine Manche) -->
+    <div id="modal-register-scores" class="modal hidden">
+        <div class="modal-content-lg">
+            <div class="modal-header-lg">
+                <h2>🏆 Registra Punti in Classifica</h2>
+                <button type="button" class="modal-close-icon" id="close-register-scores-btn">✕</button>
+            </div>
+
+            <p style="color: var(--text-secondary); margin-bottom: 16px; font-weight: 600;">
+                Riepilogo punti della manche per la classe <b id="register-class-name"
+                    style="color: var(--accent-color);"></b>. I punti delle squadre vengono suddivisi equamente tra i
+                componenti. Puoi modificare i punti calcolati prima di confermare.
+            </p>
+
+            <div class="modal-body-scroll" id="register-teams-container">
+                <!-- Card delle squadre generate via script.js -->
+            </div>
+
+            <div
+                style="margin-top: 18px; padding-top: 14px; border-top: 2px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+                <label
+                    style="display: flex; align-items: center; gap: 8px; font-weight: 700; cursor: pointer; color: var(--text-primary); margin: 0;">
+                    <input type="checkbox" id="register-reset-round-check" checked style="width: auto;">
+                    Azzera i punti della manche per il round successivo
+                </label>
+                <div style="display: flex; gap: 10px;">
+                    <button type="button" id="cancel-register-scores-btn" class="secondary-btn">Annulla</button>
+                    <button type="button" id="confirm-register-scores-btn" class="primary-btn"
+                        style="background: linear-gradient(135deg, #059669, #10b981);">✅ Accredita Punti</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. MODAL CLASSIFICA ALUNNI (Durante la Partita) -->
+    <div id="modal-class-leaderboard" class="modal hidden">
+        <div class="modal-content-lg">
+            <div class="modal-header-lg">
+                <h2>📊 Classifica Ufficiale — <span id="game-leaderboard-class-name"></span></h2>
+                <button type="button" class="modal-close-icon" id="close-game-leaderboard-btn">✕</button>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                <span id="game-leaderboard-students-count"
+                    style="font-weight: 700; color: var(--text-secondary);"></span>
+                <button type="button" id="btn-save-game-leaderboard" class="primary-btn btn-compact">💾 Salva
+                    Modifiche</button>
+            </div>
+
+            <div class="modal-body-scroll">
+                <table class="leaderboard-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 60px; text-align: center;">Pos</th>
+                            <th>Nome Alunno</th>
+                            <th style="width: 170px; text-align: center;">Punti Cumulativi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="game-leaderboard-tbody">
+                        <!-- Caricato via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. MODAL DATABASE FRASI (Durante la Partita) -->
+    <div id="modal-phrases-game" class="modal hidden">
+        <div class="modal-content-lg">
+            <div class="modal-header-lg">
+                <h2>📚 Cambia Frase dal Database</h2>
+                <button type="button" class="modal-close-icon" id="close-phrases-game-btn">✕</button>
+            </div>
+
+            <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 16px; flex-wrap: wrap;">
+                <input type="text" id="game-phrases-search" placeholder="🔍 Cerca frase..."
+                    style="flex: 2; padding: 10px 14px;">
+                <select id="game-phrases-cat-filter" style="flex: 1; padding: 10px 14px; font-weight: 700;">
+                    <option value="">Tutte le Categorie</option>
+                </select>
+            </div>
+
+            <div class="modal-body-scroll" id="game-phrases-list">
+                <!-- Lista frasi generata via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden Teacher Menu Modal (Impostazioni) -->
     <div id="teacher-modal" class="modal hidden">
         <div class="modal-content glassmorphism">
             <h2>Impostazioni Insegnante</h2>
@@ -101,15 +226,15 @@
                 <label>Categoria o Indizio:</label>
                 <input type="text" id="category-input" class="text-input" placeholder="Es: IL CORPO UMANO">
             </div>
-            
+
             <div class="input-group">
                 <label>Frase da indovinare:</label>
                 <textarea id="phrase-input" rows="3" placeholder="Es: IL TEOREMA DI PITAGORA"></textarea>
             </div>
 
             <div class="input-group">
-                <label>Nomi dei giocatori (separati da virgola):</label>
-                <textarea id="players-input" rows="2" placeholder="Es: Marco, Giulia, Matteo"></textarea>
+                <label>Nomi dei giocatori o squadre (separati da virgola):</label>
+                <textarea id="players-input" rows="2" placeholder="Es: Marco, Giulia, Squadra 1"></textarea>
             </div>
 
             <div class="modal-actions">
@@ -121,23 +246,60 @@
 
     <!-- Schermata di Congratulazioni -->
     <div id="congratulations-screen" class="modal hidden">
-        <div class="modal-content glassmorphism" style="text-align: center; border-color: #fbbf24; box-shadow: 0 0 50px rgba(251, 191, 36, 0.4);">
-            <h1 style="font-size: 6rem; margin-bottom: 0; filter: drop-shadow(0 0 20px rgba(251, 191, 36, 0.8));">🏆</h1>
-            <h2 style="font-size: 3rem; color: #fbbf24; margin-top: 10px; text-shadow: 0 0 15px rgba(251, 191, 36, 0.5);">COMPLIMENTI!</h2>
-            <p id="winner-text" style="font-size: 1.5rem; margin-bottom: 30px; color: #ffffff;">Soluzione esatta!</p>
-            <button id="close-win-btn" class="primary-btn" style="background: #fbbf24; color: #000;">Chiudi e Continua</button>
+        <div class="modal-content glassmorphism"
+            style="text-align: center; border-color: #fbbf24; box-shadow: 0 0 50px rgba(251, 191, 36, 0.4); max-width: 620px;">
+            <h1 style="font-size: 5rem; margin-bottom: 0; filter: drop-shadow(0 0 20px rgba(251, 191, 36, 0.8));">🏆</h1>
+            <h2 style="font-size: 2.8rem; color: #fbbf24; margin-top: 6px; text-shadow: 0 0 15px rgba(251, 191, 36, 0.5);">COMPLIMENTI!</h2>
+            <p id="winner-text" style="font-size: 1.4rem; margin-bottom: 20px; color: #ffffff;">Soluzione esatta!</p>
+
+            <div style="background: rgba(255, 255, 255, 0.08); border: 1.5px solid rgba(251, 191, 36, 0.4); border-radius: 16px; padding: 18px; margin-bottom: 20px; text-align: left;">
+                <div style="font-weight: 800; font-size: 1.05rem; color: #fbbf24; margin-bottom: 6px;">
+                    📊 Riepilogo Fine Partita
+                </div>
+                <p style="font-size: 0.92rem; color: #cbd5e1; margin-bottom: 14px;">
+                    Scarica la classifica e i punteggi prima di terminare la sessione:
+                </p>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <button id="win-download-scores-btn" class="primary-btn" style="flex: 2; min-width: 220px; background: #0070B8; color: #ffffff; padding: 11px 16px; font-size: 0.95rem; font-weight: 800;">
+                        📄 Scarica Classifica & Punteggi (.txt)
+                    </button>
+                    <button id="win-clear-session-btn" class="secondary-btn" style="flex: 1; border-color: #f87171; color: #f87171; padding: 11px 16px; font-size: 0.9rem; font-weight: 700;">
+                        🗑️ Svuota e Termina
+                    </button>
+                </div>
+            </div>
+
+            <div style="display: flex; justify-content: center; gap: 12px;">
+                <button id="close-win-btn" class="primary-btn" style="background: #fbbf24; color: #000; padding: 12px 28px; font-size: 1.05rem;">▶ Continua / Prossima Frase</button>
+            </div>
         </div>
     </div>
 
     <style>
         @keyframes eureka-pulse {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.15); }
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.15);
+            }
         }
+
         @keyframes eureka-panel-in {
-            from { opacity: 0; transform: translateY(-8px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(-8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
+
         .eureka-panel {
             width: 100%;
             max-width: 1100px;
@@ -154,30 +316,41 @@
             gap: 14px;
             animation: eureka-panel-in 0.25s ease;
         }
-        .eureka-panel.hidden { display: none; }
+
+        .eureka-panel.hidden {
+            display: none;
+        }
+
         .eureka-panel-main {
             display: flex;
             align-items: center;
             gap: 12px;
             flex-wrap: wrap;
         }
+
         .eureka-panel-icon {
             font-size: 1.8rem;
             animation: eureka-pulse 1s infinite;
             filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.6));
         }
+
         .eureka-panel-name {
             font-size: 1.1rem;
             font-weight: 800;
             color: #92400e;
         }
-        .eureka-panel-name b { color: #b45309; }
+
+        .eureka-panel-name b {
+            color: #b45309;
+        }
+
         .eureka-panel-queue {
             display: flex;
             align-items: center;
             gap: 8px;
             flex-wrap: wrap;
         }
+
         .eureka-panel-queue-label {
             color: #92400e;
             font-size: 0.75rem;
@@ -185,35 +358,45 @@
             letter-spacing: 0.5px;
             font-weight: 700;
         }
+
         .eureka-panel-queue-items {
             display: flex;
             gap: 6px;
             flex-wrap: wrap;
         }
+
         .eureka-panel-actions {
             display: flex;
             gap: 10px;
             align-items: center;
             flex-wrap: wrap;
         }
+
         .eureka-panel-input {
             max-width: 220px;
             padding: 8px 14px;
             font-size: 0.95rem;
         }
-        .eureka-panel-verify { padding: 8px 18px; font-size: 0.9rem; }
+
+        .eureka-panel-verify {
+            padding: 8px 18px;
+            font-size: 0.9rem;
+        }
+
         .eureka-panel-next {
             background: linear-gradient(135deg, #f59e0b, #d97706);
             color: #000;
             padding: 8px 20px;
             font-size: 0.95rem;
         }
+
         .eureka-panel-close {
             border-color: #ef4444;
             color: #ef4444;
             padding: 8px 16px;
             font-size: 0.8rem;
         }
+
         #eureka-queue-items .queue-item {
             background: rgba(245, 158, 11, 0.15);
             border: 1px solid rgba(245, 158, 11, 0.4);
@@ -226,10 +409,12 @@
             align-items: center;
             gap: 8px;
         }
+
         #eureka-queue-items .queue-item .queue-pos {
             background: rgba(245, 158, 11, 0.35);
             color: #7c2d12;
-            width: 20px; height: 20px;
+            width: 20px;
+            height: 20px;
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -237,9 +422,16 @@
             font-size: 0.75rem;
             font-weight: 800;
         }
+
         @media (max-width: 900px) {
-            .eureka-panel { flex-direction: column; align-items: stretch; }
-            .eureka-panel-actions { justify-content: center; }
+            .eureka-panel {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .eureka-panel-actions {
+                justify-content: center;
+            }
         }
     </style>
 
@@ -253,4 +445,5 @@
     <script src="/socket.io/socket.io.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>
