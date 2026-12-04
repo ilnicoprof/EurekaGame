@@ -1,53 +1,5 @@
 [
   {
-    "id": "geo01",
-    "category": "GEOMETRIA",
-    "topic": "Poligoni e Quadrilateri",
-    "phrase": "IL QUADRATO È UN POLIGONO REGOLARE CON QUATTRO LATI UGUALI"
-  },
-  {
-    "id": "geo02",
-    "category": "GEOMETRIA",
-    "topic": "Poligoni e Quadrilateri",
-    "phrase": "IL RETTANGOLO HA I LATI OPPOSTI PARALLELI E CONGRUENTI"
-  },
-  {
-    "id": "geo03",
-    "category": "GEOMETRIA",
-    "topic": "Poligoni e Quadrilateri",
-    "phrase": "IL ROMBO HA QUATTRO LATI UGUALI E LE DIAGONALI PERPENDICOLARI"
-  },
-  {
-    "id": "geo04",
-    "category": "GEOMETRIA",
-    "topic": "Poligoni e Quadrilateri",
-    "phrase": "IL TRAPEZIO HA DUE BASI PARALLELE CHIAMATE MAGGIORE E MINORE"
-  },
-  {
-    "id": "geo05",
-    "category": "GEOMETRIA",
-    "topic": "Triangoli e Teoremi",
-    "phrase": "IL TRIANGOLO RETTANGOLO HA UN ANGOLO RETTO DI NOVANTA GRADI"
-  },
-  {
-    "id": "geo06",
-    "category": "GEOMETRIA",
-    "topic": "Triangoli e Teoremi",
-    "phrase": "LA SOMMA DEGLI ANGOLI INTERNI DI UN TRIANGOLO È CENTOTTANTA GRADI"
-  },
-  {
-    "id": "geo07",
-    "category": "GEOMETRIA",
-    "topic": "Triangoli e Teoremi",
-    "phrase": "IL TEOREMA DI PITAGORA SI APPLICA AI TRIANGOLI RETTANGOLI"
-  },
-  {
-    "id": "geo08",
-    "category": "GEOMETRIA",
-    "topic": "Triangoli e Teoremi",
-    "phrase": "IL TRIANGOLO EQUILATERO HA TRE LATI E TRE ANGOLI UGUALI"
-  },
-  {
     "id": "geo09",
     "category": "GEOMETRIA",
     "topic": "Circonferenza e cerchio",
@@ -70,264 +22,6 @@
     "category": "GEOMETRIA",
     "topic": "Circonferenza e cerchio",
     "phrase": "PI GRECO RAPPRESENTA IL RAPPORTO TRA CIRCONFERENZA E DIAMETRO"
-  },
-  {
-    "id": "geo13",
-    "category": "GEOMETRIA",
-    "topic": "Solidi Geometrici",
-    "phrase": "IL CUBO HA SEI FACCE QUADRATE E DODICI SPIGOLI UGUALI"
-  },
-  {
-    "id": "geo14",
-    "category": "GEOMETRIA",
-    "topic": "Solidi Geometrici",
-    "phrase": "LA PIRAMIDE HA UNA BASE POLIGONALE E FACCE LATERALI TRIANGOLARI"
-  },
-  {
-    "id": "geo15",
-    "category": "GEOMETRIA",
-    "topic": "Solidi Geometrici",
-    "phrase": "IL CILINDRO È UN SOLIDO DI ROTAZIONE CON DUE BASI CIRCOLARI"
-  },
-  {
-    "id": "sci01",
-    "category": "SCIENZE",
-    "topic": "Biologia e Cellula",
-    "phrase": "LA CELLULA È LA PIÙ PICCOLA UNITÀ FONDAMENTALE DEI VIVENTI"
-  },
-  {
-    "id": "sci02",
-    "category": "SCIENZE",
-    "topic": "Biologia e Cellula",
-    "phrase": "IL NUCLEO CELLULARE CUSTODISCE IL CODICE GENETICO DEL DNA"
-  },
-  {
-    "id": "sci03",
-    "category": "SCIENZE",
-    "topic": "Biologia e Cellula",
-    "phrase": "I MITOCONDRI SONO LE CENTRALI ENERGETICHE DELLA CELLULA"
-  },
-  {
-    "id": "sci04",
-    "category": "SCIENZE",
-    "topic": "Botanica e Fotosintesi",
-    "phrase": "LA FOTOSINTESI CLOROFILLIANA PRODUCE GLUCOSIO E OSSIGENO"
-  },
-  {
-    "id": "sci05",
-    "category": "SCIENZE",
-    "topic": "Botanica e Fotosintesi",
-    "phrase": "LA CLOROFILLA È IL PIGMENTO VERDE CONTENUTO NEI CLOROPLASTI"
-  },
-  {
-    "id": "sci06",
-    "category": "SCIENZE",
-    "topic": "Botanica e Fotosintesi",
-    "phrase": "LE PIANTE ASSORBONO ANIDRIDE CARBONICA ED EMETTONO OSSIGENO"
-  },
-  {
-    "id": "sci07",
-    "category": "SCIENZE",
-    "topic": "Corpo Umano e Anatomia",
-    "phrase": "IL CUORE È UN MUSCOLO INVOLONTARIO CHE POMPA IL SANGUE"
-  },
-  {
-    "id": "sci08",
-    "category": "SCIENZE",
-    "topic": "Corpo Umano e Anatomia",
-    "phrase": "I POLMONI SONO GLI ORGANI PRINCIPALI DELL APPARATO RESPIRATORIO"
-  },
-  {
-    "id": "sci09",
-    "category": "SCIENZE",
-    "topic": "Corpo Umano e Anatomia",
-    "phrase": "I GLOBULI ROSSI TRASPORTANO L OSSIGENO A TUTTE LE CELLULE"
-  },
-  {
-    "id": "sci10",
-    "category": "SCIENZE",
-    "topic": "Corpo Umano e Anatomia",
-    "phrase": "LO SCHELETRO UMANO È FORMATO DA PIÙ DI DUECENTO OSSA"
-  },
-  {
-    "id": "sci11",
-    "category": "SCIENZE",
-    "topic": "Astronomia e Sistema Solare",
-    "phrase": "IL SISTEMA SOLARE È FORMATO DA OTTO PIANETI PRINCIPALI"
-  },
-  {
-    "id": "sci12",
-    "category": "SCIENZE",
-    "topic": "Astronomia e Sistema Solare",
-    "phrase": "IL SOLE È UNA STELLA CHE IRRAGGIA LUCE E CALORE NELLO SPAZIO"
-  },
-  {
-    "id": "sci13",
-    "category": "SCIENZE",
-    "topic": "Astronomia e Sistema Solare",
-    "phrase": "LA LUNA È L UNICO SATELLITE NATURALE DEL PIANETA TERRA"
-  },
-  {
-    "id": "ari01",
-    "category": "ARITMETICA",
-    "topic": "Operazioni e Proprietà",
-    "phrase": "LA DIVISIONE È L OPERAZIONE INVERSA DELLA MOLTIPLICAZIONE"
-  },
-  {
-    "id": "ari02",
-    "category": "ARITMETICA",
-    "topic": "Operazioni e Proprietà",
-    "phrase": "LA PROPRIETÀ COMMUTATIVA AFFERMA CHE L ORDINE DEI FATTORI NON CAMBIA IL PRODOTTO"
-  },
-  {
-    "id": "ari03",
-    "category": "ARITMETICA",
-    "topic": "Operazioni e Proprietà",
-    "phrase": "LO ZERO È L ELEMENTO NEUTRO PER L ADDIZIONE"
-  },
-  {
-    "id": "ari04",
-    "category": "ARITMETICA",
-    "topic": "Numeri Primi e Divisibilità",
-    "phrase": "I NUMERI PRIMI SONO DIVISIBILI SOLO PER UNO E PER SE STESSI"
-  },
-  {
-    "id": "ari05",
-    "category": "ARITMETICA",
-    "topic": "Numeri Primi e Divisibilità",
-    "phrase": "IL CRITERIO DI DIVISIBILITÀ PER DUE RICHIEDE UN NUMERO PARI"
-  },
-  {
-    "id": "ari06",
-    "category": "ARITMETICA",
-    "topic": "Numeri Primi e Divisibilità",
-    "phrase": "IL MINIMO COMUNE MULTIPLO TRA DUE O PIÙ NUMERI NATURALI"
-  },
-  {
-    "id": "ari07",
-    "category": "ARITMETICA",
-    "topic": "Numeri Primi e Divisibilità",
-    "phrase": "IL MASSIMO COMUNE DIVISORE È IL PIÙ GRANDE DIVISORE CONDIVISO"
-  },
-  {
-    "id": "ari08",
-    "category": "ARITMETICA",
-    "topic": "Frazioni e Percentuali",
-    "phrase": "LA FRAZIONE RAPPRESENTA UNA PARTE DI UN INTERO DIVISO IN PARTI UGUALI"
-  },
-  {
-    "id": "ari09",
-    "category": "ARITMETICA",
-    "topic": "Frazioni e Percentuali",
-    "phrase": "UNA FRAZIONE PROPRIA HA IL NUMERATORE MINORE DEL DENOMINATORE"
-  },
-  {
-    "id": "ari10",
-    "category": "ARITMETICA",
-    "topic": "Frazioni e Percentuali",
-    "phrase": "LA PERCENTUALE RAPPRESENTA UN RAPPORTO CON DENOMINATORE CENTO"
-  },
-  {
-    "id": "ari11",
-    "category": "ARITMETICA",
-    "topic": "Potenze e Radici",
-    "phrase": "UNA POTENZA È IL PRODOTTO DI FATTORI TUTTI UGUALI TRA LORO"
-  },
-  {
-    "id": "ari12",
-    "category": "ARITMETICA",
-    "topic": "Potenze e Radici",
-    "phrase": "QUALSIASI NUMERO ELEVATO A ZERO È SEMPRE UGUALE A UNO"
-  },
-  {
-    "id": "ari13",
-    "category": "ARITMETICA",
-    "topic": "Potenze e Radici",
-    "phrase": "LA RADICE QUADRATA È L OPERAZIONE INVERSA DELL ELEVAMENTO AL QUADRATO"
-  },
-  {
-    "id": "alg01",
-    "category": "ALGEBRA",
-    "topic": "Monomi e Polinomi",
-    "phrase": "IL MONOMIO È IL PRODOTTO TRA UN COEFFICIENTE E UNA PARTE LETTERALE"
-  },
-  {
-    "id": "alg02",
-    "category": "ALGEBRA",
-    "topic": "Monomi e Polinomi",
-    "phrase": "DUE MONOMI SIMILI HANNO LA STESSA PARTE LETTERALE"
-  },
-  {
-    "id": "alg03",
-    "category": "ALGEBRA",
-    "topic": "Monomi e Polinomi",
-    "phrase": "IL POLINOMIO È LA SOMMA ALGEBRICA DI DUE O PIÙ MONOMI"
-  },
-  {
-    "id": "alg04",
-    "category": "ALGEBRA",
-    "topic": "Monomi e Polinomi",
-    "phrase": "IL GRADO DI UN MONOMIO È LA SOMMA DEGLI ESPONENTI DELLE SUE LETTERE"
-  },
-  {
-    "id": "alg05",
-    "category": "ALGEBRA",
-    "topic": "Prodotti Notevoli",
-    "phrase": "IL QUADRATO DI UN BINOMIO È UN PRODOTTO NOTEVOLE"
-  },
-  {
-    "id": "alg06",
-    "category": "ALGEBRA",
-    "topic": "Prodotti Notevoli",
-    "phrase": "LA SOMMA PER DIFFERENZA GENERA LA DIFFERENZA DI DUE QUADRATI"
-  },
-  {
-    "id": "alg07",
-    "category": "ALGEBRA",
-    "topic": "Prodotti Notevoli",
-    "phrase": "IL CUBO DI UN BINOMIO È FORMATO DA QUATTRO TERMINI"
-  },
-  {
-    "id": "alg08",
-    "category": "ALGEBRA",
-    "topic": "Equazioni di Primo Grado",
-    "phrase": "UNA EQUAZIONE È UNA UGUAGLIANZA TRA DUE ESPRESSIONI LETTERALI"
-  },
-  {
-    "id": "alg09",
-    "category": "ALGEBRA",
-    "topic": "Equazioni di Primo Grado",
-    "phrase": "IL PRIMO PRINCIPIO DI EQUIVALENZA PERMETTE DI SOMMARE UNO STESSO TERMINE"
-  },
-  {
-    "id": "alg10",
-    "category": "ALGEBRA",
-    "topic": "Equazioni di Primo Grado",
-    "phrase": "IL SECONDO PRINCIPIO DI EQUIVALENZA PERMETTE DI MOLTIPLICARE O DIVIDERE PER UN NUMERO"
-  },
-  {
-    "id": "alg11",
-    "category": "ALGEBRA",
-    "topic": "Equazioni di Primo Grado",
-    "phrase": "LA SOLUZIONE DI UN EQUAZIONE È IL VALORE CHE RENDE VERA L UGUAGLIANZA"
-  },
-  {
-    "id": "alg12",
-    "category": "ALGEBRA",
-    "topic": "Numeri Relativi",
-    "phrase": "IL PRODOTTO DI DUE NUMERI NEGATIVI È SEMPRE UN NUMERO POSITIVO"
-  },
-  {
-    "id": "alg13",
-    "category": "ALGEBRA",
-    "topic": "Numeri Relativi",
-    "phrase": "IL VALORE ASSOLUTO DI UN NUMERO RAPPRESENTA LA SUA DISTANZA DALLO ZERO"
-  },
-  {
-    "id": "alg14",
-    "category": "ALGEBRA",
-    "topic": "Numeri Relativi",
-    "phrase": "DUE NUMERI OPPOSTI HANNO LO STESSO VALORE ASSOLUTO E SEGNO DIVERSO"
   },
   {
     "id": "sci_atom_01",
@@ -1258,6 +952,204 @@
     "category": "SCIENZE",
     "topic": "Gli stati di aggregazione della materia",
     "phrase": "L'OSMOSI È IL PASSAGGIO SPONTANEO DELL'ACQUA ATTRAVERSO UNA MEMBRANA SEMIPERMEABILE"
+  },
+  {
+    "id": "sci_gen_01",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "L'EREDITARIETÀ È IL PASSAGGIO DEI CARATTERI DAI GENITORI AI FIGLI COME GLI OCCHI AZZURRI"
+  },
+  {
+    "id": "sci_gen_02",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "LA GENETICA È LA SCIENZA CHE STUDIA L'EREDITARIETÀ COME FECE MENDEL CON I PISELLI"
+  },
+  {
+    "id": "sci_gen_03",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "IN OGNI CELLULA CI SONO QUARANTASEI CROMOSOMI IN VENTITRÉ COPPIE METÀ DALLA MAMMA E METÀ DAL PAPÀ"
+  },
+  {
+    "id": "sci_gen_04",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "CON LA MEIOSI DA UNA CELLULA NASCONO QUATTRO GAMETI CON LA METÀ DEI CROMOSOMI"
+  },
+  {
+    "id": "sci_gen_05",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "GLI OVOCITI E GLI SPERMATOZOI SONO GAMETI E CONTENGONO VENTITRÉ CROMOSOMI CIASCUNO"
+  },
+  {
+    "id": "sci_gen_06",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "UNA LINEA PURA È FORMATA DA PIANTE CHE GENERANO FIGLI SEMPRE UGUALI AI GENITORI"
+  },
+  {
+    "id": "sci_gen_07",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "LA PRIMA LEGGE DI MENDEL DICE CHE DUE LINEE PURE DIVERSE DANNO FIGLI TUTTI UGUALI"
+  },
+  {
+    "id": "sci_gen_08",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "IL CARATTERE DOMINANTE È QUELLO CHE SI VEDE NEI FIGLI IBRIDI COME IL SEME GIALLO"
+  },
+  {
+    "id": "sci_gen_09",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "IL CARATTERE RECESSIVO È QUELLO CHE RESTA NASCOSTO NEGLI IBRIDI COME IL SEME VERDE"
+  },
+  {
+    "id": "sci_gen_10",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "LA PRIMA GENERAZIONE SONO I FIGLI DI UN INCROCIO MENTRE LA SECONDA SONO I NIPOTI"
+  },
+  {
+    "id": "sci_gen_11",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "L'IBRIDO È IL FIGLIO NATO DALL'INCROCIO DI DUE LINEE PURE CON CARATTERI DIVERSI"
+  },
+  {
+    "id": "sci_gen_12",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "LA SECONDA LEGGE DI MENDEL DETTA SEGREGAZIONE FA TORNARE IL RECESSIVO DAGLI IBRIDI"
+  },
+  {
+    "id": "sci_gen_13",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "INCROCIANDO GLI IBRIDI TORNA UN SEME VERDE OGNI TRE GIALLI CIOÈ UN QUARTO DEL TOTALE"
+  },
+  {
+    "id": "sci_gen_14",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "LA TERZA LEGGE DI MENDEL DICE CHE OGNI CARATTERE SI TRASMETTE IN MODO INDIPENDENTE"
+  },
+  {
+    "id": "sci_gen_15",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "UN GENE È UN TRATTO DI DNA CHE CONTIENE LE ISTRUZIONI PER UN CARATTERE"
+  },
+  {
+    "id": "sci_gen_16",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "GLI ALLELI SONO LE VERSIONI DIVERSE DELLO STESSO GENE COME IL GIALLO E IL VERDE"
+  },
+  {
+    "id": "sci_gen_17",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "UN INDIVIDUO OMOZIGOTE POSSIEDE DUE ALLELI UGUALI PER UNO STESSO CARATTERE"
+  },
+  {
+    "id": "sci_gen_18",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "UN INDIVIDUO ETEROZIGOTE POSSIEDE DUE ALLELI DIVERSI PER UNO STESSO CARATTERE"
+  },
+  {
+    "id": "sci_gen_19",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "IL GENOTIPO È L'INSIEME DEGLI ALLELI CHE UN ORGANISMO POSSIEDE NEL PROPRIO DNA"
+  },
+  {
+    "id": "sci_gen_20",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "IL FENOTIPO È IL CARATTERE VISIBILE CHE SI MANIFESTA ALL'ESTERNO COME IL SEME GIALLO"
+  },
+  {
+    "id": "sci_gen_21",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "IL QUADRATO DI PUNNETT È UNA TABELLA CHE SERVE A PREVEDERE LE COMBINAZIONI DEI FIGLI"
+  },
+  {
+    "id": "sci_gen_22",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "NELLA CODOMINANZA SI VEDONO TUTTI E DUE GLI ALLELI COME NEL GRUPPO SANGUIGNO AB"
+  },
+  {
+    "id": "sci_gen_23",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "NELL'EREDITÀ POLIGENICA UN CARATTERE COME L'ALTEZZA È DECISO DA TANTI GENI INSIEME"
+  },
+  {
+    "id": "sci_gen_24",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "IL DNA È LA MOLECOLA CON LE ISTRUZIONI DELLA VITA E STA NEL NUCLEO DI OGNI CELLULA"
+  },
+  {
+    "id": "sci_gen_25",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "OGNI NUCLEOTIDE DEL DNA È FORMATO DA UN FOSFATO UNO ZUCCHERO E UNA BASE AZOTATA"
+  },
+  {
+    "id": "sci_gen_26",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "NEL DNA LA BASE A SI APPAIA SEMPRE CON T MENTRE LA BASE C SI APPAIA SEMPRE CON G"
+  },
+  {
+    "id": "sci_gen_27",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "LA DOPPIA ELICA DEL DNA È FORMATA DA DUE FILAMENTI ATTORCIGLIATI COME UNA SCALA A CHIOCCIOLA"
+  },
+  {
+    "id": "sci_gen_28",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "IL CROMOSOMA È DNA AVVOLTO E COMPATTATO E LA COPPIA VENTITRÉ DECIDE FEMMINA XX O MASCHIO XY"
+  },
+  {
+    "id": "sci_gen_29",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "L'RNA È UN FILAMENTO SINGOLO CHE CONTIENE LA BASE U AL POSTO DELLA BASE T"
+  },
+  {
+    "id": "sci_gen_30",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "NELLA TRASCRIZIONE IL DNA VIENE COPIATO IN RNA MESSAGGERO ALL'INTERNO DEL NUCLEO"
+  },
+  {
+    "id": "sci_gen_31",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "NELLA TRADUZIONE IL RIBOSOMA LEGGE L'RNA MESSAGGERO FUORI DAL NUCLEO E MONTA LA PROTEINA"
+  },
+  {
+    "id": "sci_gen_32",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "UN CODONE È FORMATO DA TRE BASI CHE CORRISPONDONO A UN SINGOLO AMMINOACIDO"
+  },
+  {
+    "id": "sci_gen_33",
+    "category": "SCIENZE",
+    "topic": "Genetica e DNA",
+    "phrase": "UNA MUTAZIONE È UN CAMBIAMENTO NEL DNA COME QUANDO VIENE SOSTITUITA UNA BASE AZOTATA"
   },
   {
     "id": "alg_numrel_01",
