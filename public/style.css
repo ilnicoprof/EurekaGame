@@ -660,6 +660,12 @@ button.secondary-btn:hover { background: #f1f5f9; }
     color: #0f172a;
 }
 
+/* Su telefono resta solo la foto, per non coprire i pulsanti */
+@media (max-width: 480px) {
+    .powered-badge { padding: 4px; bottom: 12px; right: 12px; }
+    .powered-badge-text { display: none; }
+}
+
 
 /* ==========================================================================
    NUOVE AGGIUNTE: MODALI GRANDI, CLASSIFICHE, SQUADRE, TOAST E RUOLI
